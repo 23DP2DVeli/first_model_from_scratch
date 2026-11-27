@@ -1,0 +1,9 @@
+Datu kopa: Coffee Ratings (Coffee Quality Institute kafijas degustācijas vērtējumi)
+Fails:     coffee_ratings.csv (nemainīts, tieši tāds, kā lejupielādēts)
+Saite:     https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2020/2020-07-07/coffee_ratings.csv
+Apraksts:  https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-07-07
+Lejupielādes datums: 2026-11-27
+Izcelsme:  TidyTuesday (R4DS Online Learning Community), 2020-07-07; dati sākotnēji no Coffee Quality Institute
+           (Džeimsa LeDū apkopojums, Kaggle).
+Licence:   TidyTuesday repozitorijs ir publisks; atsevišķa datu licence pie šī faila nav norādīta
+           (iesniedzējam jāpārbauda pirms publicēšanas).

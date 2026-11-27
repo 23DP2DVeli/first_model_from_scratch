@@ -1,0 +1,1340 @@
+total_cup_points,species,country_of_origin,owner,farm_name,altitude_mean_meters,harvest_year,grading_date,variety,processing_method,color,moisture,category_one_defects,category_two_defects,quakers,number_of_bags,aroma,flavor,augsta_kvalitate
+90.58,arabica,ethiopia,metad plc,metad plc,2075.0,2014,"April 4th, 2015",,washed / wet,green,0.12,0,0,0.0,300,8.67,8.83,1
+89.92,arabica,ethiopia,metad plc,metad plc,2075.0,2014,"April 4th, 2015",other,washed / wet,green,0.12,0,1,0.0,300,8.75,8.67,1
+89.75,arabica,guatemala,grounds for health admin,"san marcos barrancas ""san cristobal cuch",1700.0,,"May 31st, 2010",bourbon,,,,0,0,0.0,5,8.42,8.5,1
+89.0,arabica,ethiopia,yidnekachew dabessa,yidnekachew dabessa coffee plantation,2000.0,2014,"March 26th, 2015",,natural / dry,green,0.11,0,2,0.0,320,8.17,8.58,1
+88.83,arabica,ethiopia,metad plc,metad plc,2075.0,2014,"April 4th, 2015",other,washed / wet,green,0.12,0,2,0.0,300,8.25,8.5,1
+88.83,arabica,brazil,ji-ae ahn,,,2013,"September 3rd, 2013",,natural / dry,bluish-green,0.11,0,1,0.0,100,8.58,8.42,1
+88.75,arabica,peru,hugo valdivia,,,2012,"September 17th, 2012",other,washed / wet,bluish-green,0.11,0,0,0.0,100,8.42,8.5,1
+88.67,arabica,ethiopia,ethiopia commodity exchange,aolme,1635.0,2010,"September 2nd, 2010",,,,0.03,0,0,0.0,300,8.25,8.33,1
+88.42,arabica,ethiopia,ethiopia commodity exchange,aolme,1635.0,2010,"September 2nd, 2010",,,,0.03,0,0,0.0,300,8.67,8.67,1
+88.25,arabica,ethiopia,diamond enterprise plc,tulla coffee farm,1822.5,2014,"March 30th, 2015",other,natural / dry,green,0.1,0,4,0.0,50,8.08,8.58,1
+88.08,arabica,ethiopia,mohammed lalo,fahem coffee plantation,1905.0,2014,"March 27th, 2015",,natural / dry,,0.1,0,1,0.0,300,8.17,8.67,1
+87.92,arabica,united states,cqi q coffee sample representative,el filo,1872.0,2014,"March 13th, 2015",other,washed / wet,,,0,0,0.0,10,8.25,8.42,1
+87.92,arabica,united states,cqi q coffee sample representative,los cedros,1943.0,2014,"March 13th, 2015",other,washed / wet,,,0,0,0.0,10,8.08,8.67,1
+87.92,arabica,united states (hawaii),grounds for health admin,arianna farms,609.6,2009,"May 31st, 2010",,,,,0,2,0.0,1,8.33,8.42,1
+87.83,arabica,ethiopia,ethiopia commodity exchange,aolme,1635.0,2010,"August 31st, 2010",,,,0.05,0,2,0.0,300,8.25,8.33,1
+87.58,arabica,united states,cqi q coffee sample representative,el águila,2080.0,2014,"March 13th, 2015",other,washed / wet,,,0,0,0.0,10,8.0,8.5,1
+87.42,arabica,indonesia,grounds for health admin,toarco jaya,1500.0,,"May 31st, 2010",,,,0.03,0,0,0.0,1,8.33,8.25,1
+87.33,arabica,ethiopia,ethiopia commodity exchange,,,2009,"June 16th, 2010",,,,0.05,0,2,0.0,150,8.17,8.33,1
+87.25,arabica,china,yunnan coffee exchange,echo coffee,1450.0,2015,"April 7th, 2016",catimor,washed / wet,green,0.1,0,0,0.0,3,8.42,8.25,1
+87.25,arabica,ethiopia,essencecoffee,drima zede,1850.0,2014,"March 25th, 2015",ethiopian yirgacheffe,natural / dry,,,0,8,0.0,250,8.17,8.17,1
+87.25,arabica,united states,cqi q coffee sample representative,el rodeo,2019.0,2014,"March 13th, 2015",other,washed / wet,,,0,0,0.0,10,8.0,8.25,1
+87.17,arabica,costa rica,the coffee source inc.,several,1300.0,2014,"April 2nd, 2014",caturra,washed / wet,green,0.11,0,2,0.0,250,8.08,8.25,1
+87.17,arabica,mexico,roberto licona franco,la herradura,1320.0,2012,"July 26th, 2012",other,washed / wet,green,0.13,0,0,0.0,14,8.17,8.25,1
+87.08,arabica,united states,cqi q coffee sample representative,la curva,2112.0,2014,"March 13th, 2015",other,washed / wet,,,0,0,0.0,10,8.25,8.33,1
+87.08,arabica,ethiopia,ji-ae ahn,,,2013,"September 3rd, 2013",,natural / dry,bluish-green,0.11,0,1,0.0,100,8.42,8.17,1
+86.92,arabica,brazil,nucoffee,fazenda kaquend,1250.0,2011,"December 3rd, 2011",bourbon,natural / dry,green,0.12,0,2,0.0,3,8.5,8.5,1
+86.92,arabica,ethiopia,ethiopia commodity exchange,,,2009,"June 16th, 2010",,,,0.05,0,2,0.0,150,7.83,8.25,1
+86.83,arabica,uganda,kabum trading company,chebonet (23) women coffee,1950.0,2013,"June 26th, 2014",sl14,washed / wet,green,0.12,0,1,0.0,100,8.42,8.17,1
+86.67,arabica,honduras,bismarck castro,los hicaques,1400.0,2016,"May 18th, 2017",caturra,,green,0.1,0,3,0.0,275,8.17,8.08,1
+86.58,arabica,taiwan,"lin, che-hao krude 林哲豪",tsoustructive garden 鄒築園,1200.0,2015,"May 18th, 2016",sumatra,pulped natural / honey,green,,0,0,0.0,20,8.0,8.0,1
+86.58,arabica,nicaragua,nora zeas,,,,"May 18th, 2010",,,,0.08,0,2,0.0,275,7.92,8.25,1
+86.5,arabica,"tanzania, united republic of",specialty coffee-korea,,,2012,"September 3rd, 2013",,natural / dry,bluish-green,0.11,0,1,0.0,100,8.42,8.17,1
+86.42,arabica,brazil,nucoffee,fazenda recreio,1300.0,2011,"December 3rd, 2011",bourbon,natural / dry,green,0.12,0,2,0.0,29,8.5,8.17,1
+86.33,arabica,costa rica,francisco a mena,exclusive coffees s.a.,1300.0,2015,"December 3rd, 2015",caturra,washed / wet,blue-green,,0,0,0.0,250,8.17,7.83,1
+86.25,arabica,ethiopia,hider abamecha,haider abamecha coffee plantation,1775.0,2014,"March 27th, 2015",,natural / dry,green,0.1,0,3,0.0,320,8.0,8.08,1
+86.25,arabica,kenya,daniel magu,kangunu,1800.0,2013,"May 30th, 2014",sl34,washed / wet,blue-green,0.12,0,1,0.0,320,8.08,8.0,1
+86.25,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"April 6th, 2012",hawaiian kona,natural / dry,,,1,4,0.0,10,8.08,8.17,1
+86.25,arabica,united states (hawaii),kona pacific farmers cooperative,kona pacific farmers cooperative,,2010,"January 28th, 2011",,,,,2,1,0.0,25,8.25,8.42,1
+86.25,arabica,ethiopia,ethiopia commodity exchange,"phone number | 0911-51-08-01, email | at",,2009,"June 17th, 2010",,,,0.1,0,2,0.0,300,7.92,7.75,1
+86.17,arabica,united states,cqi q coffee sample representative,la primavera,1941.0,2014,"March 13th, 2015",other,washed / wet,,,0,0,0.0,10,7.67,8.17,1
+86.17,arabica,thailand,itdp international,co-op #12,1300.0,2012,"April 12th, 2012",caturra,washed / wet,green,0.1,1,9,0.0,53,7.83,8.33,1
+86.17,arabica,brazil,jacques pereira carneiro,pereira estate coffee,,2010,"January 4th, 2011",yellow bourbon,,,0.08,0,2,0.0,300,8.17,7.92,1
+86.17,arabica,brazil,jacques pereira carneiro,pereira estate coffee,,2010,"January 4th, 2011",yellow bourbon,,,0.01,0,3,0.0,300,8.42,7.92,1
+86.08,arabica,taiwan,"lin, che-hao krude 林哲豪",sunshine valley estate 向陽高山咖啡,1000.0,2015,"June 10th, 2015",bourbon,semi-washed / semi-pulped,green,0.12,0,0,0.0,10,8.08,8.17,1
+86.08,arabica,kenya,jungle estate,jungle estate,1754.0,2014,"January 29th, 2015",sl28,natural / dry,bluish-green,0.11,0,2,0.0,12,8.08,8.08,1
+86.08,arabica,brazil,nucoffee,fazenda kaquend,1250.0,2011,"December 3rd, 2011",bourbon,semi-washed / semi-pulped,blue-green,0.11,0,2,0.0,7,8.33,8.0,1
+86.0,arabica,uganda,great lakes coffee uganda,kaasayi,,2014,"October 1st, 2014",,semi-washed / semi-pulped,,,0,0,0.0,1,8.08,8.08,1
+86.0,arabica,colombia,lusso lab,ecobio colombia,1200.0,2013,"March 20th, 2014",caturra,washed / wet,green,0.12,1,1,0.0,1,7.75,7.92,1
+86.0,arabica,kenya,lusso lab,kianjavi,1860.0,2013,"February 6th, 2014",sl28,washed / wet,green,0.11,0,1,0.0,1,7.92,8.17,1
+86.0,arabica,uganda,afca,,1650.0,2012,"February 13th, 2012",other,washed / wet,blue-green,0.1,0,0,0.0,1,8.25,8.0,1
+86.0,arabica,ethiopia,ethiopia commodity exchange,contact | sidacoop@ethionet.net,1750.0,2009,"June 17th, 2010",,,,0.01,0,4,0.0,300,7.75,8.08,1
+86.0,arabica,united states (hawaii),grounds for health admin,hula daddy kona coffee,426.72,2009,"May 31st, 2010",,,,,0,0,0.0,1,8.33,8.17,1
+85.92,arabica,guatemala,juan luis alvarado romero,la esperanza y anexos,,2016,"May 16th, 2016",bourbon,washed / wet,green,0.1,0,3,1.0,80,7.92,8.08,1
+85.92,arabica,uganda,kawacom uganda ltd,sipi organic coffee project,1650.0,2013,"June 30th, 2014",sl14,natural / dry,green,0.12,0,0,0.0,1,8.17,8.17,1
+85.92,arabica,colombia,exportadora de cafe condor s.a,,1800.0,2013,"July 26th, 2013",caturra,washed / wet,blue-green,,1,0,0.0,275,8.0,8.0,1
+85.83,arabica,panama,gonzalo hernandez,la berlina estate,1600.0,2017,"October 9th, 2017",gesha,washed / wet,bluish-green,0.08,0,0,1.0,37,8.0,8.0,1
+85.83,arabica,ethiopia,ibrahim hussien speciality coffee producer &export,,1900.0,2014,"April 4th, 2015",,washed / wet,green,0.1,0,4,0.0,320,7.83,8.08,1
+85.83,arabica,guatemala,juan luis alvarado romero,valparaiso,1524.0,2012,"July 3rd, 2012",bourbon,washed / wet,green,0.12,0,3,0.0,150,7.83,8.0,1
+85.83,arabica,guatemala,juan luis alvarado romero,finca el limon,1417.32,2012,"June 5th, 2012",catuai,washed / wet,bluish-green,0.1,0,1,0.0,275,8.0,8.0,1
+85.75,arabica,ethiopia,seid damtew coffee planataion,seid damtew coffee planation,,2017,"June 23rd, 2017",caturra,natural / dry,,0.09,0,7,4.0,320,7.83,8.0,1
+85.75,arabica,peru,dane loraas,,,2013,"January 22nd, 2014",,washed / wet,green,0.1,4,6,0.0,280,8.0,8.0,1
+85.75,arabica,papua new guinea,"colbran coffeelands, ltd.",tairora cherry – bonta,1700.0,2012,"October 25th, 2012",,washed / wet,bluish-green,0.12,0,1,0.0,7,8.33,8.42,1
+85.58,arabica,el salvador,atlantic specialty coffee,el majahual,1500.0,2013,"March 18th, 2013",bourbon,washed / wet,blue-green,0.1,0,3,0.0,275,7.92,8.17,1
+85.58,arabica,el salvador,lusso lab,finca la esmeralda,1350.0,2012,"January 12th, 2013",bourbon,semi-washed / semi-pulped,,0.11,0,0,0.0,19,7.83,8.0,1
+85.58,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"April 6th, 2012",hawaiian kona,natural / dry,,,0,1,0.0,8,7.83,8.0,1
+85.5,arabica,panama,essencecoffee,elida estate,1680.0,2014,"May 23rd, 2015",caturra,natural / dry,,0.09,2,2,0.0,100,8.0,7.75,1
+85.5,arabica,kenya,essencecoffee,inoi,1900.0,2014,"May 23rd, 2015",sl28,natural / dry,green,0.1,0,3,0.0,16,7.92,7.92,1
+85.5,arabica,ethiopia,assefa belay coffee producer,,1900.0,2015,"March 31st, 2015",other,natural / dry,green,0.12,0,7,0.0,320,7.83,8.0,1
+85.5,arabica,uganda,kyagalanyi ltd,buginyanya,1600.0,2013,"June 26th, 2014",sl14,washed / wet,green,0.12,0,1,0.0,320,8.33,7.92,1
+85.5,arabica,guatemala,juan luis alvarado romero,asoperc,1731.264,2013,"February 26th, 2013",bourbon,washed / wet,green,0.11,0,1,0.0,250,8.0,7.83,1
+85.42,arabica,ethiopia,assefa belay coffee producer,,1900.0,2015,"March 31st, 2015",,washed / wet,green,0.1,0,18,0.0,320,7.75,7.83,1
+85.42,arabica,uganda,great lakes coffee uganda,chesiyo farmer group,1950.0,2013,"June 26th, 2014",sl14,washed / wet,green,0.12,0,5,0.0,150,8.08,8.0,1
+85.42,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"April 6th, 2012",hawaiian kona,natural / dry,,,4,6,0.0,8,7.92,7.92,1
+85.42,arabica,brazil,nucoffee,fazenda serra de três barras,1250.0,2011,"December 3rd, 2011",bourbon,semi-washed / semi-pulped,blue-green,0.11,0,1,0.0,5,8.0,8.0,1
+85.42,arabica,el salvador,grounds for health admin,sierra nevada,1400.0,2009,"May 31st, 2010",,,,0.01,0,0,0.0,2,8.08,7.83,1
+85.33,arabica,china,yunnan coffee exchange,pu'er city longke coffee co.ltd,1700.0,2015,"April 6th, 2016",catimor,natural / dry,green,0.1,0,0,0.0,3,8.0,8.0,1
+85.33,arabica,guatemala,essencecoffee,el injerto s.a.,1770.0,2014,"May 23rd, 2015",pacamara,natural / dry,green,0.11,0,1,0.0,36,7.83,7.75,1
+85.33,arabica,costa rica,the coffee source inc.,several,1300.0,2014,"May 1st, 2014",caturra,washed / wet,bluish-green,,0,0,0.0,250,7.92,8.08,1
+85.33,arabica,costa rica,the coffee source inc.,several,1300.0,2014,"May 1st, 2014",caturra,washed / wet,bluish-green,0.1,0,2,0.0,250,8.0,7.58,1
+85.33,arabica,kenya,rashid moledina & co. (msa) ltd.,,1600.0,2012,"April 19th, 2013",sl34,washed / wet,green,,0,2,0.0,20,7.83,8.08,1
+85.33,arabica,kenya,ibero kenya limited,,1200.0,2012,"March 12th, 2013",sl34,washed / wet,green,,0,6,0.0,300,8.0,7.92,1
+85.33,arabica,ethiopia,ethiopia commodity exchange,phone number | 0911-513824 email: gmt.ft,,2009,"June 17th, 2010",,,,0.05,0,2,0.0,360,7.83,7.83,1
+85.33,arabica,ethiopia,ethiopia commodity exchange,,,2009,"June 17th, 2010",typica,,,0.1,0,3,0.0,300,7.92,7.83,1
+85.25,arabica,guatemala,juan luis alvarado romero,la esperanza y anexos,,2016,"April 27th, 2016",bourbon,,green,0.1,0,2,2.0,250,8.0,7.92,1
+85.25,arabica,colombia,exportadora de cafe condor s.a,various,1550.0,2015,"April 8th, 2015",caturra,washed / wet,green,0.11,0,0,0.0,275,8.17,7.92,1
+85.25,arabica,colombia,compañia colombiana agroindustrial s.a,,1550.0,2014,"January 17th, 2014",caturra,natural / dry,green,0.12,0,2,0.0,250,7.58,8.08,1
+85.17,arabica,indonesia,"nomura trading co., ltd.",,1325.0,2012,"November 26th, 2012",sumatra lintong,semi-washed / semi-pulped,green,0.11,0,3,0.0,54,7.75,7.83,1
+85.17,arabica,guatemala,the coffee source inc.,coop. hoja blanca - fedecocagua,1400.0,2012,"January 18th, 2012",caturra,washed / wet,,,0,7,0.0,250,8.25,8.0,1
+85.08,arabica,ethiopia,seid damtew coffee planataion,seid damtew coffee planation,,2016,"August 9th, 2016",other,natural / dry,green,0.11,0,8,1.0,320,7.75,8.0,1
+85.08,arabica,colombia,carcafe ltda ci,,2560.0,2015,"August 18th, 2015",caturra,natural / dry,,,0,0,0.0,250,8.17,7.83,1
+85.08,arabica,ethiopia,steven kil,aricha coop,1700.0,2014,"October 7th, 2014",,natural / dry,green,0.1,2,7,0.0,100,8.42,8.0,1
+85.08,arabica,united states (hawaii),eileen koyanagi,,,2014,"March 10th, 2014",hawaiian kona,natural / dry,bluish-green,0.11,2,2,0.0,12,7.58,7.83,1
+85.08,arabica,colombia,carcafe ltda ci,,2136.0,2012,"March 16th, 2012",caturra,natural / dry,green,0.11,0,8,0.0,250,7.83,8.0,1
+85.08,arabica,united states (hawaii),kona pacific farmers cooperative,,,2010,"December 27th, 2010",,,,0.01,1,7,0.0,13,8.08,8.17,1
+85.08,arabica,ethiopia,ethiopia commodity exchange,,,2010,"June 17th, 2010",,,,,0,5,0.0,360,7.67,8.0,1
+85.08,arabica,united states (hawaii),kona pacific farmers cooperative,kona pacific farmers cooperative,,,"May 17th, 2010",,,,,0,0,0.0,27,7.5,7.92,1
+85.0,arabica,uganda,kyagalanyi coffee ltd,mount elgon area,1800.0,2016,"July 24th, 2017",sl14,washed / wet,green,0.11,0,1,0.0,200,8.17,7.92,1
+85.0,arabica,colombia,racafe & cia s.c.a,,,2016,"February 15th, 2017",caturra,washed / wet,green,,0,3,0.0,135,8.0,7.92,1
+85.0,arabica,costa rica,troy quimby,estate la patricia,1900.0,2016,"January 30th, 2017",catuai,washed / wet,green,0.12,1,1,1.0,36,7.83,8.0,1
+85.0,arabica,mexico,"el equimite, cafetal biodinámico",various,1300.0,2015,"September 21st, 2016",typica,washed / wet,green,0.09,0,3,0.0,1,7.83,8.0,1
+85.0,arabica,kenya,simon mahinda,,,2015,"May 7th, 2016",,washed / wet,green,0.11,0,7,5.0,170,8.17,7.83,1
+85.0,arabica,kenya,rashid moledina & co. (msa) ltd.,machure estate,1580.0,2012,"April 19th, 2013",sl34,washed / wet,green,,0,5,0.0,38,7.75,7.83,1
+85.0,arabica,brazil,nucoffee,sitío são geraldo,1100.0,2012,"February 29th, 2012",mundo novo,natural / dry,green,0.12,0,3,0.0,31,8.0,8.0,1
+85.0,arabica,mexico,young kim,kassandra,1400.0,2010,"April 6th, 2011",pacamara,,,,0,0,0.0,1,7.92,8.17,1
+85.0,arabica,united states (hawaii),kona pacific farmers cooperative,kona pacific farmers cooperative,,,"February 24th, 2011",,,,,0,1,0.0,15,7.75,7.92,1
+85.0,arabica,guatemala,carl walker,la igualdad,1325.88,2009,"September 7th, 2010",,,,0.04,0,1,0.0,275,7.83,8.08,1
+84.92,arabica,colombia,racafe & cia s.c.a,,,2016,"November 25th, 2016",caturra,washed / wet,,,1,2,6.0,243,7.92,7.92,1
+84.92,arabica,colombia,racafe & cia s.c.a,,1775.0,2015,"October 26th, 2015",caturra,washed / wet,green,0.12,0,1,0.0,252,7.92,7.83,1
+84.92,arabica,taiwan,"lin, che-hao krude 林哲豪",baishengcun coffee 百勝村咖啡莊園,800.0,2015,"June 9th, 2015",typica,semi-washed / semi-pulped,green,0.11,0,0,0.0,20,7.67,7.83,1
+84.92,arabica,"tanzania, united republic of",taylor winch (t) ltd,hasambo amcos,1620.0,2014,"December 12th, 2014",other,washed / wet,green,0.12,0,2,0.0,134,8.0,7.83,1
+84.92,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"December 11th, 2012",caturra,washed / wet,green,0.11,0,3,0.0,50,7.75,7.92,1
+84.92,arabica,mexico,artemio zapata tejeda,el suspiro,1200.0,2012,"July 11th, 2012",typica,semi-washed / semi-pulped,,0.11,0,0,0.0,25,7.75,8.0,1
+84.92,arabica,brazil,nucoffee,fazenda grota funda,1200.0,2011,"December 23rd, 2011",bourbon,natural / dry,green,0.11,0,2,0.0,4,8.0,7.92,1
+84.92,arabica,brazil,nucoffee,sitio claro,1000.0,2011,"December 3rd, 2011",catuai,natural / dry,green,0.12,0,2,0.0,10,8.0,8.0,1
+84.92,arabica,kenya,brian speckman,,,2009,"August 26th, 2010",,,,0.06,1,9,0.0,320,8.0,7.67,1
+84.83,arabica,taiwan,"lin, che-hao krude 林哲豪",shi fang yuan 十方源,350.0,2016,"May 18th, 2016",typica,natural / dry,green,,0,0,0.0,10,7.92,7.58,1
+84.83,arabica,uganda,kawacom uganda ltd,mt.elgon bugisu shamba 2,1650.0,2013,"June 30th, 2014",sl14,natural / dry,green,0.12,0,1,0.0,1,7.75,7.92,1
+84.83,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"April 6th, 2012",hawaiian kona,natural / dry,,,3,15,0.0,14,7.67,7.75,1
+84.83,arabica,ethiopia,ethiopia commodity exchange,contact | sidacoop@ethionet.net,1750.0,2009,"June 17th, 2010",,,,0.1,0,2,0.0,300,7.75,7.92,1
+84.83,arabica,ethiopia,philip schluter,contact | sidacoop@ethionet.net,1750.0,2009,"June 17th, 2010",,,,0.1,0,4,0.0,300,7.42,7.92,1
+84.75,arabica,thailand,松澤宏樹 koju matsuzawa,matsuzawa coffee,,2015,"June 27th, 2016",caturra,pulped natural / honey,green,0.12,0,0,0.0,50,7.75,7.75,1
+84.75,arabica,kenya,lydiah mwangi,karatina,1800.0,2014,"June 2nd, 2015",sl34,washed / wet,green,0.13,0,0,0.0,150,7.92,7.83,1
+84.75,arabica,honduras,cadexsa,cerro bueno,1450.0,2014,"April 25th, 2014",catuai,washed / wet,green,0.11,0,4,0.0,275,7.83,7.75,1
+84.75,arabica,el salvador,the coffee source inc.,several,1200.0,2010,"August 23rd, 2011",,,,0.15,0,3,0.0,250,7.75,8.0,1
+84.75,arabica,nicaragua,grounds for health admin,santa martha,925.0,2009,"May 31st, 2010",,,,0.18,0,2,0.0,2,7.83,7.58,1
+84.67,arabica,el salvador,consejo salvadoreño del café,monterrey,1350.0,2016,"June 26th, 2017",bourbon,washed / wet,blue-green,,0,2,0.0,150,7.83,7.83,1
+84.67,arabica,indonesia,sanjava coffee,sran temanggung plantation,1200.0,2016,"November 24th, 2016",java,washed / wet,green,0.12,0,7,0.0,2,7.92,7.83,1
+84.67,arabica,japan,松澤宏樹 koju matsuzawa,ada farm,170.0,,"November 2nd, 2016",mundo novo,pulped natural / honey,green,0.12,0,0,0.0,20,7.75,7.75,1
+84.67,arabica,costa rica,rodrigo soto,rio jorco,1150.0,2015,"October 4th, 2016",catuai,washed / wet,blue-green,0.1,0,2,0.0,15,8.08,7.75,1
+84.67,arabica,guatemala,juan luis alvarado romero,san diego buena vista,1600.0,2015,"June 1st, 2016",bourbon,washed / wet,green,0.1,0,1,0.0,120,7.75,7.83,1
+84.67,arabica,costa rica,fabian calderon mora,coopetarrazú,1750.0,2014,"July 6th, 2015",caturra,washed / wet,green,0.12,0,0,0.0,50,8.17,8.0,1
+84.67,arabica,ethiopia,essencecoffee,moplaco,1900.0,2014,"May 23rd, 2015",ethiopian yirgacheffe,washed / wet,,0.1,0,3,0.0,250,8.08,7.83,1
+84.67,arabica,costa rica,essencecoffee,finca salaca las brisas,1750.0,2014,"May 23rd, 2015",other,other,green,0.08,0,1,0.0,20,7.67,7.58,1
+84.67,arabica,costa rica,eric thormaehlen,various,1200.0,2014,"March 5th, 2014",catuai,washed / wet,green,0.11,0,4,0.0,275,8.0,7.58,1
+84.67,arabica,costa rica,rob tuttle,,,2012,"January 3rd, 2014",,washed / wet,green,,1,10,0.0,1,8.08,7.83,1
+84.67,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,dragon 龍咖啡,1000.0,2013,"December 26th, 2013",typica,washed / wet,green,0.11,0,0,0.0,10,8.0,7.92,1
+84.67,arabica,colombia,compañia colombiana agroindustrial s.a,,1550.0,2013,"December 20th, 2013",caturra,washed / wet,green,,0,0,0.0,250,7.75,7.83,1
+84.67,arabica,kenya,dream together,,2000.0,2012,"September 16th, 2012",sl28,washed / wet,bluish-green,0.11,0,0,0.0,235,7.75,7.92,1
+84.67,arabica,guatemala,juan luis alvarado romero,agropecuaria quiagral,1310.64,2012,"July 17th, 2012",bourbon,washed / wet,green,0.11,0,4,0.0,250,8.0,7.83,1
+84.67,arabica,guatemala,juan luis alvarado romero,valparaiso,1524.0,2012,"July 3rd, 2012",bourbon,washed / wet,green,0.12,0,4,0.0,125,7.67,7.83,1
+84.67,arabica,mexico,organizaciones de productores de cafe colimense,"el nogal, la higuera, los laureles",1200.0,2012,"July 2nd, 2012",typica,washed / wet,,0.13,0,3,0.0,80,7.83,7.58,1
+84.67,arabica,uganda,afca,,1775.0,2012,"February 13th, 2012",other,washed / wet,blue-green,0.11,0,3,0.0,320,7.92,7.83,1
+84.67,arabica,peru,benjamin schmerler,,,,"June 14th, 2011",,,,,0,3,0.0,1,7.67,7.83,1
+84.67,arabica,ethiopia,ethiopia commodity exchange,contact | sidacoop@ethionet.net,1750.0,2009,"June 17th, 2010",,,,0.2,0,3,0.0,300,7.42,7.75,1
+84.58,arabica,kenya,jungle estate,jungle estate,1754.0,,"January 11th, 2018",sl34,washed / wet,blue-green,0.11,0,5,0.0,66,7.92,7.75,1
+84.58,arabica,colombia,racafe & cia s.c.a,,1500.0,2016,"January 10th, 2017",other,washed / wet,blue-green,,0,4,0.0,250,7.83,7.67,1
+84.58,arabica,colombia,racafe & cia s.c.a,,,2016,"December 28th, 2016",caturra,washed / wet,green,,0,5,1.0,125,7.92,7.83,1
+84.58,arabica,kenya,daniel magu,blend,1800.0,2013,"July 21st, 2014",peaberry,washed / wet,bluish-green,0.1,0,2,0.0,100,7.83,7.83,1
+84.58,arabica,guatemala,juan luis alvarado romero,el morito,1524.0,2014,"May 29th, 2014",pacas,washed / wet,green,0.11,0,1,0.0,250,7.75,7.83,1
+84.58,arabica,guatemala,juan luis alvarado romero,el papaturro,1219.2,2014,"March 24th, 2014",bourbon,washed / wet,green,0.09,0,0,0.0,250,8.0,7.92,1
+84.58,arabica,colombia,compañia colombiana agroindustrial s.a,,1550.0,2013,"December 20th, 2013",caturra,washed / wet,,,0,0,0.0,250,7.67,7.67,1
+84.58,arabica,colombia,racafe & cia s.c.a,,1750.0,2013,"December 6th, 2013",caturra,washed / wet,,,0,5,0.0,75,7.75,7.75,1
+84.58,arabica,kenya,taylor winch (coffee) ltd.,,,2013,"August 30th, 2013",sl28,washed / wet,green,,0,0,0.0,11,7.75,7.75,1
+84.58,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2012,"July 17th, 2013",caturra,washed / wet,green,,0,2,0.0,250,7.67,7.83,1
+84.58,arabica,costa rica,lusso lab,la chaparral,1575.0,2012,"March 12th, 2013",bourbon,semi-washed / semi-pulped,bluish-green,0.12,0,2,0.0,1,7.75,7.83,1
+84.58,arabica,colombia,exportadora de cafe condor s.a,various,1800.0,2012,"October 9th, 2012",caturra,washed / wet,green,0.11,0,6,0.0,250,7.42,7.67,1
+84.58,arabica,brazil,nucoffee,fazenda recreio,1300.0,2011,"December 23rd, 2011",bourbon,semi-washed / semi-pulped,green,0.12,0,2,0.0,37,8.0,8.0,1
+84.58,arabica,brazil,nucoffee,fazenda vista alegre,1100.0,2011,"December 3rd, 2011",catuai,semi-washed / semi-pulped,blue-green,0.11,0,1,0.0,35,8.5,8.0,1
+84.5,arabica,costa rica,max gurdian,,1200.0,2017,"November 28th, 2017",caturra,washed / wet,bluish-green,0.1,0,2,0.0,275,7.92,7.67,1
+84.5,arabica,uganda,ecom japan limited,kawacom sipi project,1750.0,2016,"March 14th, 2017",sl14,washed / wet,green,0.11,0,1,0.0,200,7.92,7.75,1
+84.5,arabica,china,yunnan coffee exchange,menglian ban’an coffee processing factory,1680.0,2015,"April 6th, 2016",catimor,washed / wet,green,0.1,0,1,0.0,3,7.75,7.92,1
+84.5,arabica,costa rica,fabian calderon mora,coopetarrazú,1700.0,2014,"July 6th, 2015",caturra,washed / wet,green,0.11,0,0,0.0,250,7.92,7.83,1
+84.5,arabica,colombia,federacion nacional de cafeteros,,1800.0,2015,"June 5th, 2015",other,washed / wet,green,0.12,1,0,0.0,275,8.08,7.67,1
+84.5,arabica,china,eric wu,"puer jiangcheng fuwang coffee biotechnology co., ltd",1100.0,2013,"June 16th, 2014",other,washed / wet,green,,0,2,0.0,1,7.67,8.0,1
+84.5,arabica,guatemala,juan luis alvarado romero,el sacramento,1310.64,2013,"February 26th, 2013",bourbon,washed / wet,green,0.11,0,2,0.0,250,8.17,7.83,1
+84.5,arabica,kenya,dream together,rumukia farmers,2000.0,2012,"September 16th, 2012",sl28,washed / wet,blue-green,0.11,0,0,0.0,235,7.92,7.83,1
+84.5,arabica,mexico,maria imelda uscanga martinez,la barranca,1350.0,2012,"July 11th, 2012",typica,washed / wet,green,0.12,0,0,0.0,56,8.0,7.92,1
+84.5,arabica,mexico,alfredo bojalil,finca el retiro,1500.0,2012,"June 6th, 2012",typica,washed / wet,,0.11,0,4,0.0,250,7.92,7.83,1
+84.5,arabica,guatemala,juan luis alvarado romero,nueva granada,,2012,"February 16th, 2012",bourbon,washed / wet,green,0.11,0,2,0.0,250,7.67,8.0,1
+84.5,arabica,brazil,daniel friedlander,,,,"March 23rd, 2011",,,,,0,4,0.0,27,7.81,7.81,1
+84.5,arabica,brazil,alexandra katona-carroll,,,,"March 22nd, 2011",,,,,2,0,0.0,320,8.17,7.67,1
+84.42,arabica,costa rica,max gurdian,several farmers,1300.0,2016,"March 23rd, 2017",caturra,washed / wet,blue-green,0.1,0,3,0.0,275,7.58,7.83,1
+84.42,arabica,indonesia,aulia arif syahri,darmawi,1400.0,2017,"March 14th, 2017",mandheling,other,blue-green,,0,3,0.0,200,7.67,7.67,1
+84.42,arabica,colombia,carcafe ltda ci,,,2015,"January 25th, 2016",caturra,natural / dry,green,,0,1,0.0,304,7.92,7.83,1
+84.42,arabica,colombia,racafe & cia s.c.a,,1775.0,2014,"July 9th, 2014",caturra,washed / wet,green,,0,3,0.0,275,7.92,7.75,1
+84.42,arabica,taiwan,kao ming lee,tropica galliard,1200.0,2012,"July 10th, 2013",typica,washed / wet,blue-green,0.11,0,0,0.0,2,7.83,7.83,1
+84.42,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"January 21st, 2013",hawaiian kona,natural / dry,blue-green,0.11,0,1,0.0,5,7.92,7.92,1
+84.42,arabica,mexico,maria amalia guadalupe toriello elorza,finca la chiripa,900.0,2012,"June 6th, 2012",pacamara,washed / wet,,0.12,2,4,0.0,69,7.75,7.92,1
+84.42,arabica,ethiopia,ethiopia commodity exchange,phone number | 0911-513824 email: gmt.ft,,2009,"June 17th, 2010",,,,0.2,0,2,0.0,360,7.5,7.75,1
+84.33,arabica,kenya,lydiah mwangi,kigwandi,1800.0,2017,"August 3rd, 2017",sl28,washed / wet,green,0.11,0,4,0.0,150,7.33,7.58,1
+84.33,arabica,honduras,bismarck castro,las cuchillas,1500.0,2016,"May 11th, 2017",caturra,,green,0.1,0,3,0.0,275,7.92,8.0,1
+84.33,arabica,colombia,raúl vargas,,,2016,"February 20th, 2017",caturra,washed / wet,green,,0,5,3.0,275,7.58,7.75,1
+84.33,arabica,honduras,bismarck castro,los hicaques,1500.0,2016,"April 4th, 2016",catuai,washed / wet,green,0.11,0,2,1.0,275,7.58,7.92,1
+84.33,arabica,colombia,racafe & cia s.c.a,,,2016,"February 16th, 2016",,,,,0,4,2.0,275,7.67,7.67,1
+84.33,arabica,colombia,carcafe ltda ci,,442.0,2015,"April 29th, 2015",caturra,natural / dry,green,0.11,6,0,0.0,250,7.75,7.67,1
+84.33,arabica,colombia,exportadora de cafe condor s.a,,1800.0,2013,"July 19th, 2013",caturra,washed / wet,green,,0,0,0.0,275,7.75,7.58,1
+84.33,arabica,mexico,victor hugo melchor cordova,la distancia,1700.0,2012,"July 27th, 2012",typica,washed / wet,blue-green,0.12,0,1,0.0,100,8.0,7.75,1
+84.33,arabica,brazil,nucoffee,santa alina,1275.0,2011,"October 28th, 2011",yellow bourbon,,,,0,4,0.0,75,8.17,8.0,1
+84.33,arabica,brazil,nucoffee,fazenda baipendi,1050.0,2011,"October 28th, 2011",,,,0.02,0,2,0.0,80,8.0,8.0,1
+84.33,arabica,ethiopia,benjamin schmerler,,1493.52,,"June 14th, 2011",,,,,0,1,0.0,1,7.75,7.75,1
+84.33,arabica,guatemala,the coffee source inc.,las minas,1386.84,2009,"April 30th, 2010",,,,0.04,1,1,0.0,250,7.5,7.67,1
+84.25,arabica,taiwan,"lin, che-hao krude 林哲豪",馨晴咖啡 good mood coffee,1000.0,2016,"August 10th, 2017",typica,washed / wet,blue-green,0.12,0,0,0.0,10,7.92,7.75,1
+84.25,arabica,thailand,松澤宏樹 koju matsuzawa,matsuzawa coffee,1200.0,2015,"November 2nd, 2016",catimor,natural / dry,green,0.12,0,0,0.0,20,7.83,7.75,1
+84.25,arabica,colombia,carcafe ltda ci,,2560.0,2016,"August 5th, 2016",caturra,natural / dry,green,0.11,0,2,0.0,275,7.83,7.58,1
+84.25,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2016,"May 23rd, 2016",caturra,washed / wet,green,0.11,0,4,4.0,230,7.75,7.75,1
+84.25,arabica,guatemala,juan luis alvarado romero,finca san vicente,1099.4136,2015,"April 6th, 2016",caturra,washed / wet,green,0.1,0,1,0.0,275,7.75,7.92,1
+84.25,arabica,china,yunnan coffee exchange,menglian county nayun town mangzhang coffee farm,1400.0,2015,"April 6th, 2016",catimor,natural / dry,green,0.1,0,1,0.0,3,7.83,7.83,1
+84.25,arabica,colombia,racafe & cia s.c.a,,1775.0,2015,"November 19th, 2015",caturra,washed / wet,green,0.11,0,3,0.0,275,7.67,7.67,1
+84.25,arabica,colombia,racafe & cia s.c.a,,1775.0,2015,"October 26th, 2015",caturra,washed / wet,green,0.12,4,2,0.0,248,7.83,7.67,1
+84.25,arabica,colombia,federacion nacional de cafeteros,,1800.0,2015,"June 5th, 2015",other,washed / wet,green,0.12,0,0,0.0,275,7.83,7.75,1
+84.25,arabica,colombia,carcafe ltda ci,,442.0,2015,"April 29th, 2015",caturra,natural / dry,green,0.12,3,0,0.0,250,7.42,7.67,1
+84.25,arabica,"tanzania, united republic of",tembo coffee company ltd,jacksom mwasenga,1620.0,2014,"December 12th, 2014",other,washed / wet,green,0.12,0,7,0.0,10,7.83,7.67,1
+84.25,arabica,"tanzania, united republic of",taylor winch (t) ltd,suma jkt itende,1600.0,2014,"December 12th, 2014",other,washed / wet,green,0.12,0,2,0.0,65,7.83,7.75,1
+84.25,arabica,guatemala,juan luis alvarado romero,el papaturro,1219.2,2014,"August 21st, 2014",bourbon,other,green,0.1,0,1,0.0,250,7.83,7.83,1
+84.25,arabica,colombia,exportadora de cafe condor s.a,,1700.0,2013,"October 1st, 2013",caturra,washed / wet,green,0.11,0,2,0.0,250,7.58,7.5,1
+84.25,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"December 11th, 2012",hawaiian kona,natural / dry,bluish-green,0.11,1,1,0.0,7,7.33,7.92,1
+84.25,arabica,mexico,jesus salazar velasco,pante carajillo,1450.0,2012,"September 11th, 2012",typica,semi-washed / semi-pulped,green,0.12,0,1,0.0,10,7.83,7.92,1
+84.25,arabica,mexico,manuel herrera juarez,finca los barreales,1170.0,2012,"April 9th, 2012",bourbon,washed / wet,green,0.12,0,0,0.0,20,7.83,7.83,1
+84.25,arabica,mexico,alfredo bojalil,finca santa teresa,1400.0,2012,"April 2nd, 2012",bourbon,washed / wet,bluish-green,0.1,0,4,0.0,250,7.83,7.92,1
+84.25,arabica,uganda,afca,,1700.0,2012,"February 13th, 2012",other,natural / dry,green,0.13,4,29,0.0,1,8.17,7.75,1
+84.17,arabica,guatemala,juan luis alvarado romero,piamonte,1700.0,2017,"June 1st, 2017",bourbon,washed / wet,green,0.13,0,1,0.0,50,7.75,7.83,1
+84.17,arabica,colombia,racafe & cia s.c.a,,,2016,"August 19th, 2016",caturra,washed / wet,green,,0,2,0.0,250,7.83,7.75,1
+84.17,arabica,costa rica,wayner jimenez,los girasoles,1700.0,2016,"August 19th, 2016",caturra,washed / wet,bluish-green,0.09,0,2,0.0,150,7.92,7.75,1
+84.17,arabica,guatemala,juan luis alvarado romero,finca la joya,1116.7872,2016,"June 23rd, 2016",caturra,washed / wet,green,0.11,0,6,0.0,275,7.75,7.75,1
+84.17,arabica,guatemala,juan luis alvarado romero,santo tomas pachuj,1565.0,2016,"June 1st, 2016",caturra,washed / wet,green,0.1,0,10,1.0,377,7.75,7.92,1
+84.17,arabica,guatemala,juan luis alvarado romero,chapultepec,3280.0,2016,"June 1st, 2016",bourbon,washed / wet,green,0.1,0,2,0.0,130,7.58,7.83,1
+84.17,arabica,colombia,racafe & cia s.c.a,,1775.0,2015,"August 18th, 2015",caturra,washed / wet,bluish-green,,0,0,0.0,275,8.0,7.5,1
+84.17,arabica,nicaragua,cooperativa el gorrion r.l,las nubes,1000.0,2015,"August 3rd, 2015",caturra,natural / dry,bluish-green,0.12,0,0,0.0,275,7.67,7.83,1
+84.17,arabica,brazil,cafebras,pantano,1150.0,2015,"April 24th, 2015",catuai,natural / dry,,,0,16,0.0,305,7.67,7.75,1
+84.17,arabica,costa rica,"ceca, s.a.",gamboa,1850.0,2014,"April 10th, 2015",caturra,washed / wet,blue-green,,0,0,0.0,320,7.67,7.75,1
+84.17,arabica,ethiopia,asefa dukamo keroma,asefa dukamo coffee plantation,1606.5,2014,"March 26th, 2015",gesha,natural / dry,green,0.1,0,5,0.0,320,7.5,7.92,1
+84.17,arabica,"tanzania, united republic of",selian coffee estate,selian coffee estate,1400.0,2014,"December 12th, 2014",other,washed / wet,green,0.13,0,0,0.0,10,7.92,7.75,1
+84.17,arabica,colombia,olam agro colombia,,1530.0,2014,"October 15th, 2014",other,washed / wet,green,0.12,0,4,0.0,250,7.67,7.5,1
+84.17,arabica,guatemala,chris finch,,,2013,"July 16th, 2014",,washed / wet,bluish-green,0.11,0,0,0.0,275,7.67,7.75,1
+84.17,arabica,kenya,itochu corporation,,250.5,2013,"November 7th, 2013",sl28,washed / wet,green,0.08,0,0,0.0,300,7.58,7.75,1
+84.17,arabica,brazil,owen carver,café do paraíso,1038.5,2012,"May 20th, 2013",mundo novo,natural / dry,green,0.11,0,3,0.0,1,7.58,7.83,1
+84.17,arabica,guatemala,juan luis alvarado romero,la union monte verde,1310.64,2013,"May 9th, 2013",bourbon,washed / wet,green,0.11,0,4,0.0,250,7.92,7.75,1
+84.17,arabica,el salvador,atlantic specialty coffee,el majahual,1500.0,2013,"March 18th, 2013",bourbon,natural / dry,bluish-green,0.11,0,2,0.0,275,8.42,8.08,1
+84.17,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2012,"October 19th, 2012",caturra,washed / wet,green,,0,2,0.0,250,7.75,7.75,1
+84.17,arabica,guatemala,juan luis alvarado romero,el limon,,2012,"March 26th, 2012",catuai,natural / dry,bluish-green,0.11,0,2,0.0,275,7.83,7.5,1
+84.17,arabica,uganda,afca,,1600.0,2012,"February 13th, 2012",other,washed / wet,green,0.11,0,1,0.0,320,7.83,7.75,1
+84.13,arabica,indonesia,pt.royal pacific indah international,"mus, eman",,2017,"May 24th, 2017",mandheling,natural / dry,bluish-green,0.12,0,0,0.0,2,7.81,7.88,1
+84.08,arabica,colombia,carcafe ltda ci,,442.0,2017,"November 9th, 2017",caturra,washed / wet,green,,1,3,3.0,275,7.83,7.5,1
+84.08,arabica,taiwan,"lin, che-hao krude 林哲豪",chang yu liang 張玉良,968.0,2016,"May 18th, 2016",typica,washed / wet,bluish-green,0.1,0,4,0.0,10,7.58,7.67,1
+84.08,arabica,guatemala,juan luis alvarado romero,la esperanza y anexos,,2016,"April 27th, 2016",bourbon,washed / wet,green,0.1,0,4,0.0,50,8.0,7.75,1
+84.08,arabica,colombia,racafe & cia s.c.a,,1775.0,2014,"November 5th, 2014",caturra,washed / wet,,,0,2,0.0,200,7.92,7.75,1
+84.08,arabica,guatemala,lusso lab,aprocafi,1550.0,2014,"June 16th, 2014",bourbon,washed / wet,bluish-green,0.1,0,10,0.0,1,7.58,7.75,1
+84.08,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"January 24th, 2013",hawaiian kona,natural / dry,green,0.11,1,9,0.0,14,7.83,7.75,1
+84.08,arabica,mexico,andres martinez leon,la lagunilla,1480.0,2012,"September 4th, 2012",typica,washed / wet,green,0.11,1,10,0.0,300,7.67,7.75,1
+84.08,arabica,ethiopia,steven kil,,1800.0,2012,"August 17th, 2012",other,natural / dry,,0.09,0,15,0.0,100,7.92,7.92,1
+84.0,arabica,costa rica,amanda powers,,,2017,"January 11th, 2018",,washed / wet,,0.08,1,13,2.0,275,7.58,7.75,1
+84.0,arabica,ethiopia,kyagalanyi coffee ltd,kerchanshe,1800.0,2017,"June 5th, 2017",gesha,natural / dry,green,0.11,3,1,11.0,320,7.83,7.75,1
+84.0,arabica,honduras,bismarck castro,las cuchillas,1500.0,2017,"May 11th, 2017",caturra,washed / wet,green,0.1,0,5,0.0,275,7.42,7.83,1
+84.0,arabica,guatemala,juan luis alvarado romero,finca los cerros y anexos,1706.88,2015,"June 10th, 2015",caturra,washed / wet,green,0.12,0,7,0.0,275,7.67,7.83,1
+84.0,arabica,colombia,olam agro colombia,,1600.0,2014,"December 18th, 2014",other,washed / wet,green,0.11,2,7,0.0,250,7.67,7.67,1
+84.0,arabica,guatemala,juan luis alvarado romero,el papaturro,1219.2,2014,"August 8th, 2014",bourbon,natural / dry,green,0.1,0,1,0.0,250,7.92,7.67,1
+84.0,arabica,guatemala,juan luis alvarado romero,el papaturro,1219.2,2014,"June 27th, 2014",bourbon,other,green,0.1,0,0,0.0,250,7.75,7.83,1
+84.0,arabica,colombia,olam agro colombia,,1480.0,2014,"May 27th, 2014",,washed / wet,green,0.12,0,0,0.0,250,7.67,7.75,1
+84.0,arabica,colombia,compañia colombiana agroindustrial s.a,,1450.0,2014,"May 27th, 2014",caturra,natural / dry,green,0.12,0,0,0.0,250,7.58,7.42,1
+84.0,arabica,colombia,racafe & cia s.c.a,,1775.0,2014,"April 8th, 2014",caturra,washed / wet,green,0.12,0,3,0.0,138,7.67,7.67,1
+84.0,arabica,ethiopia,lusso lab,,1550.0,2013,"January 17th, 2014",other,natural / dry,green,0.09,4,40,0.0,50,7.75,7.75,1
+84.0,arabica,brazil,ipanema coffees,fazenda rio verde,1260.0,2013,"January 2nd, 2014",yellow bourbon,natural / dry,green,0.1,0,0,0.0,320,7.58,7.83,1
+84.0,arabica,colombia,exportadora de cafe condor s.a,,1700.0,2013,"June 21st, 2013",caturra,washed / wet,green,0.11,0,1,0.0,270,7.67,7.83,1
+84.0,arabica,kenya,ibero kenya limited,,1200.0,2012,"March 8th, 2013",sl34,washed / wet,green,,0,2,0.0,300,7.67,7.83,1
+84.0,arabica,thailand,doi tung development project,doi tung development project,,2012,"June 21st, 2012",other,washed / wet,green,0.12,0,0,0.0,2,7.92,8.17,1
+84.0,arabica,kenya,taylor winch (coffee) ltd.,-,1650.0,2012,"May 31st, 2012",sl28,washed / wet,bluish-green,,0,0,0.0,150,7.67,7.75,1
+84.0,arabica,uganda,afca,,1700.0,2012,"February 13th, 2012",other,washed / wet,green,0.1,10,26,0.0,320,7.92,7.75,1
+84.0,arabica,thailand,doi tung development project,doi tung development project,,2011,"August 16th, 2011",,,,0.06,0,0,0.0,1,7.58,7.75,1
+83.92,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,,0,3,0.0,320,7.5,7.75,1
+83.92,arabica,mexico,cafes tomari sa de cv,cafetal,1300.0,2017,"July 3rd, 2017",mundo novo,washed / wet,green,0.11,0,5,0.0,200,7.83,7.83,1
+83.92,arabica,thailand,sarawut premjit,saveg coffee farm,1350.0,2015,"October 18th, 2016",catimor,natural / dry,bluish-green,0.1,0,1,0.0,45,7.67,7.75,1
+83.92,arabica,brazil,ipanema coffees,capoeirinha,934.0,2016,"August 16th, 2016",bourbon,natural / dry,green,0.11,0,7,2.0,320,7.58,7.67,1
+83.92,arabica,taiwan,"lin, che-hao krude 林哲豪",tsoustructive garden 鄒築園,1200.0,2015,"May 18th, 2016",typica,washed / wet,green,0.11,0,3,0.0,20,7.83,7.75,1
+83.92,arabica,colombia,carcafe ltda ci,,442.0,2016,"February 11th, 2016",,,green,0.11,1,2,0.0,250,7.75,7.67,1
+83.92,arabica,colombia,almacafe,,,2016,"January 21st, 2016",,,,,1,5,3.0,226,7.75,7.58,1
+83.92,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,very famous intl.名門義理國際股份有限公司,,2014,"November 7th, 2015",,natural / dry,blue-green,,0,0,0.0,1,7.75,7.75,1
+83.92,arabica,colombia,federacion nacional de cafeteros,,,2015,"August 18th, 2015",,washed / wet,,,0,0,0.0,275,7.92,7.67,1
+83.92,arabica,colombia,federacion nacional de cafeteros,,,2014,"March 12th, 2015",,washed / wet,,,1,1,0.0,275,7.83,7.75,1
+83.92,arabica,colombia,racafe & cia s.c.a,,1775.0,2014,"December 12th, 2014",caturra,washed / wet,green,,0,1,0.0,275,7.75,7.58,1
+83.92,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,神谷山莊園,950.0,2014,"November 23rd, 2014",typica,washed / wet,green,0.06,0,0,0.0,10,8.0,7.92,1
+83.92,arabica,colombia,compañia colombiana agroindustrial s.a,,1550.0,2014,"January 17th, 2014",caturra,natural / dry,green,0.12,0,3,0.0,250,7.67,7.83,1
+83.92,arabica,mexico,oscar ortega carballo,finca cuetzalingo,900.0,2012,"July 3rd, 2012",typica,washed / wet,blue-green,0.12,10,32,0.0,48,7.67,7.75,1
+83.92,arabica,mexico,alfredo bojalil,finca sant rosa,1500.0,2012,"June 6th, 2012",typica,washed / wet,,0.11,0,2,0.0,250,7.5,7.67,1
+83.92,arabica,mexico,organizaciones de productores de cafe colimense,comunidad la yerbabuena,1400.0,2012,"April 2nd, 2012",typica,washed / wet,green,,0,2,0.0,20,7.75,7.92,1
+83.83,arabica,colombia,carcafe ltda ci,,2527.0,2017,"June 30th, 2017",caturra,washed / wet,green,,1,6,0.0,275,7.92,7.58,1
+83.83,arabica,colombia,racafe & cia s.c.a,,,2016,"March 14th, 2017",caturra,,green,,1,0,2.0,275,7.83,7.67,1
+83.83,arabica,costa rica,"ceca, s.a.",gamboa,1850.0,2015,"June 6th, 2016",caturra,washed / wet,blue-green,,0,0,0.0,275,7.67,7.67,1
+83.83,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2016,"May 23rd, 2016",bourbon,washed / wet,green,0.11,0,6,7.0,100,7.75,7.75,1
+83.83,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,優遊吧斯股份有限公司yuyupas international corp.,1200.0,2016,"February 23rd, 2016",,,,,0,0,0.0,167,7.75,7.67,1
+83.83,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,0,0.0,320,7.25,7.58,1
+83.83,arabica,taiwan,"lin, che-hao krude 林哲豪",鄉舍咖啡 hometown coffee,525.0,2014,"April 30th, 2015",typica,washed / wet,green,,0,1,0.0,8,7.67,7.75,1
+83.83,arabica,ethiopia,yasmin cofffee plantation plc,,1676.5,2014,"March 31st, 2015",,natural / dry,green,0.12,0,4,0.0,320,7.75,7.75,1
+83.83,arabica,brazil,ipanema coffees,rio verde,1200.0,2014,"October 16th, 2014",bourbon,semi-washed / semi-pulped,green,,0,1,0.0,300,7.67,7.67,1
+83.83,arabica,costa rica,eric thormaehlen,various,1300.0,2013,"June 9th, 2014",catuai,washed / wet,green,0.1,0,3,0.0,250,7.83,7.42,1
+83.83,arabica,guatemala,juan luis alvarado romero,el papaturro,1219.2,2014,"May 22nd, 2014",bourbon,washed / wet,green,0.1,0,1,0.0,250,7.58,7.83,1
+83.83,arabica,brazil,ipanema coffees,fazenda rio verde,1260.0,2013,"December 26th, 2013",yellow bourbon,natural / dry,green,0.1,0,0,0.0,320,7.92,7.5,1
+83.83,arabica,ecuador,garet alban,finca el trueno,800.0,2013,"October 4th, 2013",,natural / dry,bluish-green,0.09,0,0,0.0,1,7.5,7.67,1
+83.83,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"September 3rd, 2013",caturra,washed / wet,green,0.11,0,1,0.0,250,7.67,7.58,1
+83.83,arabica,guatemala,juan luis alvarado romero,finca el morito,1310.64,2013,"April 26th, 2013",bourbon,washed / wet,green,0.11,0,3,0.0,250,7.5,7.83,1
+83.83,arabica,mexico,filemon mendoza campos,predio cañada del encino,1218.0,2012,"July 26th, 2012",bourbon,natural / dry,green,0.1,0,2,0.0,20,7.67,8.0,1
+83.83,arabica,mexico,alfredo bojalil,finca santa teresa,1300.0,2012,"June 6th, 2012",pacas,natural / dry,,0.11,0,4,0.0,250,7.67,7.58,1
+83.83,arabica,brazil,jacques pereira carneiro,fazenda do sertao,1250.0,2011,"December 21st, 2011",yellow bourbon,semi-washed / semi-pulped,green,0.12,0,3,0.0,300,7.83,7.83,1
+83.83,arabica,thailand,doi chaang coffee company,"doi chaang coffee original co.,ltd",1499.9208,2011,"September 20th, 2011",,,,0.02,0,2,0.0,175,7.75,7.75,1
+83.83,arabica,thailand,doi tung development project,doi tung development project,,2011,"August 16th, 2011",,,,0.01,0,0,0.0,1,7.5,7.83,1
+83.83,arabica,ethiopia,ethiopia commodity exchange,"phone number | 0911-51-08-01, email | at",,2010,"June 17th, 2010",,,,0.1,0,3,0.0,300,7.58,7.83,1
+83.75,arabica,kenya,kennedy macharia,,1800.0,,"January 11th, 2018",sl28,washed / wet,green,0.11,0,2,0.0,200,7.75,7.58,1
+83.75,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,0.11,0,5,0.0,320,7.67,7.67,1
+83.75,arabica,colombia,carcafe ltda ci,,442.0,2017,"September 28th, 2017",caturra,washed / wet,green,0.11,0,1,0.0,275,7.83,7.83,1
+83.75,arabica,taiwan,"lin, che-hao krude 林哲豪",崁頭山咖啡館 (kan tou mountain coffee),750.0,2016,"June 6th, 2017",typica,natural / dry,green,,0,0,0.0,10,7.67,7.67,1
+83.75,arabica,colombia,racafe & cia s.c.a,,,2016,"February 15th, 2017",,washed / wet,green,,1,4,0.0,275,7.92,7.75,1
+83.75,arabica,china,yunnan coffee exchange,pu’er specialty coffee cupping center,1650.0,2015,"April 6th, 2016",catimor,washed / wet,green,0.1,0,2,1.0,3,7.83,7.75,1
+83.75,arabica,colombia,carcafe ltda ci,,442.0,2015,"November 27th, 2015",caturra,natural / dry,green,,0,0,0.0,250,7.75,7.67,1
+83.75,arabica,uganda,nile highland arabica coffee farmers,erussi farmers group,1400.0,2013,"June 30th, 2014",bourbon,natural / dry,green,0.12,0,0,0.0,320,8.0,7.92,1
+83.75,arabica,united states (puerto rico),german negron,hacienda caracolillo,853.44,2013,"June 9th, 2014",other,washed / wet,green,0.12,0,1,0.0,18,7.83,7.83,1
+83.75,arabica,colombia,racafe & cia s.c.a,,1775.0,2014,"February 5th, 2014",caturra,washed / wet,green,,0,5,0.0,100,7.67,7.67,1
+83.75,arabica,colombia,olam agro colombia,,1550.0,2014,"January 24th, 2014",other,washed / wet,green,,0,3,0.0,250,7.67,7.42,1
+83.75,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"November 22nd, 2013",caturra,washed / wet,blue-green,,0,1,0.0,250,7.58,7.67,1
+83.75,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"August 27th, 2013",caturra,washed / wet,green,0.11,0,3,0.0,275,7.75,7.67,1
+83.75,arabica,united states (hawaii),kona pacific farmers cooperative,,,2013,"May 2nd, 2013",hawaiian kona,natural / dry,bluish-green,,0,0,0.0,12,7.25,7.42,1
+83.75,arabica,mexico,saul m. hernandez ramirez,naranjal,700.0,2012,"September 27th, 2012",caturra,natural / dry,,0.13,5,5,0.0,10,7.83,7.58,1
+83.75,arabica,guatemala,the coffee source inc.,several farms,1300.0,2012,"May 24th, 2012",caturra,washed / wet,bluish-green,0.11,0,1,0.0,250,7.67,7.58,1
+83.75,arabica,colombia,carcafe ltda ci,,1600.0,2011,"April 20th, 2011",,,,0.1,0,1,0.0,275,7.83,7.83,1
+83.75,arabica,colombia,exportadora de cafe condor s.a,,1600.0,,"February 9th, 2011",,,,0.06,0,1,0.0,250,7.75,7.67,1
+83.75,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"June 29th, 2010",,,,,0,0,0.0,4,7.83,7.67,1
+83.67,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,0.11,0,2,0.0,320,7.67,7.83,1
+83.67,arabica,kenya,kennedy macharia,,1700.0,2017,"September 1st, 2017",sl28,washed / wet,bluish-green,0.11,0,0,0.0,200,8.08,7.67,1
+83.67,arabica,honduras,bismarck castro,los hicaques,1400.0,2016,"May 11th, 2017",caturra,washed / wet,green,0.1,0,2,0.0,285,7.5,7.5,1
+83.67,arabica,nicaragua,"comercial internacional exportadora, s.a.",santa matilde,1250.0,2016,"May 11th, 2017",caturra,washed / wet,green,0.1,0,3,0.0,275,7.67,7.75,1
+83.67,arabica,brazil,ipanema coffees,capoeirinha,934.0,2016,"August 16th, 2016",bourbon,natural / dry,green,0.11,0,3,2.0,320,7.58,7.75,1
+83.67,arabica,taiwan,"lin, che-hao krude 林哲豪",tsoustructive garden 鄒築園,1200.0,2015,"May 18th, 2016",caturra,natural / dry,bluish-green,0.1,0,0,0.0,20,7.5,7.67,1
+83.67,arabica,costa rica,"ceca, s.a.",,1350.0,,"March 14th, 2016",,,blue-green,0.11,0,1,0.0,275,7.33,7.67,1
+83.67,arabica,thailand,doi tung development project,,800.0,2014,"June 9th, 2015",,washed / wet,bluish-green,0.12,0,0,0.0,1,7.5,7.75,1
+83.67,arabica,colombia,rob stephen,,1625.0,2014,"November 21st, 2014",caturra,washed / wet,,0.11,0,4,0.0,100,7.5,7.75,1
+83.67,arabica,guatemala,juan luis alvarado romero,finca las cuevitas,1356.6648,2014,"February 27th, 2014",bourbon,washed / wet,green,0.1,0,0,0.0,275,8.0,7.5,1
+83.67,arabica,colombia,exportadora de cafe condor s.a,various,1750.0,2013,"October 29th, 2013",caturra,washed / wet,green,,0,3,0.0,250,7.83,7.75,1
+83.67,arabica,colombia,racafe & cia s.c.a,,1900.0,2013,"August 16th, 2013",caturra,washed / wet,green,,0,1,0.0,250,7.67,7.67,1
+83.67,arabica,guatemala,juan luis alvarado romero,la union monte verde,1310.64,2013,"May 30th, 2013",bourbon,washed / wet,green,0.12,1,3,0.0,250,7.67,7.67,1
+83.67,arabica,guatemala,juan luis alvarado romero,el sacramento,1310.64,2013,"February 26th, 2013",bourbon,washed / wet,green,0.11,0,2,0.0,250,7.83,7.67,1
+83.67,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2012,"November 22nd, 2012",caturra,washed / wet,green,0.11,0,1,0.0,250,7.75,7.75,1
+83.67,arabica,guatemala,the coffee source inc.,finca quequesquez,1450.0,2012,"August 23rd, 2012",caturra,natural / dry,green,0.11,0,1,0.0,250,8.17,8.17,1
+83.67,arabica,guatemala,juan luis alvarado romero,agropecuaria quiagral,1310.64,2012,"July 9th, 2012",bourbon,washed / wet,green,0.11,0,13,0.0,250,7.67,8.17,1
+83.67,arabica,mexico,juan luis ortega carballo,finca apoxtla,1100.0,2012,"July 2nd, 2012",typica,washed / wet,green,0.12,4,11,0.0,48,7.67,7.5,1
+83.67,arabica,indonesia,ekai international company ltd.,"ijen highland, east java",1400.0,2012,"May 23rd, 2012",typica,washed / wet,green,0.12,0,0,0.0,10,8.17,7.67,1
+83.67,arabica,guatemala,juan luis alvarado romero,finca medina,1524.0,2012,"April 30th, 2012",caturra,washed / wet,green,0.1,0,0,0.0,250,7.67,7.5,1
+83.67,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"April 21st, 2011",,,,,0,0,0.0,3,7.75,8.0,1
+83.58,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,0.11,0,5,0.0,320,7.58,7.67,1
+83.58,arabica,guatemala,juan luis alvarado romero,finca santa clara,1128.3696,2016,"July 5th, 2016",caturra,washed / wet,green,0.11,0,0,1.0,275,7.75,7.75,1
+83.58,arabica,colombia,racafe & cia s.c.a,,,2016,"April 15th, 2016",caturra,washed / wet,green,0.11,0,4,0.0,275,7.75,7.75,1
+83.58,arabica,china,yunnan coffee exchange,menglian mang pan professional cooperative,1100.0,2015,"April 6th, 2016",catimor,washed / wet,green,0.1,0,4,1.0,3,7.67,7.58,1
+83.58,arabica,colombia,racafe & cia s.c.a,,1775.0,2015,"November 19th, 2015",caturra,washed / wet,green,0.12,0,3,0.0,275,7.67,7.75,1
+83.58,arabica,mexico,andreas kussmaul,exportadora café california,1200.0,2014,"May 12th, 2015",caturra,washed / wet,green,0.12,1,13,0.0,275,7.75,7.75,1
+83.58,arabica,ethiopia,essencecoffee,lomi tasha,1850.0,2014,"March 25th, 2015",other,washed / wet,,,0,7,0.0,250,7.75,7.67,1
+83.58,arabica,uganda,bulamburi coffee farmers association,bulamburi coffee farmers,1800.0,2013,"June 27th, 2014",sl14,washed / wet,green,0.12,0,5,0.0,100,7.67,7.67,1
+83.58,arabica,colombia,compañia colombiana agroindustrial s.a,,1600.0,2014,"June 24th, 2014",caturra,natural / dry,green,,0,0,0.0,250,7.67,7.58,1
+83.58,arabica,colombia,compañia colombiana agroindustrial s.a,,1550.0,2014,"March 13th, 2014",caturra,washed / wet,green,0.12,0,1,0.0,250,7.67,7.58,1
+83.58,arabica,colombia,compañia colombiana agroindustrial s.a,,1550.0,2014,"March 21st, 2014",caturra,washed / wet,,,0,0,0.0,250,7.75,7.58,1
+83.58,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,dragon coffee 龍咖啡,1000.0,2013,"December 26th, 2013",typica,other,green,0.11,0,0,0.0,10,7.75,7.75,1
+83.58,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"August 31st, 2012",caturra,washed / wet,green,0.11,0,3,0.0,275,7.67,7.67,1
+83.58,arabica,mexico,alfredo bojalil,ojo de agua,1000.0,2012,"June 6th, 2012",typica,washed / wet,,0.12,0,2,0.0,250,7.83,7.67,1
+83.58,arabica,colombia,carcafe ltda ci,,2136.0,2012,"April 2nd, 2012",caturra,natural / dry,green,0.11,0,4,0.0,250,7.67,7.58,1
+83.58,arabica,brazil,nucoffee,fazenda jericó,1100.0,2012,"January 23rd, 2012",catuai,semi-washed / semi-pulped,blue-green,0.12,0,2,0.0,33,7.83,7.75,1
+83.5,arabica,colombia,carcafe ltda ci,,1799.0,2016,"February 20th, 2017",caturra,washed / wet,bluish-green,,0,5,0.0,50,7.75,7.58,1
+83.5,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,南投縣魚池鄉水社村中正路63-1號,,2016,"February 13th, 2017",,,blue-green,0.11,0,0,0.0,1,7.58,7.58,1
+83.5,arabica,costa rica,"ceca, s.a.",,1850.0,2015,"June 6th, 2016",caturra,washed / wet,blue-green,,0,0,0.0,245,7.92,7.42,1
+83.5,arabica,colombia,carcafe ltda ci,,1000.0,2016,"April 7th, 2016",caturra,natural / dry,green,,0,0,0.0,250,7.75,7.58,1
+83.5,arabica,guatemala,juan luis alvarado romero,la esperanza,1219.2,2016,"March 16th, 2016",bourbon,washed / wet,bluish-green,0.1,0,5,2.0,250,7.67,7.75,1
+83.5,arabica,colombia,racafe & cia s.c.a,,1775.0,2015,"November 19th, 2015",caturra,washed / wet,green,0.12,0,4,0.0,180,7.58,7.58,1
+83.5,arabica,"tanzania, united republic of",damari absalome,ano family,1400.0,2015,"November 16th, 2015",ruiru 11,washed / wet,green,0.13,0,21,0.0,5,7.75,7.67,1
+83.5,arabica,indonesia,aulia arif syahri,yusrin,1500.0,2015,"September 14th, 2015",sumatra,semi-washed / semi-pulped,bluish-green,0.13,0,8,0.0,200,7.25,7.67,1
+83.5,arabica,ethiopia,debesa agro industry plc,,1600.0,2014,"March 31st, 2015",,natural / dry,,0.1,1,18,0.0,320,7.67,7.75,1
+83.5,arabica,colombia,federacion nacional de cafeteros,,,2014,"March 12th, 2015",,washed / wet,,,1,0,0.0,275,7.67,7.42,1
+83.5,arabica,colombia,exportadora de cafe condor s.a,,1850.0,2014,"January 22nd, 2015",caturra,washed / wet,green,0.11,0,0,0.0,275,8.0,7.58,1
+83.5,arabica,guatemala,the coffee source inc.,several,1400.0,2013,"December 18th, 2014",caturra,washed / wet,green,0.1,0,0,0.0,250,7.58,7.75,1
+83.5,arabica,colombia,compañia colombiana agroindustrial s.a,,1650.0,2014,"August 11th, 2014",caturra,washed / wet,,,2,0,0.0,250,7.75,7.58,1
+83.5,arabica,honduras,,los hicaques,1350.0,2014,"April 8th, 2014",caturra,natural / dry,green,0.1,0,3,0.0,275,7.67,7.5,1
+83.5,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"April 26th, 2013",caturra,washed / wet,green,,1,1,0.0,250,7.58,7.75,1
+83.5,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"May 24th, 2013",caturra,washed / wet,green,0.11,0,2,,250,7.58,7.67,1
+83.5,arabica,mexico,manuel herrera juarez,finca los barreales 1112lban,1170.0,2012,"August 31st, 2012",bourbon,natural / dry,green,0.13,0,14,0.0,10,7.83,7.58,1
+83.5,arabica,mexico,miguel cortes moreno,,940.0,2012,"August 30th, 2012",typica,semi-washed / semi-pulped,green,0.11,0,12,0.0,10,7.67,7.75,1
+83.5,arabica,mexico,gabriel bernardo rivas ross,la corralera,1400.0,2012,"July 11th, 2012",pacamara,washed / wet,green,0.12,0,0,0.0,15,7.75,7.67,1
+83.5,arabica,guatemala,juan luis alvarado romero,santo tomas pachuj,1524.0,2012,"April 30th, 2012",caturra,washed / wet,green,0.1,0,5,0.0,275,7.83,7.5,1
+83.5,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"February 9th, 2012",caturra,washed / wet,green,0.11,0,0,0.0,175,7.67,7.58,1
+83.5,arabica,guatemala,felipe isaza,conquista / morito,1402.08,2012,"February 1st, 2012",bourbon,washed / wet,green,,3,12,0.0,250,7.5,7.5,1
+83.5,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"March 8th, 2011",,,,0.01,0,0,0.0,14,7.5,7.67,1
+83.5,arabica,indonesia,specialty coffee association of indonesia,pancoer angkrek,1600.0,2010,"November 29th, 2010",,,,,0,0,0.0,10,7.83,7.58,1
+83.42,arabica,colombia,carcafe ltda ci,,439.0,2017,"November 9th, 2017",caturra,washed / wet,green,,0,1,2.0,300,7.5,7.58,1
+83.42,arabica,guatemala,juan luis alvarado romero,piamonte,1700.0,2017,"August 23rd, 2017",bourbon,washed / wet,green,0.1,0,3,0.0,50,7.67,7.75,1
+83.42,arabica,colombia,carcafe ltda ci,,442.0,2016,"May 10th, 2017",caturra,washed / wet,green,0.11,0,2,0.0,600,7.67,7.67,1
+83.42,arabica,costa rica,"ceca, s.a.",gamboa,1850.0,2016,"February 17th, 2017",caturra,washed / wet,blue-green,0.09,0,4,0.0,275,7.58,7.5,1
+83.42,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,日月潭文武莊園,,2015,"February 13th, 2017",,,blue-green,0.11,0,0,0.0,1,7.67,7.67,1
+83.42,arabica,uganda,bugisu cooperative union,bulago & buginyanya,1800.0,2015,"July 21st, 2016",sl14,washed / wet,green,0.11,0,1,0.0,20,7.58,7.75,1
+83.42,arabica,thailand,松澤宏樹 koju matsuzawa,matsuzawa coffee,1200.0,2015,"June 27th, 2016",catimor,washed / wet,bluish-green,0.13,0,0,0.0,500,7.5,7.58,1
+83.42,arabica,el salvador,consejo salvadoreño del café,la joya,1330.0,2016,"April 25th, 2016",bourbon,washed / wet,,0.11,0,0,0.0,275,7.58,7.5,1
+83.42,arabica,colombia,carcafe ltda ci,,442.0,2015,"April 29th, 2015",caturra,natural / dry,green,0.12,4,0,0.0,275,7.58,7.67,1
+83.42,arabica,brazil,bourbon specialty coffees,cachoeira da grama farm,,2014,"January 15th, 2015",yellow bourbon,semi-washed / semi-pulped,green,0.12,0,6,0.0,300,7.33,7.83,1
+83.42,arabica,"tanzania, united republic of",ngila estate ltd,ngila estate,1600.0,2014,"December 12th, 2014",bourbon,washed / wet,green,0.13,0,4,0.0,39,7.75,7.67,1
+83.42,arabica,colombia,compañia colombiana agroindustrial s.a,,1813.0,2014,"October 15th, 2014",caturra,washed / wet,green,0.12,0,1,0.0,250,7.58,7.58,1
+83.42,arabica,guatemala,juan luis alvarado romero,el papaturro,1219.2,2013,"August 21st, 2014",bourbon,natural / dry,green,0.1,0,1,0.0,250,7.75,7.83,1
+83.42,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2014,"February 18th, 2014",caturra,washed / wet,green,0.1,0,2,0.0,250,7.67,7.75,1
+83.42,arabica,guatemala,juan luis alvarado romero,el morito,1310.64,2013,"July 16th, 2013",bourbon,washed / wet,green,0.11,0,0,0.0,250,7.67,7.5,1
+83.42,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"January 24th, 2013",hawaiian kona,natural / dry,green,,0,2,0.0,13,7.42,7.75,1
+83.42,arabica,colombia,exportadora de cafe condor s.a,various,1450.0,2012,"June 26th, 2012",caturra,washed / wet,green,0.11,0,2,0.0,250,7.5,7.75,1
+83.42,arabica,colombia,federacion nacional de cafeteros,,,,"February 1st, 2011",,,,0.1,1,3,0.0,250,7.58,7.58,1
+83.42,arabica,united states (hawaii),kona pacific farmers cooperative,kona pacific farmers cooperative,,2010,"December 27th, 2010",,,,0.01,0,0,0.0,12,7.5,7.92,1
+83.42,arabica,thailand,doi tung development project,doi tung development project,,,"April 13th, 2010",peaberry,,,0.11,0,0,0.0,4,7.58,7.25,1
+83.38,arabica,mexico,grounds for health admin,,1050.0,,"May 26th, 2010",,,,0.09,2,4,0.0,6,7.25,7.88,1
+83.33,arabica,colombia,exportadora de cafe condor s.a,various,1650.0,2016,"November 8th, 2016",caturra,washed / wet,,,0,0,1.0,275,7.75,7.5,1
+83.33,arabica,colombia,racafe & cia s.c.a,,,2016,"June 15th, 2016",caturra,washed / wet,blue-green,,0,0,0.0,130,7.67,7.58,1
+83.33,arabica,colombia,racafe & cia s.c.a,,,2016,"May 5th, 2016",caturra,washed / wet,green,,1,2,0.0,275,7.83,7.58,1
+83.33,arabica,brazil,ipanema coffees,rio verde,1227.0,2015,"October 12th, 2015",catuai,semi-washed / semi-pulped,green,0.1,1,5,0.0,10,7.5,7.83,1
+83.33,arabica,mexico,andreas kussmaul,ecc,1200.0,2014,"July 14th, 2015",caturra,washed / wet,green,0.12,0,2,0.0,275,7.75,7.75,1
+83.33,arabica,colombia,exportadora de cafe condor s.a,various,1650.0,2015,"April 8th, 2015",caturra,washed / wet,green,0.11,0,1,0.0,275,7.67,7.75,1
+83.33,arabica,"tanzania, united republic of",afca,mondul coffee estate,1700.0,2014,"December 12th, 2014",other,semi-washed / semi-pulped,green,0.12,0,6,0.0,10,7.75,7.58,1
+83.33,arabica,mexico,j.andrade,el pino,1100.0,2013,"July 15th, 2014",other,washed / wet,green,0.12,0,0,0.0,200,7.67,7.67,1
+83.33,arabica,costa rica,the coffee source inc.,several,1300.0,2014,"April 7th, 2014",caturra,washed / wet,green,0.12,0,3,0.0,250,7.67,7.67,1
+83.33,arabica,united states (hawaii),eileen koyanagi,,,2014,"February 25th, 2014",hawaiian kona,natural / dry,bluish-green,0.11,0,1,0.0,12,7.83,7.58,1
+83.33,arabica,costa rica,eric thormaehlen,several,1200.0,2013,"February 14th, 2014",catuai,washed / wet,green,0.11,0,3,0.0,250,7.5,7.67,1
+83.33,arabica,peru,dane loraas,,,2013,"January 21st, 2014",,washed / wet,green,0.12,0,5,0.0,280,7.83,7.75,1
+83.33,arabica,haiti,itiah coffee llc,marre blanche,1280.16,2012,"October 3rd, 2013",typica,washed / wet,green,0.11,0,4,0.0,2,7.58,7.5,1
+83.33,arabica,colombia,carcafe ltda ci,,1000.0,2013,"April 26th, 2013",caturra,natural / dry,green,0.11,0,1,0.0,250,7.67,7.67,1
+83.33,arabica,guatemala,juan luis alvarado romero,el sacramento,1310.64,2013,"February 26th, 2013",bourbon,washed / wet,green,0.11,0,3,0.0,250,7.83,7.67,1
+83.33,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"January 24th, 2013",hawaiian kona,natural / dry,bluish-green,0.1,0,4,0.0,7,7.92,7.5,1
+83.33,arabica,burundi,steven kil,sogestal kayanza,1880.0,2012,"August 29th, 2012",bourbon,washed / wet,,,0,5,0.0,220,7.75,7.67,1
+83.33,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2012,"May 30th, 2012",caturra,washed / wet,green,,0,1,0.0,250,7.5,7.67,1
+83.33,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"September 20th, 2011",,,,0.01,0,0,0.0,27,8.08,7.83,1
+83.33,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"February 24th, 2011",,,,,0,0,0.0,25,7.58,7.67,1
+83.25,arabica,mexico,cafe de don balbino s.c. de r.l. de c.v.,corta pico,1600.0,2017,"March 7th, 2017",typica,washed / wet,blue-green,0.11,0,0,0.0,50,7.67,7.83,1
+83.25,arabica,costa rica,troy quimby,estate la patricia,1900.0,2016,"January 30th, 2017",catuai,pulped natural / honey,green,0.11,0,0,0.0,29,7.5,7.5,1
+83.25,arabica,costa rica,rodrigo soto,coopellanobonito,,2015,"September 20th, 2016",,washed / wet,,0.11,0,0,0.0,275,7.83,7.5,1
+83.25,arabica,guatemala,juan luis alvarado romero,linda vista,2100.0,2016,"August 12th, 2016",pacas,washed / wet,green,0.11,0,7,2.0,275,7.5,7.58,1
+83.25,arabica,uganda,kawacom uganda ltd,kawacom uganda ltd sipi farmers group,,2015,"May 19th, 2016",sl14,washed / wet,green,0.12,0,1,0.0,150,7.5,7.67,1
+83.25,arabica,brazil,bourbon specialty coffees,,,2016,"January 12th, 2016",,,green,0.12,0,4,0.0,300,7.58,7.67,1
+83.25,arabica,colombia,carcafe ltda ci,,442.0,2015,"November 27th, 2015",caturra,natural / dry,green,,0,2,0.0,304,7.58,7.67,1
+83.25,arabica,mexico,productos y servicios chilindron s.a. de c.v.,los charcos,1261.0,2015,"July 14th, 2015",typica,natural / dry,bluish-green,0.12,0,2,0.0,11,7.83,7.75,1
+83.25,arabica,taiwan,"lin, che-hao krude 林哲豪",sunshine valley estate 向陽高山咖啡,1000.0,2015,"June 18th, 2015",bourbon,washed / wet,blue-green,0.1,0,0,0.0,10,7.67,7.5,1
+83.25,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,以勒咖啡,800.0,2014,"November 23rd, 2014",typica,washed / wet,green,0.1,0,0,0.0,10,7.92,7.83,1
+83.25,arabica,colombia,compañia colombiana agroindustrial s.a,,1483.0,2014,"June 24th, 2014",caturra,natural / dry,green,,0,0,0.0,250,7.58,7.58,1
+83.25,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2014,"March 7th, 2014",caturra,washed / wet,green,0.1,0,1,0.0,26,7.5,7.67,1
+83.25,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"August 2nd, 2013",caturra,washed / wet,green,0.11,0,1,0.0,275,7.83,7.5,1
+83.25,arabica,mexico,calixto guillen vazquez,various,1300.0,2013,"March 29th, 2013",bourbon,washed / wet,green,0.12,0,6,0.0,200,7.58,7.75,1
+83.25,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"March 21st, 2013",hawaiian kona,natural / dry,bluish-green,0.11,0,4,0.0,11,7.58,7.75,1
+83.25,arabica,mexico,ernesto rodriguez luna,finca teocelo,,2012,"August 1st, 2012",mundo novo,washed / wet,green,0.13,0,7,0.0,10,7.75,7.58,1
+83.25,arabica,mexico,modesto landeros flores,mata larga,1000.0,2012,"July 11th, 2012",caturra,washed / wet,blue-green,0.12,0,0,0.0,54,7.75,7.75,1
+83.25,arabica,guatemala,juan luis alvarado romero,agropecuaria quiagral,1310.64,2012,"July 9th, 2012",bourbon,washed / wet,green,0.11,0,9,0.0,250,7.83,7.58,1
+83.25,arabica,brazil,nucoffee,água limpa,1200.0,2012,"February 23rd, 2012",yellow bourbon,semi-washed / semi-pulped,blue-green,0.11,0,1,0.0,30,7.75,7.67,1
+83.25,arabica,colombia,exportadora de cafe condor s.a,,175.0,2012,"February 22nd, 2012",caturra,washed / wet,green,0.12,0,1,0.0,250,7.67,7.58,1
+83.25,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"February 9th, 2012",caturra,washed / wet,green,0.11,0,0,0.0,175,7.67,7.67,1
+83.25,arabica,colombia,exportadora de cafe condor s.a,,1700.0,2011,"June 14th, 2011",,,,0.08,0,0,0.0,250,7.92,7.75,1
+83.25,arabica,colombia,exportadora de cafe condor s.a,,1880.0,2010,"February 22nd, 2011",,,,0.13,0,1,0.0,250,8.0,7.67,1
+83.25,arabica,colombia,exportadora de cafe condor s.a,,1800.0,2010,"January 17th, 2011",,,,0.04,0,1,0.0,250,7.92,7.75,1
+83.17,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,0.11,0,4,0.0,320,7.67,7.42,1
+83.17,arabica,guatemala,juan luis alvarado romero,beneficio el torreon,1901.0,2017,"August 24th, 2017",bourbon,washed / wet,green,0.1,0,1,0.0,275,7.58,7.58,1
+83.17,arabica,"tanzania, united republic of",taylor winch (t) ltd,mamsera,168.0,2016,"June 20th, 2017",bourbon,washed / wet,green,0.12,0,3,0.0,320,7.67,7.58,1
+83.17,arabica,peru,andrea bernal,,,2017,"June 16th, 2017",,,green,0.11,0,0,1.0,200,7.92,7.5,1
+83.17,arabica,vietnam,"sunvirtue co., ltd.",apollo estate,1550.0,2017,"May 8th, 2017",catimor,natural / dry,,0.07,0,0,0.0,1,7.58,7.42,1
+83.17,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2016,"May 23rd, 2016",caturra,washed / wet,green,0.11,2,3,2.0,250,7.67,7.75,1
+83.17,arabica,honduras,cadexsa,bethel,1450.0,2016,"May 2nd, 2016",catuai,washed / wet,blue-green,0.11,0,1,1.0,275,7.67,7.67,1
+83.17,arabica,china,yunnan coffee exchange,chen lin,1200.0,2015,"April 6th, 2016",catimor,washed / wet,green,0.11,0,0,0.0,3,7.5,7.67,1
+83.17,arabica,china,yunnan coffee exchange,yunnan success trade co.ltd,1600.0,2015,"April 5th, 2016",catimor,washed / wet,green,0.1,0,3,0.0,3,7.67,7.67,1
+83.17,arabica,el salvador,consejo salvadoreño del café,agua caliente,1350.0,2016,"March 29th, 2016",bourbon,washed / wet,green,,0,0,0.0,275,7.5,7.5,1
+83.17,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2015,"October 29th, 2015",bourbon,washed / wet,green,0.11,0,1,0.0,150,7.5,7.75,1
+83.17,arabica,guatemala,juan luis alvarado romero,"la esperanza, margarita nuyes",1650.0,2015,"September 29th, 2015",bourbon,washed / wet,green,0.12,0,3,0.0,100,7.92,7.67,1
+83.17,arabica,kenya,taylor winch (coffee) ltd.,,250.5,2014,"July 3rd, 2015",sl28,washed / wet,bluish-green,0.1,0,1,0.0,300,7.83,7.75,1
+83.17,arabica,thailand,doi tung development project,,800.0,2014,"June 9th, 2015",,washed / wet,bluish-green,0.12,0,0,0.0,1,7.67,7.58,1
+83.17,arabica,"tanzania, united republic of",tutunze kahawa ltd,myanganyanga,1653.0,2014,"December 12th, 2014",other,washed / wet,bluish-green,0.13,0,6,0.0,180,7.58,7.67,1
+83.17,arabica,colombia,racafe & cia s.c.a,,1775.0,2014,"November 5th, 2014",caturra,washed / wet,,,0,4,0.0,232,7.58,7.5,1
+83.17,arabica,uganda,kabum trading company,kaptanya,1800.0,2014,"October 28th, 2014",sl14,washed / wet,bluish-green,0.1,0,0,0.0,84,8.0,7.67,1
+83.17,arabica,colombia,cafe politico,unkown,,2014,"August 25th, 2014",,washed / wet,green,0.11,10,3,0.0,1,7.58,7.75,1
+83.17,arabica,honduras,mayra yessenia torres,el cerron,1450.0,2013,"April 12th, 2014",catuai,natural / dry,green,0.1,0,5,0.0,275,7.5,7.5,1
+83.17,arabica,honduras,,los hicaques,1350.0,2014,"April 8th, 2014",caturra,natural / dry,green,0.11,0,3,0.0,275,7.67,7.67,1
+83.17,arabica,guatemala,juan luis alvarado romero,nueva granada,1524.0,2014,"March 27th, 2014",catuai,washed / wet,green,0.09,0,1,0.0,200,7.33,7.83,1
+83.17,arabica,united states (hawaii),eileen koyanagi,,,2013,"February 7th, 2014",hawaiian kona,natural / dry,bluish-green,0.11,0,0,0.0,6,7.5,7.5,1
+83.17,arabica,"tanzania, united republic of",balam hinyula,,1800.0,2014,"January 31st, 2014",bourbon,washed / wet,green,0.12,0,1,0.0,300,7.58,7.5,1
+83.17,arabica,guatemala,juan luis alvarado romero,finca el morito,1310.64,2013,"April 26th, 2013",bourbon,washed / wet,green,0.11,0,2,0.0,250,7.67,7.83,1
+83.17,arabica,mexico,nestor mendez gomez,santa cecilia,1500.0,2013,"March 29th, 2013",typica,washed / wet,green,0.11,0,2,0.0,45,7.75,7.58,1
+83.17,arabica,mexico,saul m. hernandez ramirez,tlapacoya,532.0,2012,"September 27th, 2012",typica,washed / wet,,0.12,3,8,0.0,10,7.75,7.67,1
+83.17,arabica,mexico,saul m. hernandez ramirez,la loma,1089.0,2012,"September 27th, 2012",pacamara,washed / wet,,0.14,0,10,0.0,10,7.58,7.75,1
+83.17,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"August 31st, 2012",caturra,washed / wet,green,0.11,1,2,0.0,275,7.67,7.5,1
+83.17,arabica,mexico,fernando mendoza aparicio,el mirador,700.0,2012,"July 11th, 2012",typica,washed / wet,green,0.13,0,5,0.0,15,7.75,7.5,1
+83.17,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2012,"June 8th, 2012",caturra,washed / wet,blue-green,0.11,0,0,0.0,250,7.58,7.67,1
+83.17,arabica,mexico,alfredo bojalil,finca nueva linda,1380.0,2012,"June 6th, 2012",typica,washed / wet,,0.11,0,5,0.0,250,7.5,7.75,1
+83.17,arabica,brazil,nucoffee,campo das flores,1000.0,2012,"March 19th, 2012",mundo novo,natural / dry,green,0.12,0,1,0.0,50,7.75,7.67,1
+83.17,arabica,brazil,nucoffee,são francisco da serra,950.0,2012,"February 17th, 2012",mundo novo,natural / dry,green,0.11,0,4,0.0,100,7.92,7.58,1
+83.17,arabica,guatemala,felipe isaza,conquista / morito,1402.08,2012,"February 1st, 2012",bourbon,washed / wet,green,,0,10,0.0,250,7.75,7.5,1
+83.17,arabica,brazil,nucoffee,fazenda do lobo,1000.0,2011,"December 3rd, 2011",mundo novo,semi-washed / semi-pulped,blue-green,0.12,0,3,0.0,25,7.75,7.5,1
+83.17,arabica,brazil,nucoffee,olhos d'agua,900.0,2011,"October 28th, 2011",,,,0.02,0,2,0.0,90,7.58,7.75,1
+83.17,arabica,el salvador,the coffee source inc.,several,1200.0,2010,"August 23rd, 2011",,,,0.14,0,3,0.0,250,7.42,7.83,1
+83.17,arabica,ethiopia,ethiopia commodity exchange,tega and tula special coffee farm,1850.0,,"June 16th, 2010",,,,0.01,0,0,0.0,300,7.75,8.0,1
+83.08,arabica,colombia,carcafe ltda ci,,1799.0,2016,"February 20th, 2017",caturra,washed / wet,green,,0,4,1.0,275,7.58,7.67,1
+83.08,arabica,colombia,racafe & cia s.c.a,,,2016,"January 10th, 2017",caturra,washed / wet,green,,1,5,2.0,275,7.75,7.5,1
+83.08,arabica,brazil,ipanema coffees,capoeirinha,905.0,2015,"April 25th, 2016",yellow bourbon,pulped natural / honey,bluish-green,0.11,0,2,2.0,320,7.58,7.58,1
+83.08,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,3,0.0,320,7.33,7.67,1
+83.08,arabica,taiwan,"lin, che-hao krude 林哲豪",kan tou mountain coffee 崁頭山咖啡館,750.0,2015,"May 19th, 2015",typica,natural / dry,green,,0,0,0.0,20,7.83,7.92,1
+83.08,arabica,brazil,bourbon specialty coffees,,,2015,"April 20th, 2015",mundo novo,natural / dry,green,0.11,0,13,0.0,300,7.42,7.67,1
+83.08,arabica,brazil,ipanema coffees,rio verde,1200.0,2014,"October 16th, 2014",bourbon,washed / wet,green,,0,1,0.0,300,7.58,7.83,1
+83.08,arabica,costa rica,eric thormaehlen,various,1300.0,2014,"July 15th, 2014",catuai,washed / wet,green,0.1,0,3,0.0,250,7.83,7.33,1
+83.08,arabica,united states (hawaii),eileen koyanagi,,,2013,"February 19th, 2014",hawaiian kona,natural / dry,bluish-green,0.12,0,8,0.0,16,7.33,7.75,1
+83.08,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,alishan zou zhu yuan 阿里山鄒築園,1300.0,2013,"December 26th, 2013",typica,other,,0.11,0,0,0.0,50,7.75,7.75,1
+83.08,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"March 8th, 2013",hawaiian kona,natural / dry,bluish-green,0.1,0,0,0.0,6,7.83,7.83,1
+83.08,arabica,mexico,maria luisa del carmen rojas narvaez,santa maria,1400.0,2012,"June 6th, 2012",other,washed / wet,,0.1,0,1,0.0,10,7.75,7.67,1
+83.08,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"April 6th, 2012",hawaiian kona,natural / dry,,,1,4,0.0,7,7.67,7.58,1
+83.08,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"February 23rd, 2012",hawaiian kona,washed / wet,green,0.12,0,0,0.0,6,7.33,7.58,1
+83.08,arabica,colombia,racafe & cia s.c.a,,1775.0,,"July 29th, 2011",caturra,,,0.01,0,0,0.0,275,7.33,7.33,1
+83.08,arabica,colombia,exportadora de cafe condor s.a,,1880.0,2010,"February 22nd, 2011",,,,0.08,1,3,0.0,250,7.83,7.75,1
+83.08,arabica,indonesia,specialty coffee association of indonesia,lintong nihuta,1350.0,2010,"November 29th, 2010",,,,,0,0,0.0,10,7.67,7.58,1
+83.08,arabica,guatemala,chris finch,,,,"November 11th, 2010",,,,0.02,0,1,0.0,275,7.92,7.67,1
+83.0,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,,0,4,0.0,320,7.58,7.5,1
+83.0,arabica,brazil,ipanema coffees,fazenda capoeirnha,894.0,2016,"August 16th, 2016",bourbon,natural / dry,green,0.11,0,5,3.0,320,7.5,7.58,1
+83.0,arabica,brazil,ipanema coffees,capoeirinha,872.0,2016,"August 16th, 2016",bourbon,natural / dry,bluish-green,0.11,0,3,2.0,320,7.5,7.67,1
+83.0,arabica,uganda,ucfa,isule farmers group,1473.0,2015,"July 18th, 2016",bourbon,washed / wet,green,0.12,0,6,0.0,310,7.67,7.58,1
+83.0,arabica,uganda,ucfa,ibanda farmers group,1645.0,2015,"July 18th, 2016",bourbon,natural / dry,green,0.12,0,8,5.0,325,7.67,7.67,1
+83.0,arabica,colombia,carcafe ltda ci,,442.0,2016,"February 11th, 2016",,,green,0.11,0,4,0.0,25,7.67,7.67,1
+83.0,arabica,vietnam,"sunvirtue co., ltd.",apollo estate,1550.0,2014,"December 28th, 2015",caturra,other,green,,0,0,0.0,2,7.75,7.67,1
+83.0,arabica,guatemala,juan luis alvarado romero,el chile,1550.0,2015,"July 8th, 2015",catuai,washed / wet,green,0.11,0,3,0.0,275,7.67,7.75,1
+83.0,arabica,guatemala,juan luis alvarado romero,nueva granada,1371.6,2015,"June 5th, 2015",catuai,washed / wet,green,0.11,0,2,0.0,200,7.75,7.67,1
+83.0,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2015,"April 23rd, 2015",bourbon,washed / wet,green,0.11,0,2,0.0,250,7.83,7.67,1
+83.0,arabica,brazil,irene alves santos,fazenda santo antonio,1000.0,2014,"February 13th, 2015",catuai,natural / dry,green,,0,0,0.0,305,7.67,7.67,1
+83.0,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,雅慕伊,1200.0,2014,"November 23rd, 2014",typica,washed / wet,green,0.08,0,0,0.0,10,7.92,7.92,1
+83.0,arabica,uganda,star cafe ltd,kabeywa county,1800.0,2013,"June 26th, 2014",sl14,washed / wet,green,0.12,0,0,0.0,300,7.83,7.58,1
+83.0,arabica,united states (puerto rico),german negron,hacienda caracolillo,853.44,2013,"June 9th, 2014",other,washed / wet,bluish-green,,0,0,0.0,17,7.67,7.5,1
+83.0,arabica,guatemala,juan luis alvarado romero,grupo medina (pequeños productores),1500.0,2014,"March 7th, 2014",bourbon,washed / wet,green,0.1,1,0,0.0,26,7.67,7.67,1
+83.0,arabica,costa rica,eric thormaehlen,several,1200.0,2013,"February 14th, 2014",catuai,washed / wet,green,0.11,0,3,0.0,250,7.67,7.58,1
+83.0,arabica,brazil,jacques pereira carneiro,sertao farm,1250.0,2013,"January 2nd, 2014",yellow bourbon,semi-washed / semi-pulped,bluish-green,0.12,0,4,0.0,250,7.75,7.58,1
+83.0,arabica,colombia,racafe & cia s.c.a,,1775.0,2013,"November 7th, 2013",caturra,washed / wet,green,0.11,1,1,0.0,120,7.75,7.42,1
+83.0,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"August 2nd, 2013",caturra,washed / wet,green,,0,0,0.0,250,7.83,7.5,1
+83.0,arabica,colombia,carcafe ltda ci,,1000.0,2013,"March 15th, 2013",caturra,natural / dry,green,0.11,0,1,0.0,250,7.33,7.67,1
+83.0,arabica,colombia,carcafe ltda ci,,1000.0,2013,"April 26th, 2013",caturra,natural / dry,green,,0,2,0.0,250,7.58,7.75,1
+83.0,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"October 23rd, 2012",caturra,washed / wet,green,0.11,1,2,0.0,275,7.5,7.5,1
+83.0,arabica,mexico,rosa aurora falcon fernandez,vegas,750.0,2012,"July 26th, 2012",typica,washed / wet,green,0.11,0,20,0.0,15,7.67,7.58,1
+83.0,arabica,mexico,santiago solis ayerdi,finca la estancia,1200.0,2012,"July 26th, 2012",typica,semi-washed / semi-pulped,green,0.11,0,7,0.0,20,7.67,7.83,1
+83.0,arabica,mexico,alfredo bojalil,las lomas,1200.0,2012,"July 11th, 2012",bourbon,washed / wet,green,0.11,5,8,0.0,250,7.5,7.67,1
+83.0,arabica,colombia,exportadora de cafe condor s.a,,,2012,"May 22nd, 2012",arusha,natural / dry,,,1,4,0.0,250,7.67,7.58,1
+83.0,arabica,colombia,exportadora de cafe condor s.a,various,1625.0,2012,"May 11th, 2012",caturra,washed / wet,green,,0,4,0.0,250,7.75,7.58,1
+83.0,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2012,"June 8th, 2012",caturra,washed / wet,green,0.11,0,0,0.0,250,7.67,7.58,1
+83.0,arabica,guatemala,juan luis alvarado romero,la igualdad,1371.6,2012,"April 27th, 2012",bourbon,washed / wet,green,0.1,0,2,0.0,275,7.5,7.67,1
+83.0,arabica,colombia,racafe & cia s.c.a,,1775.0,2011,"December 2nd, 2011",caturra,washed / wet,bluish-green,0.12,0,0,0.0,121,7.67,7.67,1
+83.0,arabica,thailand,doi tung development project,doi tung development project,,2011,"August 16th, 2011",,,,0.28,0,0,0.0,1,7.33,7.67,1
+83.0,arabica,colombia,racafe & cia s.c.a,,1450.0,,"May 12th, 2011",,,,0.08,0,1,0.0,300,7.33,7.67,1
+83.0,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"April 21st, 2011",,,,,0,0,0.0,23,7.83,7.83,1
+83.0,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"March 9th, 2011",,,,,0,1,0.0,5,7.5,7.58,1
+83.0,arabica,colombia,exportadora de cafe condor s.a,,1800.0,2011,"February 1st, 2011",,,,0.06,0,2,0.0,250,7.5,7.58,1
+83.0,arabica,nicaragua,grounds for health admin,santa rosa,,2009,"May 31st, 2010",caturra,,,0.07,0,0,0.0,2,7.58,7.83,1
+83.0,arabica,thailand,doi tung development project,doi tung development project,,,"April 13th, 2010",,,,,0,0,0.0,1,7.5,7.25,1
+82.92,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,,0,0,0.0,320,7.67,7.58,0
+82.92,arabica,el salvador,consejo salvadoreño del café,santa josefita,1350.0,2017,"August 28th, 2017",bourbon,washed / wet,green,,0,1,0.0,100,7.5,7.5,0
+82.92,arabica,colombia,racafe & cia s.c.a,,1500.0,2017,"July 7th, 2017",caturra,washed / wet,green,0.11,0,1,0.0,129,7.58,7.67,0
+82.92,arabica,taiwan,"lin, che-hao krude 林哲豪",shi fang yuan 十方源,350.0,2016,"June 28th, 2016",caturra,natural / dry,green,0.09,31,0,0.0,10,7.17,7.83,0
+82.92,arabica,ethiopia,cqi taiwan icp cqi台灣合作夥伴,-,2000.0,2016,"February 26th, 2016",ethiopian heirlooms,washed / wet,bluish-green,,1,20,0.0,250,7.58,7.58,0
+82.92,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,佐佑品咖啡莊園,775.0,2014,"September 7th, 2015",typica,natural / dry,green,,0,9,0.0,11,7.5,7.58,0
+82.92,arabica,philippines,renee a. perrine,kalugmanan agri development corp.,1200.0,2015,"July 31st, 2015",other,washed / wet,blue-green,0.11,0,1,0.0,250,7.58,7.58,0
+82.92,arabica,philippines,zarah zamora perez,"several, bukidnon, mindanao, philippines",1600.0,2014,"July 21st, 2015",other,washed / wet,bluish-green,,0,0,0.0,4,8.08,7.5,0
+82.92,arabica,mexico,productos y servicios chilindron s.a. de c.v.,pinzoneno,1059.0,2015,"July 14th, 2015",typica,natural / dry,blue-green,0.13,0,3,0.0,11,7.83,7.67,0
+82.92,arabica,mexico,andrew bowman,fiech (mixed producers),1300.0,2015,"June 11th, 2015",bourbon,washed / wet,bluish-green,0.12,2,8,0.0,275,7.75,7.67,0
+82.92,arabica,brazil,expocaccer coop dos cafeic do cerrado ltda,fazenda pantano,,2014,"August 15th, 2014",moka peaberry,semi-washed / semi-pulped,green,0.11,0,16,0.0,300,7.08,7.5,0
+82.92,arabica,uganda,kawacom uganda ltd,sipi organic coffee project,1650.0,2013,"June 27th, 2014",sl14,washed / wet,green,0.12,0,0,0.0,1,8.0,7.5,0
+82.92,arabica,uganda,nyapea coffee farmers association,nyapea coffee farmers,1400.0,2013,"June 27th, 2014",sl14,washed / wet,green,0.12,0,4,0.0,1,7.75,7.58,0
+82.92,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2014,"April 3rd, 2014",bourbon,washed / wet,green,0.1,0,1,0.0,250,7.75,7.5,0
+82.92,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2014,"March 7th, 2014",caturra,natural / dry,green,0.1,0,2,0.0,26,7.67,7.83,0
+82.92,arabica,guatemala,rob tuttle,,,2012,"December 27th, 2013",,washed / wet,green,0.1,0,4,0.0,1,7.58,7.58,0
+82.92,arabica,colombia,racafe & cia s.c.a,,1900.0,2013,"September 13th, 2013",caturra,washed / wet,green,0.11,0,2,0.0,250,7.58,7.5,0
+82.92,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"March 20th, 2013",caturra,natural / dry,bluish-green,,0,0,0.0,250,7.75,7.5,0
+82.92,arabica,guatemala,juan luis alvarado romero,finca los cerros y anexos,1706.88,2013,"March 11th, 2013",bourbon,washed / wet,green,0.11,0,2,0.0,250,7.83,7.75,0
+82.92,arabica,colombia,olam agro colombia,,1450.0,2013,"January 22nd, 2013",other,washed / wet,green,0.11,3,5,0.0,250,7.83,7.67,0
+82.92,arabica,mexico,maria guadalupe gomez anzo,el regalito,1248.0,2012,"July 26th, 2012",typica,natural / dry,green,0.1,0,4,0.0,15,7.58,7.58,0
+82.92,arabica,vietnam,royal base corporation,"apollo co., ltd.",1040.0,2012,"July 20th, 2012",other,natural / dry,,,0,17,0.0,1,7.67,7.33,0
+82.92,arabica,mexico,veronica lopez castillejos,el jabali,1400.0,2012,"March 5th, 2012",typica,washed / wet,green,0.14,1,4,0.0,100,8.0,7.92,0
+82.92,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"February 23rd, 2012",hawaiian kona,washed / wet,green,0.1,0,0,0.0,8,7.5,7.5,0
+82.92,arabica,colombia,racafe & cia s.c.a,,1450.0,2011,"July 19th, 2011",,,,0.15,0,0,0.0,250,7.5,7.75,0
+82.92,arabica,thailand,doi tung development project,doi tung development project,,,"April 13th, 2010",,,,,0,0,0.0,2,7.42,7.58,0
+82.83,arabica,kenya,jungle estate,jungle estate,1754.0,2017,"October 13th, 2017",sl28,washed / wet,green,0.1,0,3,0.0,27,7.75,7.58,0
+82.83,arabica,guatemala,juan luis alvarado romero,piamonte,1700.0,2017,"June 22nd, 2017",bourbon,washed / wet,green,0.11,1,2,1.0,50,7.5,7.58,0
+82.83,arabica,brazil,ipanema coffees,capoeirinha,905.0,2015,"February 6th, 2017",yellow bourbon,pulped natural / honey,bluish-green,0.11,0,2,2.0,320,7.67,7.58,0
+82.83,arabica,el salvador,consejo salvadoreño del café,el barbaro,1250.0,2016,"April 8th, 2016",pacas,washed / wet,green,,0,4,0.0,275,7.33,7.67,0
+82.83,arabica,rwanda,samuel muhirwa,gicumbi,1900.0,2015,"March 25th, 2016",bourbon,washed / wet,bluish-green,0.11,0,0,0.0,150,7.83,7.92,0
+82.83,arabica,vietnam,"sunvirtue co., ltd.",apollo estate,1040.0,2014,"January 19th, 2016",other,other,green,0.11,11,0,0.0,3,7.25,7.58,0
+82.83,arabica,guatemala,juan luis alvarado romero,el papaturro,1219.2,2015,"July 20th, 2015",bourbon,washed / wet,green,0.11,0,2,0.0,80,7.58,7.58,0
+82.83,arabica,brazil,cafebras,santa fé 2,900.0,2015,"May 26th, 2015",catuai,natural / dry,green,0.12,2,6,0.0,300,7.58,7.83,0
+82.83,arabica,colombia,essencecoffee,,1600.0,2014,"March 21st, 2015",other,washed / wet,,,0,1,0.0,100,7.83,7.67,0
+82.83,arabica,united states,joshua marsceau,"kampung keling, jumaraj, gurusinga, gongsol",1200.0,2014,"February 20th, 2015",other,other,,,0,9,0.0,300,7.42,7.58,0
+82.83,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2014,"March 24th, 2014",bourbon,washed / wet,green,0.1,0,4,0.0,250,7.67,7.67,0
+82.83,arabica,colombia,"coffeebythebag.com , inc",,1800.0,2013,"January 20th, 2014",typica,natural / dry,green,,4,4,0.0,40,7.5,7.42,0
+82.83,arabica,colombia,racafe & cia s.c.a,,1775.0,2013,"May 10th, 2013",caturra,washed / wet,green,0.11,0,3,0.0,125,7.83,7.5,0
+82.83,arabica,"tanzania, united republic of",edwin agasso,burka coffee estate,1400.0,2012,"April 19th, 2013",arusha,washed / wet,green,0.11,0,5,0.0,300,7.67,7.5,0
+82.83,arabica,mexico,armando luis pohlenz martinez,,1550.0,2012,"August 30th, 2012",caturra,washed / wet,green,0.12,2,10,0.0,250,7.58,7.67,0
+82.83,arabica,mexico,alfredo bojalil,santa rosa,1250.0,2012,"July 11th, 2012",bourbon,washed / wet,blue-green,0.12,0,7,0.0,250,7.67,7.58,0
+82.83,arabica,guatemala,juan luis alvarado romero,agropecuaria quiagral,1310.64,2012,"July 9th, 2012",bourbon,washed / wet,green,0.11,0,10,0.0,250,7.67,7.67,0
+82.83,arabica,mexico,alfredo bojalil,finca nueva linda,1380.0,2012,"June 6th, 2012",typica,washed / wet,,0.11,0,2,0.0,250,7.58,7.58,0
+82.83,arabica,el salvador,the coffee source inc.,several farms,1200.0,2010,"August 23rd, 2011",,,,,1,3,0.0,250,7.75,7.58,0
+82.75,arabica,guatemala,juan luis alvarado romero,providencia,1100.0,,"January 9th, 2018",caturra,washed / wet,green,0.1,0,3,1.0,275,7.5,7.58,0
+82.75,arabica,guatemala,juan luis alvarado romero,linda vista,1800.0,2017,"October 17th, 2017",caturra,washed / wet,green,0.11,0,8,0.0,275,7.58,7.67,0
+82.75,arabica,guatemala,juan luis alvarado romero,las merceditas,1700.0,2017,"September 19th, 2017",bourbon,washed / wet,green,0.11,0,4,0.0,50,7.5,7.67,0
+82.75,arabica,guatemala,juan luis alvarado romero,las delicias,1219.2,2017,"September 8th, 2017",bourbon,washed / wet,green,0.1,0,1,0.0,50,7.5,7.5,0
+82.75,arabica,guatemala,juan luis alvarado romero,la esmeralda,1219.2,2017,"August 22nd, 2017",bourbon,washed / wet,green,0.1,0,1,0.0,25,7.42,7.58,0
+82.75,arabica,indonesia,sanjava coffee,various,1500.0,2017,"August 8th, 2017",sulawesi,other,blue-green,0.12,0,15,0.0,2,7.5,7.58,0
+82.75,arabica,guatemala,juan luis alvarado romero,la esmeralda,157.8864,2017,"June 1st, 2017",bourbon,washed / wet,green,0.12,0,0,0.0,25,7.58,7.58,0
+82.75,arabica,taiwan,"lin, che-hao krude 林哲豪",大鋤花間 (hoe vs. flower coffee farm),650.0,2016,"June 1st, 2017",yellow bourbon,natural / dry,green,,0,0,0.0,8,7.83,7.67,0
+82.75,arabica,el salvador,consejo salvadoreño del café,la montaña,1250.0,2017,"May 8th, 2017",bourbon,washed / wet,,,0,4,0.0,275,7.67,7.67,0
+82.75,arabica,costa rica,"ceca, s.a.",gamboa,1850.0,2016,"April 28th, 2017",caturra,washed / wet,bluish-green,0.09,0,1,0.0,250,7.58,7.5,0
+82.75,arabica,honduras,bismarck castro,los hicaques,1400.0,2017,"April 6th, 2017",caturra,natural / dry,green,0.09,0,6,1.0,275,7.58,7.5,0
+82.75,arabica,brazil,ipanema coffees,capoeirinha,905.0,2015,"April 25th, 2016",yellow bourbon,pulped natural / honey,bluish-green,0.11,0,1,2.0,320,7.5,7.5,0
+82.75,arabica,china,yunnan coffee exchange,man ganna estate,1100.0,2015,"April 6th, 2016",catimor,natural / dry,green,0.1,0,0,0.0,3,7.67,7.5,0
+82.75,arabica,china,yunnan coffee exchange,pu'er lingdu yunlin coffee co.ltd,1500.0,2015,"April 5th, 2016",catimor,washed / wet,green,0.11,0,2,0.0,3,7.5,7.67,0
+82.75,arabica,colombia,racafe & cia s.c.a,,1775.0,2014,"November 7th, 2014",caturra,washed / wet,blue-green,,0,2,0.0,250,7.5,7.58,0
+82.75,arabica,malawi,afca,msese,1442.0,2014,"November 4th, 2014",gesha,washed / wet,bluish-green,0.12,0,0,0.0,29,7.75,7.58,0
+82.75,arabica,guatemala,juan luis alvarado romero,el morito,1524.0,2014,"June 16th, 2014",pacas,washed / wet,green,0.13,0,2,0.0,250,7.75,7.42,0
+82.75,arabica,colombia,coffee export,,165.0,2014,"May 27th, 2014",typica,washed / wet,green,0.12,0,0,0.0,275,7.67,7.42,0
+82.75,arabica,united states (hawaii),eileen koyanagi,,,2013,"February 5th, 2014",hawaiian kona,natural / dry,blue-green,0.1,6,0,0.0,10,7.67,7.58,0
+82.75,arabica,united states (hawaii),eileen koyanagi,,,2013,"February 4th, 2014",hawaiian kona,natural / dry,green,0.1,0,0,0.0,6,7.58,7.83,0
+82.75,arabica,colombia,the coffee source inc.,several,1300.0,2013,"January 21st, 2014",caturra,washed / wet,green,0.1,0,2,0.0,250,7.58,7.33,0
+82.75,arabica,mexico,nestor mendez gomez,san lorenzo,1550.0,2013,"March 29th, 2013",typica,washed / wet,green,0.12,0,6,0.0,32,7.58,7.58,0
+82.75,arabica,mexico,sergio de la vequia bernardi,tlamatoca,1200.0,2012,"July 11th, 2012",typica,washed / wet,,0.12,0,0,0.0,250,7.58,7.58,0
+82.75,arabica,mexico,romulo bello flores,,1200.0,2012,"June 6th, 2012",typica,natural / dry,,0.12,1,4,0.0,21,8.08,8.17,0
+82.75,arabica,colombia,,supply chain ecom cca s.a.,1625.0,2012,"April 11th, 2012",caturra,washed / wet,blue-green,,0,0,0.0,250,7.5,7.58,0
+82.75,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"March 5th, 2012",caturra,washed / wet,green,0.11,0,3,0.0,100,7.67,7.58,0
+82.75,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"February 23rd, 2012",hawaiian kona,washed / wet,green,0.12,0,0,0.0,6,7.25,7.75,0
+82.75,arabica,panama,rachel peterson,hacienda la esmeralda,1100.0,2012,"February 23rd, 2012",catuai,washed / wet,green,,0,4,0.0,300,7.42,7.42,0
+82.75,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"June 29th, 2010",,,,,0,2,0.0,14,7.75,7.67,0
+82.67,arabica,brazil,ipanema coffees,capoeirinha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,,0,4,0.0,320,7.5,7.58,0
+82.67,arabica,brazil,ipanema coffees,capoeirinha,934.0,2016,"August 16th, 2016",bourbon,natural / dry,bluish-green,0.11,0,3,2.0,320,7.5,7.58,0
+82.67,arabica,laos,cqi taiwan icp cqi台灣合作夥伴,savan coffee bean,1300.0,2015,"June 2nd, 2016",catimor,washed / wet,bluish-green,0.13,0,0,0.0,60,7.67,7.67,0
+82.67,arabica,el salvador,consejo salvadoreño del café,el barbaro,1200.0,2016,"March 29th, 2016",pacas,washed / wet,green,,0,7,0.0,275,7.67,7.67,0
+82.67,arabica,mexico,josé luis rojas yeo,gabriel bernard rivas ross,1300.0,2016,"February 25th, 2016",,,green,0.11,0,3,2.0,8,7.5,7.67,0
+82.67,arabica,colombia,federacion nacional de cafeteros,,,2015,"November 3rd, 2015",,washed / wet,green,,1,9,0.0,1,7.75,7.5,0
+82.67,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,0,0.0,320,7.58,7.5,0
+82.67,arabica,brazil,bourbon specialty coffees,santa maria,,2014,"January 15th, 2015",catuai,natural / dry,,0.12,0,9,0.0,300,7.33,7.5,0
+82.67,arabica,"tanzania, united republic of",nitin coffee estate,nitin,1700.0,2014,"December 18th, 2014",other,washed / wet,green,0.12,0,0,0.0,93,7.5,7.5,0
+82.67,arabica,"tanzania, united republic of",taylor winch (t) ltd,ampcg,1550.0,2014,"December 15th, 2014",bourbon,washed / wet,green,0.12,0,4,0.0,77,7.58,7.5,0
+82.67,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,伊娜咖啡莊園,1200.0,2014,"November 23rd, 2014",typica,washed / wet,green,0.08,0,0,0.0,10,8.0,7.83,0
+82.67,arabica,mexico,productos y servicios chilindron s.a. de c.v.,los llanitos,1296.0,2014,"August 15th, 2014",typica,natural / dry,green,0.11,0,0,0.0,11,7.67,7.58,0
+82.67,arabica,uganda,kawacom uganda ltd,bugisu shamba,1650.0,2013,"June 25th, 2014",sl14,washed / wet,green,0.12,0,0,0.0,1,7.67,7.5,0
+82.67,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,zhuo wu shan coffee 卓武山咖啡農場,1240.0,2013,"December 26th, 2013",typica,washed / wet,green,0.11,0,0,0.0,10,7.67,7.5,0
+82.67,arabica,thailand,松澤宏樹 koju matsuzawa,m10,1500.0,2013,"September 3rd, 2013",caturra,washed / wet,bluish-green,0.11,0,0,0.0,300,7.42,7.5,0
+82.67,arabica,colombia,exportadora de cafe condor s.a,,1800.0,2012,"January 22nd, 2013",caturra,washed / wet,bluish-green,0.11,0,3,0.0,250,7.75,7.58,0
+82.67,arabica,el salvador,adam kline,,,2012,"August 17th, 2012",other,washed / wet,,,0,17,0.0,288,7.92,8.0,0
+82.67,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2012,"July 17th, 2012",caturra,washed / wet,green,0.11,0,0,0.0,275,7.67,7.67,0
+82.67,arabica,thailand,doi tung development project,doi tung development project,,2012,"June 13th, 2012",other,washed / wet,bluish-green,0.12,0,0,0.0,2,7.83,7.33,0
+82.67,arabica,mexico,montegrande,finca monte grande,1100.0,2012,"June 6th, 2012",other,washed / wet,,0.11,0,2,0.0,36,7.58,7.58,0
+82.67,arabica,mexico,grupo cafetalero los brujos spr de rl,finca castillos,950.0,2012,"June 6th, 2012",typica,washed / wet,,0.12,0,0,0.0,23,7.5,7.58,0
+82.67,arabica,colombia,george a. fernandez,la canada,3850.0,2011,"November 16th, 2011",,,green,0.11,0,0,0.0,1,7.33,7.58,0
+82.67,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"September 20th, 2011",,,,0.03,2,0,0.0,37,7.83,7.67,0
+82.67,arabica,mexico,young kim,kassandra,1400.0,2010,"April 6th, 2011",blue mountain,,,,0,1,0.0,1,7.75,7.58,0
+82.67,arabica,colombia,exportadora de cafe condor s.a,,1800.0,,"February 9th, 2011",,,,0.08,0,3,0.0,250,8.08,7.67,0
+82.67,arabica,colombia,racafe & cia s.c.a,,,2009,"September 3rd, 2010",,,,0.21,0,2,0.0,270,7.5,7.42,0
+82.58,arabica,guatemala,juan luis alvarado romero,la esmeralda,1219.2,2017,"September 8th, 2017",bourbon,washed / wet,green,0.1,0,2,1.0,25,7.5,7.42,0
+82.58,arabica,taiwan,"lin, che-hao krude 林哲豪",林園咖啡 lin yuan coffee,1050.0,2016,"August 22nd, 2017",typica,pulped natural / honey,green,0.11,0,0,5.0,6,7.67,7.42,0
+82.58,arabica,brazil,gabriel barbara,,,2016,"April 19th, 2017",,pulped natural / honey,green,0.11,0,7,0.0,198,7.5,7.58,0
+82.58,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,台中市新社區崑山里,200.0,2016,"February 13th, 2017",,,blue-green,0.11,0,0,0.0,1,7.25,7.25,0
+82.58,arabica,brazil,bourbon specialty coffees,,,2016,"December 28th, 2015",,,green,,1,2,9.0,300,7.42,7.42,0
+82.58,arabica,indonesia,andry simarmata,small holders farmer,1250.0,2015,"September 15th, 2015",typica,semi-washed / semi-pulped,blue-green,0.13,0,6,0.0,150,7.83,7.58,0
+82.58,arabica,thailand,doi tung development project,,800.0,2014,"June 9th, 2015",,washed / wet,green,0.12,0,0,0.0,1,7.75,7.33,0
+82.58,arabica,thailand,松澤宏樹 koju matsuzawa,,1450.0,2014,"February 15th, 2015",caturra,washed / wet,blue-green,0.12,0,1,0.0,50,7.42,7.58,0
+82.58,arabica,"tanzania, united republic of",tembo coffee company ltd,lubanda amcos,1317.0,2014,"December 12th, 2014",other,washed / wet,,0.12,0,1,0.0,10,7.75,7.42,0
+82.58,arabica,uganda,kawacom uganda ltd,mt.elgon sipi falls cheema,1650.0,2013,"June 30th, 2014",sl14,natural / dry,green,0.12,0,0,0.0,1,7.83,7.5,0
+82.58,arabica,costa rica,eric thormaehlen,various,1300.0,2013,"May 9th, 2014",catuai,washed / wet,green,0.11,0,3,0.0,250,7.67,7.42,0
+82.58,arabica,mexico,dane loraas,,,2014,"April 18th, 2014",,washed / wet,green,,0,11,0.0,320,7.58,7.58,0
+82.58,arabica,guatemala,brent hall,,,2012,"December 10th, 2013",,natural / dry,blue-green,,0,4,0.0,1,7.5,7.58,0
+82.58,arabica,colombia,exportadora de cafe condor s.a,various,1750.0,2013,"April 16th, 2013",caturra,washed / wet,blue-green,0.11,0,3,0.0,250,7.75,7.25,0
+82.58,arabica,colombia,exportadora de cafe condor s.a,various,1750.0,2012,"October 9th, 2012",caturra,washed / wet,,0.11,0,3,0.0,250,7.75,7.5,0
+82.58,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"February 27th, 2013",caturra,washed / wet,green,0.11,0,0,0.0,250,7.58,7.5,0
+82.58,arabica,mexico,guillermo rojas saldana,jamaica,1250.0,2012,"September 4th, 2012",typica,washed / wet,green,0.1,0,6,0.0,50,7.5,7.58,0
+82.58,arabica,mexico,organizaciones de productores de cafe colimense,la timbuchera; el ocotito y la hortaliza,1150.0,2012,"July 2nd, 2012",typica,washed / wet,green,0.12,0,0,0.0,70,7.67,7.58,0
+82.58,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"June 13th, 2012",caturra,washed / wet,green,0.11,2,2,0.0,275,7.33,7.42,0
+82.58,arabica,brazil,nucoffee,fazenda chamusca,975.0,2011,"October 28th, 2011",mundo novo,,,,0,4,0.0,42,7.58,7.5,0
+82.5,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,0.11,0,4,0.0,320,7.5,7.5,0
+82.5,arabica,indonesia,sanjava coffee,various,1250.0,2017,"September 4th, 2017",other,washed / wet,green,0.11,0,5,0.0,2,7.83,7.75,0
+82.5,arabica,honduras,elsy reyes,las cuchillas,1400.0,2017,"June 3rd, 2017",caturra,washed / wet,green,0.1,0,4,0.0,275,7.58,7.58,0
+82.5,arabica,guatemala,juan luis alvarado romero,la esperanza,1219.2,2016,"March 16th, 2016",bourbon,washed / wet,green,0.1,0,2,2.0,50,7.5,7.5,0
+82.5,arabica,thailand,doi tung development project,,800.0,2014,"June 9th, 2015",,washed / wet,green,0.12,0,0,0.0,1,7.5,7.83,0
+82.5,arabica,thailand,松澤宏樹 koju matsuzawa,,1450.0,2014,"February 15th, 2015",caturra,washed / wet,,0.11,0,0,0.0,50,7.33,7.5,0
+82.5,arabica,"tanzania, united republic of",shah plantations,shah plantation,1600.0,2014,"December 18th, 2014",other,washed / wet,green,0.12,0,1,0.0,37,7.67,7.42,0
+82.5,arabica,"tanzania, united republic of",amkeni gourmet coffee group,amkeni,,2014,"December 12th, 2014",other,washed / wet,bluish-green,0.12,0,3,0.0,5,7.75,7.0,0
+82.5,arabica,mexico,lusso lab,finca san el retiro,1600.0,2013,"April 14th, 2014",other,washed / wet,green,,0,1,0.0,2,7.42,7.58,0
+82.5,arabica,brazil,ipanema coffees,fazenda rio verde,1260.0,2013,"January 14th, 2014",yellow bourbon,semi-washed / semi-pulped,bluish-green,0.11,0,0,0.0,69,7.42,7.5,0
+82.5,arabica,guatemala,juan luis alvarado romero,la union monte verde,1310.64,2013,"May 30th, 2013",bourbon,washed / wet,green,0.12,0,4,0.0,250,7.83,7.42,0
+82.5,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"May 7th, 2013",caturra,washed / wet,green,0.11,0,1,0.0,250,7.5,7.5,0
+82.5,arabica,guatemala,juan luis alvarado romero,la esperanza y anexos,1310.64,2013,"February 26th, 2013",bourbon,washed / wet,green,0.11,0,0,0.0,250,7.83,7.67,0
+82.5,arabica,mexico,saul m. hernandez ramirez,la pagua,1679.0,2012,"September 27th, 2012",typica,washed / wet,,0.13,0,10,0.0,10,7.5,7.58,0
+82.5,arabica,mexico,enrique mitre lopez,caltuchoco,1100.0,2012,"July 26th, 2012",typica,washed / wet,green,0.12,0,5,0.0,10,7.67,7.5,0
+82.5,arabica,mexico,enrique eduardo lopez aguilar,santa cruz - pante don manuel,1650.0,2012,"June 7th, 2012",typica,semi-washed / semi-pulped,,0.11,0,2,0.0,28,7.92,7.5,0
+82.5,arabica,guatemala,juan luis alvarado romero,various,,2012,"March 26th, 2012",caturra,natural / dry,green,0.11,0,5,0.0,275,7.67,7.33,0
+82.5,arabica,brazil,jacques pereira carneiro,fazenda do sertao,1250.0,2012,"March 16th, 2012",bourbon,semi-washed / semi-pulped,blue-green,,0,4,0.0,300,7.67,7.42,0
+82.5,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"March 5th, 2012",caturra,washed / wet,green,0.11,1,3,0.0,275,7.67,7.5,0
+82.5,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"February 23rd, 2012",hawaiian kona,washed / wet,green,0.12,2,3,0.0,7,7.33,7.42,0
+82.5,arabica,guatemala,adam kline,,1600.0,,"July 23rd, 2010",,,,0.01,1,14,0.0,245,7.75,7.58,0
+82.42,arabica,honduras,brian beck,carrillo cooperativa,1500.0,2017,"September 27th, 2017",other,washed / wet,green,0.12,0,6,1.0,1,7.42,7.67,0
+82.42,arabica,guatemala,juan luis alvarado romero,piamonte,1700.0,2017,"September 8th, 2017",bourbon,washed / wet,green,0.1,0,2,1.0,50,7.58,7.5,0
+82.42,arabica,guatemala,juan luis alvarado romero,las merceditas,1700.0,2016,"June 1st, 2017",bourbon,washed / wet,green,0.12,0,0,0.0,50,7.67,7.58,0
+82.42,arabica,guatemala,juan luis alvarado romero,la esmeralda,157.8864,2017,"June 1st, 2017",bourbon,washed / wet,green,0.12,0,0,0.0,20,7.58,7.5,0
+82.42,arabica,guatemala,juan luis alvarado romero,providencia,,2017,"January 20th, 2017",caturra,washed / wet,green,0.11,0,3,2.0,275,7.5,7.42,0
+82.42,arabica,colombia,racafe & cia s.c.a,,1600.0,2016,"August 5th, 2016",caturra,washed / wet,green,0.11,0,1,0.0,43,5.08,7.75,0
+82.42,arabica,china,yunnan coffee exchange,menglian gao sanlin coffee factory,1600.0,2015,"April 6th, 2016",catimor,washed / wet,green,0.1,0,0,0.0,3,7.67,7.42,0
+82.42,arabica,brazil,bourbon specialty coffees,,,2016,"January 12th, 2016",,,green,0.11,0,0,1.0,300,7.42,7.5,0
+82.42,arabica,"tanzania, united republic of",gladness obed pallangyo,nguruma,2285.0,2015,"November 16th, 2015",ruiru 11,washed / wet,green,0.13,0,7,0.0,10,7.67,7.25,0
+82.42,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,0,0.0,320,7.17,7.83,0
+82.42,arabica,guatemala,the coffee source inc.,several,1400.0,2013,"December 18th, 2014",caturra,washed / wet,green,0.1,0,0,0.0,250,7.5,7.5,0
+82.42,arabica,mexico,productos y servicios chilindron s.a. de c.v.,los llanitos,1296.0,2014,"August 14th, 2014",typica,washed / wet,green,0.11,0,0,0.0,10,7.42,7.5,0
+82.42,arabica,brazil,nucoffee,fazenda serra negra,1000.0,2012,"May 8th, 2014",catuai,semi-washed / semi-pulped,blue-green,0.12,0,1,0.0,39,7.58,7.67,0
+82.42,arabica,peru,dane loraas,,,2013,"January 21st, 2014",,washed / wet,green,,0,3,0.0,320,7.58,7.58,0
+82.42,arabica,brazil,ipanema coffees,fazenda rio verde,1260.0,2013,"December 30th, 2013",yellow bourbon,natural / dry,green,,0,0,0.0,220,7.25,7.33,0
+82.42,arabica,mexico,manuel herrera juarez,finca los barreales,1170.0,2013,"December 12th, 2013",bourbon,washed / wet,green,0.12,0,0,0.0,10,7.5,7.58,0
+82.42,arabica,honduras,brent hall,,,2012,"December 10th, 2013",,washed / wet,,0.09,0,2,0.0,1,7.25,7.67,0
+82.42,arabica,colombia,racafe & cia s.c.a,,1775.0,2013,"May 31st, 2013",caturra,washed / wet,green,0.11,0,9,0.0,250,7.67,7.42,0
+82.42,arabica,mexico,nestor mendez gomez,cipresal,1560.0,2013,"March 29th, 2013",typica,washed / wet,green,0.12,0,5,0.0,49,7.5,7.42,0
+82.42,arabica,mexico,jesus salazar velasco,pante san pedro,1400.0,2012,"September 11th, 2012",typica,semi-washed / semi-pulped,green,0.13,0,2,0.0,20,7.42,7.58,0
+82.42,arabica,mexico,"el equimite, cafetal biodinámico","cafetal el equimite, rancho agroecológico",1300.0,2012,"September 10th, 2012",typica,washed / wet,green,0.14,0,9,0.0,35,7.42,7.58,0
+82.42,arabica,mexico,manuel herrera juarez,los barreales 1112lbcat_s110312,1170.0,2012,"August 31st, 2012",caturra,washed / wet,green,0.13,0,1,0.0,10,7.75,7.33,0
+82.42,arabica,mexico,dario cesar galeana sanchez,corral del diablo lote 1,1300.0,2012,"July 25th, 2012",typica,washed / wet,green,0.11,0,0,0.0,74,7.5,7.58,0
+82.42,arabica,mexico,jose daniel cobilt castro,cañada fria,1350.0,2012,"July 11th, 2012",pacamara,washed / wet,green,0.14,0,6,0.0,26,7.58,7.58,0
+82.42,arabica,mexico,alvaro quiros perez,finca nextlalpa,1150.0,2012,"July 3rd, 2012",caturra,washed / wet,green,0.11,0,0,0.0,10,7.58,7.33,0
+82.42,arabica,mexico,olivia hernandez virves,santa rosa,1250.0,2012,"June 6th, 2012",bourbon,washed / wet,,0.13,0,4,0.0,1,7.67,7.58,0
+82.42,arabica,mexico,finca las nieves,fln mirador,1450.0,2012,"April 9th, 2012",typica,washed / wet,bluish-green,0.12,0,0,0.0,10,7.83,7.5,0
+82.42,arabica,colombia,carcafe ltda ci,,442.0,2012,"January 31st, 2012",caturra,natural / dry,,,0,2,0.0,250,7.67,7.33,0
+82.42,arabica,brazil,nucoffee,santa mariana,,2012,"January 23rd, 2012",arusha,natural / dry,blue-green,0.11,0,2,0.0,51,7.75,7.5,0
+82.42,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2011,"December 22nd, 2011",caturra,washed / wet,green,,0,2,0.0,250,7.33,7.58,0
+82.42,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2011,"September 22nd, 2011",,,,0.02,0,1,0.0,0,7.58,7.25,0
+82.33,arabica,honduras,bismarck castro,los hicaques,1396.0,2017,"April 6th, 2017",caturra,washed / wet,green,0.1,0,8,1.0,275,7.5,7.58,0
+82.33,arabica,brazil,pedro santos e silva,fazenda são pedro,982.0,2016,"February 9th, 2017",catuai,natural / dry,green,0.11,0,11,3.0,320,7.33,7.5,0
+82.33,arabica,brazil,gabriel barbara,,,2016,"October 13th, 2016",,natural / dry,green,0.11,0,14,4.0,305,7.42,7.42,0
+82.33,arabica,brazil,ipanema coffees,capoeirinha,934.0,2016,"August 16th, 2016",bourbon,natural / dry,bluish-green,0.11,0,3,2.0,320,7.5,7.5,0
+82.33,arabica,costa rica,"ceca, s.a.",gamboa,1850.0,2015,"July 15th, 2016",caturra,washed / wet,bluish-green,0.1,6,3,1.0,100,7.75,7.5,0
+82.33,arabica,costa rica,rodrigo soto,rio jorco,1550.0,2015,"May 17th, 2016",catuai,washed / wet,green,,0,0,2.0,130,7.75,7.33,0
+82.33,arabica,china,yunnan coffee exchange,yun lan coffee co. ltd,1580.0,2015,"April 5th, 2016",catimor,pulped natural / honey,green,0.12,0,2,6.0,3,7.5,7.58,0
+82.33,arabica,brazil,ipanema coffees,rio verde,1268.0,2015,"October 8th, 2015",bourbon,natural / dry,green,0.07,0,0,0.0,12,8.25,7.83,0
+82.33,arabica,brazil,bourbon specialty coffees,,,2015,"April 20th, 2015",mundo novo,natural / dry,green,0.11,0,10,0.0,300,7.42,7.5,0
+82.33,arabica,guatemala,juan luis alvarado romero,finca loma linda y anexo,1676.4,2015,"March 10th, 2015",bourbon,washed / wet,green,0.1,0,6,0.0,275,7.5,7.42,0
+82.33,arabica,malawi,afca,utchisi mountain,1450.0,2014,"November 4th, 2014",gesha,washed / wet,green,0.12,0,0,0.0,10,7.33,7.58,0
+82.33,arabica,brazil,ipanema coffees,rio verde,1100.0,2014,"October 15th, 2014",bourbon,natural / dry,blue-green,0.11,0,0,0.0,10,7.75,8.08,0
+82.33,arabica,guatemala,juan luis alvarado romero,el morito,1524.0,2014,"June 10th, 2014",pacas,washed / wet,green,0.12,0,3,0.0,250,7.58,7.67,0
+82.33,arabica,mexico,dane loraas,,,2014,"April 2nd, 2014",,washed / wet,green,0.11,0,0,0.0,320,7.33,7.58,0
+82.33,arabica,colombia,the coffee source inc.,several,1300.0,2013,"January 21st, 2014",caturra,washed / wet,green,0.1,0,2,0.0,250,7.42,7.33,0
+82.33,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,guo cun nong yuan 國村農園,200.0,2013,"December 26th, 2013",typica,semi-washed / semi-pulped,green,0.11,0,0,0.0,10,7.5,7.5,0
+82.33,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,yu jin gui 玉金櫃咖啡,600.0,2013,"December 26th, 2013",typica,washed / wet,green,0.11,0,0,0.0,10,7.5,7.5,0
+82.33,arabica,guatemala,juan luis alvarado romero,el morito,1310.64,2013,"July 16th, 2013",bourbon,washed / wet,green,0.12,2,1,0.0,250,7.5,7.42,0
+82.33,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"June 21st, 2013",caturra,washed / wet,green,,0,1,0.0,250,7.5,7.42,0
+82.33,arabica,mexico,alfredo bojalil,santa teresa,1300.0,2013,"March 15th, 2013",typica,washed / wet,green,0.12,0,3,0.0,250,7.67,7.5,0
+82.33,arabica,costa rica,michael gavina,,,2012,"October 9th, 2012",,washed / wet,green,,0,14,0.0,275,7.92,7.58,0
+82.33,arabica,guatemala,juan luis alvarado romero,finca el morito,1752.6,2012,"October 5th, 2012",bourbon,washed / wet,green,0.11,0,3,0.0,275,7.67,7.5,0
+82.33,arabica,mexico,saul m. hernandez ramirez,tepemalacax,441.0,2012,"September 27th, 2012",typica,natural / dry,,0.15,1,8,0.0,10,7.58,7.67,0
+82.33,arabica,mexico,manuel herrera juarez,finca los barreales 1112lbga7250412,1170.0,2012,"August 31st, 2012",bourbon,washed / wet,green,0.13,0,9,0.0,10,7.67,7.58,0
+82.33,arabica,guatemala,juan luis alvarado romero,agropecuaria quiagral,1310.64,2012,"May 23rd, 2012",bourbon,washed / wet,green,0.1,2,5,0.0,250,7.5,7.67,0
+82.33,arabica,brazil,nucoffee,sitío santa luzia,1100.0,2012,"April 11th, 2012",mundo novo,natural / dry,green,0.12,0,2,0.0,16,7.58,7.5,0
+82.33,arabica,mexico,maria luisa del carmen rojas narvaez,cafetal santa maria,1300.0,2012,"March 5th, 2012",typica,washed / wet,green,0.11,0,0,0.0,10,8.0,7.75,0
+82.33,arabica,brazil,nucoffee,café citrus,950.0,2012,"February 17th, 2012",mundo novo,washed / wet,green,0.11,0,2,0.0,44,7.58,7.58,0
+82.33,arabica,colombia,carcafe ltda ci,,442.0,2012,"January 31st, 2012",caturra,natural / dry,green,,0,0,0.0,250,7.83,7.58,0
+82.25,arabica,brazil,klem organics,fazendas klem ltda,1100.0,,"November 15th, 2017",catuai,washed / wet,green,0.09,2,10,6.0,1062,7.58,7.5,0
+82.25,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,眉泉莊園,,2016,"February 13th, 2017",,,blue-green,0.1,0,0,0.0,1,7.0,7.08,0
+82.25,arabica,guatemala,juan luis alvarado romero,linda vista,1450.0,2016,"August 31st, 2016",pacas,washed / wet,green,0.11,0,2,2.0,275,7.67,7.5,0
+82.25,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,9,0.0,180,7.42,7.67,0
+82.25,arabica,el salvador,consejo salvadoreño del café,zapato de mico,1500.0,2014,"July 8th, 2015",bourbon,washed / wet,green,0.12,0,0,0.0,275,7.58,7.67,0
+82.25,arabica,honduras,cadexsa,bethel,1350.0,2015,"April 15th, 2015",catuai,washed / wet,green,0.11,0,2,0.0,275,7.58,7.5,0
+82.25,arabica,malawi,afca,kachere,1180.0,2014,"November 4th, 2014",gesha,washed / wet,blue-green,0.13,0,0,0.0,10,7.58,7.42,0
+82.25,arabica,brazil,ipanema coffees,rio verde,1100.0,2014,"October 16th, 2014",bourbon,natural / dry,green,0.11,0,0,0.0,320,7.75,7.58,0
+82.25,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,guo xing ka fei wang 國姓咖啡王咖啡莊園,650.0,2013,"December 26th, 2013",typica,washed / wet,green,0.11,0,0,0.0,35,7.5,7.5,0
+82.25,arabica,mexico,jesus carlos cardenas valdivia,finca huehuetecpan,1338.0,2013,"July 19th, 2013",mundo novo,washed / wet,blue-green,0.12,0,4,0.0,150,7.58,7.58,0
+82.25,arabica,united states (hawaii),kona pacific farmers cooperative,,,2013,"May 3rd, 2013",hawaiian kona,natural / dry,bluish-green,,0,1,0.0,6,7.33,7.42,0
+82.25,arabica,mexico,saul m. hernandez ramirez,omicuatla,533.0,2012,"September 27th, 2012",bourbon,washed / wet,,0.16,3,8,0.0,10,7.58,7.58,0
+82.25,arabica,guatemala,juan luis alvarado romero,finca medina,1390.8024,2012,"September 19th, 2012",bourbon,washed / wet,green,0.11,0,2,0.0,275,7.5,7.5,0
+82.25,arabica,mexico,manuel herrera juarez,los barreales 1112lbgr7230412,1170.0,2012,"August 31st, 2012",bourbon,washed / wet,green,0.13,0,3,0.0,10,7.5,7.58,0
+82.25,arabica,mexico,guillermo rojas saldana,jamaica,1250.0,2012,"August 30th, 2012",typica,washed / wet,green,0.12,0,13,0.0,40,7.67,7.58,0
+82.25,arabica,el salvador,adam kline,,,2012,"August 21st, 2012",other,washed / wet,green,,2,5,0.0,288,7.75,7.33,0
+82.25,arabica,mexico,sergio de la vequia bernardi,chilcuatla,1100.0,2012,"July 11th, 2012",typica,washed / wet,green,0.11,0,0,0.0,250,7.33,7.58,0
+82.25,arabica,mexico,organizaciones de productores de cafe colimense,comunidad de canoas,900.0,2012,"April 2nd, 2012",typica,washed / wet,green,0.1,0,3,0.0,250,7.42,7.5,0
+82.25,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2012,"February 22nd, 2012",caturra,washed / wet,green,0.12,0,1,0.0,250,7.5,7.42,0
+82.25,arabica,colombia,racafe & cia s.c.a,,1775.0,2012,"February 9th, 2012",caturra,washed / wet,green,0.11,0,0,0.0,100,7.67,7.33,0
+82.25,arabica,brazil,nucoffee,caxambu,,2012,"January 23rd, 2012",arusha,natural / dry,green,0.12,0,1,0.0,84,7.67,7.58,0
+82.25,arabica,colombia,racafe & cia s.c.a,,,,"March 1st, 2011",,,,0.22,0,2,0.0,149,7.17,7.25,0
+82.17,arabica,brazil,ipanema coffees,fazenda capoeirnha,934.0,2016,"August 16th, 2016",bourbon,natural / dry,green,0.11,0,5,1.0,320,7.42,7.42,0
+82.17,arabica,honduras,bismarck castro,las cuchillas,1500.0,2015,"June 9th, 2016",caturra,washed / wet,bluish-green,0.11,0,2,1.0,200,7.5,7.5,0
+82.17,arabica,nicaragua,"bencafe, s. a.",el brigadum - la coronela,1000.0,,"March 15th, 2016",,,green,0.1,0,1,0.0,275,7.5,7.5,0
+82.17,arabica,"tanzania, united republic of",langiro farm group,langiro farm group,1650.0,2015,"November 16th, 2015",bourbon,washed / wet,green,0.13,1,6,0.0,30,7.58,7.42,0
+82.17,arabica,"tanzania, united republic of",ibero coffee trading co (t) ltd,,1600.0,2015,"October 20th, 2015",other,washed / wet,green,0.12,0,1,0.0,300,7.42,7.42,0
+82.17,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,1,0.0,320,6.92,7.58,0
+82.17,arabica,thailand,doi tung development project,,800.0,2014,"June 9th, 2015",,washed / wet,bluish-green,0.12,0,0,0.0,1,7.42,7.42,0
+82.17,arabica,honduras,cadexsa,bethel,1350.0,2015,"April 15th, 2015",catuai,washed / wet,green,0.11,0,2,0.0,275,7.67,7.5,0
+82.17,arabica,guatemala,essencecoffee,blue lake,1500.0,2014,"March 21st, 2015",bourbon,washed / wet,blue-green,0.09,0,4,0.0,250,7.42,7.42,0
+82.17,arabica,brazil,bourbon specialty coffees,,,2014,"January 15th, 2015",mundo novo,natural / dry,green,0.12,0,1,0.0,300,7.58,7.5,0
+82.17,arabica,"tanzania, united republic of",tembo coffee company ltd,ilomba 2,1700.0,2014,"December 15th, 2014",other,washed / wet,green,0.12,0,1,0.0,10,7.75,7.42,0
+82.17,arabica,mexico,j.andrade,el pino,1100.0,2013,"July 15th, 2014",other,washed / wet,green,0.12,0,0,0.0,200,7.42,7.33,0
+82.17,arabica,mexico,lusso lab,,1400.0,2013,"April 10th, 2014",other,washed / wet,,0.1,1,1,0.0,2,7.5,7.5,0
+82.17,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,song yue coffee 嵩岳咖啡,1200.0,2013,"December 26th, 2013",typica,other,green,0.11,0,0,0.0,60,7.5,7.5,0
+82.17,arabica,taiwan,"lin, che-hao krude 林哲豪",kan tou mountain coffee 崁頭山咖啡館,800.0,2012,"May 29th, 2013",typica,washed / wet,green,,0,0,0.0,80,7.67,7.5,0
+82.17,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2013,"March 20th, 2013",caturra,washed / wet,bluish-green,,0,1,0.0,250,7.33,7.25,0
+82.17,arabica,mexico,saul m. hernandez ramirez,el nanchi,1144.0,2012,"September 27th, 2012",typica,washed / wet,,0.15,1,9,0.0,10,7.5,7.67,0
+82.17,arabica,guatemala,the coffee source inc.,,1350.0,2012,"August 2nd, 2012",caturra,washed / wet,,0.12,0,2,0.0,250,7.25,7.75,0
+82.17,arabica,mexico,salvador caro carrion,las truchas,1000.0,2012,"July 11th, 2012",typica,washed / wet,green,0.12,0,4,0.0,200,7.5,7.58,0
+82.17,arabica,mexico,organizaciones de productores de cafe colimense,"la calera, barranca de la leona, el nogal",1200.0,2012,"July 2nd, 2012",typica,washed / wet,green,0.1,0,1,0.0,60,7.0,7.67,0
+82.17,arabica,colombia,exportadora de cafe condor s.a,,1800.0,,"February 9th, 2011",,,,0.08,0,0,0.0,250,7.58,7.67,0
+82.08,arabica,indonesia,sanjava coffee,various,1300.0,2017,"August 3rd, 2017",bourbon,washed / wet,,0.15,0,3,0.0,2,7.5,7.5,0
+82.08,arabica,colombia,raúl vargas,,,2016,"February 20th, 2017",caturra,washed / wet,green,,0,6,7.0,275,7.75,7.58,0
+82.08,arabica,brazil,ipanema coffees,fazenda capoeirnha,894.0,2016,"August 16th, 2016",bourbon,natural / dry,green,0.11,0,3,1.0,320,7.42,7.58,0
+82.08,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,1,0.0,320,7.25,7.25,0
+82.08,arabica,costa rica,"cafetalera internacional cafinter, s.a.",el patalillo,1300.0,2015,"April 10th, 2015",caturra,washed / wet,blue-green,,0,0,0.0,275,7.75,7.42,0
+82.08,arabica,"tanzania, united republic of",balam hinyula,ampcg,1500.0,2014,"March 25th, 2015",bourbon,washed / wet,green,0.12,0,5,0.0,300,7.42,7.33,0
+82.08,arabica,"tanzania, united republic of",ngorogoro convenant estate,ngorogoro convenant estate,1600.0,2014,"January 8th, 2015",other,washed / wet,green,0.12,0,3,0.0,1,7.42,7.5,0
+82.08,arabica,colombia,cafe politico,,,2013,"September 12th, 2014",,washed / wet,green,0.11,1,0,0.0,1,7.5,7.42,0
+82.08,arabica,costa rica,"ceca, s.a.",cafetalera aquiares,,2013,"March 21st, 2014",caturra,washed / wet,green,0.11,0,2,0.0,150,7.58,7.33,0
+82.08,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"November 26th, 2012",hawaiian kona,natural / dry,bluish-green,0.11,0,0,0.0,4,7.25,7.58,0
+82.08,arabica,mexico,"el equimite, cafetal biodinámico","cafetal el equimite, rancho agroecológico",1300.0,2012,"September 10th, 2012",typica,washed / wet,green,0.13,0,7,0.0,35,7.42,7.58,0
+82.08,arabica,mexico,julio perez hernandez,,1800.0,2012,"August 30th, 2012",typica,washed / wet,green,0.13,3,13,0.0,250,7.5,7.42,0
+82.08,arabica,mexico,rosa aurora falcon fernandez,bola de oro,1250.0,2012,"July 26th, 2012",typica,washed / wet,green,0.11,0,11,0.0,15,7.67,7.5,0
+82.08,arabica,vietnam,royal base corporation,"apollo co., ltd.",1040.0,2012,"July 23rd, 2012",other,natural / dry,green,0.12,0,2,0.0,1,7.67,8.0,0
+82.08,arabica,mexico,sergio de la vequia bernardi,tomatlancillo,1250.0,2012,"July 11th, 2012",typica,washed / wet,green,0.11,0,1,0.0,250,7.58,7.42,0
+82.08,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"February 23rd, 2012",hawaiian kona,washed / wet,green,0.1,0,2,0.0,10,7.33,7.5,0
+82.08,arabica,colombia,carcafe ltda ci,,1600.0,2011,"April 18th, 2011",,,,0.08,1,5,0.0,275,7.67,7.42,0
+82.0,arabica,honduras,bismarck castro,las moras,1600.0,2017,"June 1st, 2017",caturra,washed / wet,green,0.12,0,1,0.0,275,7.5,7.5,0
+82.0,arabica,honduras,bismarck castro,las moras,1600.0,2016,"April 6th, 2017",caturra,natural / dry,green,0.1,0,7,1.0,275,7.5,7.5,0
+82.0,arabica,brazil,ipanema coffees,capoeirinha,944.0,2016,"August 16th, 2016",bourbon,natural / dry,green,0.11,0,3,2.0,230,7.5,7.33,0
+82.0,arabica,"tanzania, united republic of",didas,family farm,1650.0,2015,"November 16th, 2015",other,washed / wet,green,0.13,0,20,0.0,2,7.67,7.33,0
+82.0,arabica,laos,minwook ku,club green,1250.0,2015,"November 5th, 2015",other,washed / wet,blue-green,0.12,0,0,0.0,1,7.42,7.5,0
+82.0,arabica,"tanzania, united republic of",finca estate,finca estate,1350.0,2014,"December 18th, 2014",other,washed / wet,green,0.12,0,3,0.0,1,7.42,7.42,0
+82.0,arabica,malawi,afca,chikali,2500.0,2014,"October 31st, 2014",gesha,washed / wet,bluish-green,0.13,0,1,0.0,16,7.5,7.42,0
+82.0,arabica,taiwan,"lin, che-hao krude 林哲豪","you siang coffee farmtainan, taiwan 台灣台南優香咖啡",600.0,2013,"July 22nd, 2014",typica,washed / wet,green,0.09,0,0,0.0,50,7.33,7.5,0
+82.0,arabica,thailand,doi tung development project,,800.0,2013,"June 20th, 2014",,washed / wet,green,0.11,0,0,0.0,1,7.58,7.5,0
+82.0,arabica,costa rica,eric thormaehlen,various,1300.0,2013,"June 9th, 2014",catuai,washed / wet,green,0.1,0,4,0.0,250,7.5,7.25,0
+82.0,arabica,honduras,beneficio santa rosa,bsr,1400.0,2014,"April 30th, 2014",caturra,washed / wet,green,0.11,0,5,0.0,275,7.33,7.33,0
+82.0,arabica,colombia,racafe & cia s.c.a,,1900.0,2013,"September 13th, 2013",caturra,washed / wet,green,0.11,0,1,0.0,250,7.33,7.33,0
+82.0,arabica,taiwan,"lin, che-hao krude 林哲豪",gao chun fang 高醇坊,650.0,2012,"June 3rd, 2013",typica,washed / wet,bluish-green,0.12,0,0,0.0,30,7.42,7.58,0
+82.0,arabica,brazil,owen carver,café do paraíso,1038.5,2012,"May 21st, 2013",mundo novo,natural / dry,blue-green,0.11,0,0,0.0,1,7.33,7.67,0
+82.0,arabica,mexico,jorge octavio escamilla prado,la ceiba,940.0,2012,"July 11th, 2012",typica,washed / wet,green,0.12,0,1,0.0,15,7.67,7.33,0
+82.0,arabica,brazil,nucoffee,campo das flores,1000.0,2012,"June 4th, 2012",mundo novo,natural / dry,green,0.12,0,1,0.0,50,7.42,7.5,0
+82.0,arabica,brazil,nucoffee,são josé da lagoa,1050.0,2012,"April 11th, 2012",catuai,semi-washed / semi-pulped,blue-green,0.11,0,1,0.0,75,7.42,7.5,0
+82.0,arabica,guatemala,juan luis alvarado romero,el faro,,2012,"March 26th, 2012",bourbon,natural / dry,green,0.11,0,3,0.0,250,7.33,7.33,0
+82.0,arabica,brazil,nucoffee,santa mariana/são vicente,950.0,2012,"February 17th, 2012",mundo novo,semi-washed / semi-pulped,green,0.12,0,2,0.0,53,7.58,7.5,0
+82.0,arabica,guatemala,felipe isaza,conquista / morito,1402.08,2012,"February 1st, 2012",bourbon,washed / wet,green,,0,10,0.0,250,7.75,7.33,0
+82.0,arabica,colombia,racafe & cia s.c.a,,1775.0,,"July 29th, 2011",caturra,,,0.07,0,2,0.0,150,7.33,7.0,0
+81.92,arabica,guatemala,juan luis alvarado romero,la esperanza,1901.0,2017,"August 22nd, 2017",bourbon,washed / wet,green,0.1,0,1,0.0,25,7.58,7.5,0
+81.92,arabica,guatemala,juan luis alvarado romero,las delicias,1219.2,2017,"June 22nd, 2017",bourbon,washed / wet,green,0.11,0,0,2.0,50,7.5,7.5,0
+81.92,arabica,honduras,bismarck castro,los hicaques,1400.0,2017,"June 1st, 2017",caturra,washed / wet,green,0.12,0,1,0.0,274,7.58,7.5,0
+81.92,arabica,brazil,gabriel barbara,santa bárbara,1020.0,2016,"October 26th, 2016",catuai,natural / dry,green,0.11,0,4,0.0,305,7.42,7.33,0
+81.92,arabica,el salvador,consejo salvadoreño del café,la esperanza,1250.0,2014,"May 5th, 2015",bourbon,washed / wet,green,0.11,0,2,0.0,275,7.67,7.58,0
+81.92,arabica,guatemala,juan luis alvarado romero,las cebollas y anexos,1550.0,2015,"April 20th, 2015",catuai,washed / wet,green,0.11,0,7,0.0,275,7.58,7.58,0
+81.92,arabica,"tanzania, united republic of",mcomafa co ltd,mcomafa farm no1155gr,1877.0,2014,"January 6th, 2015",other,washed / wet,green,0.12,0,4,0.0,114,7.33,7.33,0
+81.92,arabica,nicaragua,chris finch,,,2013,"July 29th, 2014",,washed / wet,green,0.12,3,4,0.0,275,7.58,7.42,0
+81.92,arabica,zambia,lusso lab,mubuyu munali,1250.0,2014,"June 20th, 2014",sl28,washed / wet,,,1,3,0.0,13,7.67,7.08,0
+81.92,arabica,honduras,rob tuttle,,,2012,"January 17th, 2014",,washed / wet,green,0.11,0,0,0.0,1,7.42,7.33,0
+81.92,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,dragon coffee 龍咖啡,1000.0,2012,"December 26th, 2013",typica,other,green,0.11,0,0,0.0,35,7.5,7.5,0
+81.92,arabica,mexico,calixto guillen vazquez,various,1300.0,2013,"March 29th, 2013",bourbon,washed / wet,green,0.12,0,6,0.0,450,7.58,7.5,0
+81.92,arabica,mexico,saul m. hernandez ramirez,platanal,981.0,2012,"September 27th, 2012",typica,semi-washed / semi-pulped,,0.13,2,7,0.0,10,7.5,7.5,0
+81.92,arabica,mexico,saul m. hernandez ramirez,texpanco,690.0,2012,"September 27th, 2012",mundo novo,washed / wet,,0.14,2,8,0.0,10,7.5,7.42,0
+81.92,arabica,mexico,juan hermilio sampieri carcamo,la laja,1650.0,2012,"July 11th, 2012",other,washed / wet,green,0.12,0,4,0.0,30,7.33,7.58,0
+81.92,arabica,mexico,modesto landeros flores,mata larga,1000.0,2012,"July 11th, 2012",bourbon,washed / wet,green,0.12,0,0,0.0,62,7.67,7.42,0
+81.92,arabica,brazil,nucoffee,sitío corrego da olaria/são caetano,1100.0,2012,"February 29th, 2012",mundo novo,natural / dry,green,0.12,0,3,0.0,8,7.42,7.58,0
+81.92,arabica,colombia,exportadora de cafe condor s.a,,1600.0,2010,"February 1st, 2011",,,,0.09,0,1,0.0,250,7.67,7.33,0
+81.83,arabica,guatemala,juan luis alvarado romero,la esmeralda,157.8864,2017,"August 22nd, 2017",bourbon,washed / wet,green,0.1,1,1,0.0,25,7.42,7.5,0
+81.83,arabica,costa rica,troy quimby,estate la patricia,1900.0,2016,"February 13th, 2017",catuai,pulped natural / honey,green,,1,4,0.0,15,7.25,7.33,0
+81.83,arabica,brazil,gabriel barbara,helena,973.0,2016,"January 20th, 2017",mundo novo,natural / dry,green,0.11,0,3,1.0,200,7.42,7.5,0
+81.83,arabica,indonesia,aulia arif syahri,mudar,1250.0,2015,"January 19th, 2017",other,other,green,0.11,0,0,1.0,166,7.75,7.83,0
+81.83,arabica,guatemala,juan luis alvarado romero,chapultepec,3280.0,2015,"August 2nd, 2016",bourbon,washed / wet,green,0.1,2,6,0.0,130,7.58,7.5,0
+81.83,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,1,0.0,320,7.17,7.58,0
+81.83,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,0,0.0,300,7.58,7.0,0
+81.83,arabica,myanmar,u mg mg,wat-ka-bu,,2015,"July 17th, 2015",catuai,washed / wet,green,,0,2,0.0,1,7.33,7.58,0
+81.83,arabica,mexico,viridiana,rancho bonito,1425.0,2015,"June 25th, 2015",catuai,washed / wet,green,0.11,0,7,0.0,250,7.58,7.5,0
+81.83,arabica,honduras,cadexsa,cerro bueno,1400.0,2015,"May 12th, 2015",catuai,washed / wet,green,0.12,0,1,0.0,275,7.5,7.5,0
+81.83,arabica,costa rica,"cafetalera internacional cafinter, s.a.",el patalillo,1300.0,2015,"May 7th, 2015",caturra,washed / wet,green,0.09,0,0,0.0,275,7.67,7.5,0
+81.83,arabica,taiwan,"lin, che-hao krude 林哲豪",gao chun fang 高醇坊,700.0,2014,"April 30th, 2015",typica,washed / wet,green,,0,0,0.0,8,7.67,7.33,0
+81.83,arabica,indonesia,essencecoffee,dozen small farmer,1300.0,2014,"March 21st, 2015",typica,other,,0.11,2,6,0.0,300,7.42,7.42,0
+81.83,arabica,malawi,afca,kakoma,1556.0,2014,"October 31st, 2014",gesha,washed / wet,green,0.13,0,0,0.0,24,7.58,7.42,0
+81.83,arabica,brazil,ipanema coffees,rio verde,1100.0,2014,"October 15th, 2014",bourbon,natural / dry,green,0.11,0,0,0.0,320,7.33,7.58,0
+81.83,arabica,honduras,,gran manzana y el aguacate,1350.0,2014,"May 16th, 2014",caturra,natural / dry,green,0.1,0,4,0.0,275,7.5,7.5,0
+81.83,arabica,mexico,kurt kappeli,various,1550.0,2014,"April 26th, 2014",typica,washed / wet,green,0.11,0,0,0.0,280,7.42,7.42,0
+81.83,arabica,colombia,racafe & cia s.c.a,,1775.0,2013,"July 19th, 2013",caturra,washed / wet,bluish-green,,2,0,0.0,50,7.5,7.5,0
+81.83,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"March 6th, 2013",hawaiian kona,natural / dry,bluish-green,,1,1,0.0,19,7.83,7.83,0
+81.83,arabica,brazil,jacques pereira carneiro,sertao farm,1250.0,2012,"March 2nd, 2013",bourbon,semi-washed / semi-pulped,bluish-green,0.12,0,0,0.0,300,7.75,7.75,0
+81.83,arabica,guatemala,juan luis alvarado romero,el sacramento,1310.64,2013,"February 26th, 2013",bourbon,washed / wet,green,0.11,0,1,0.0,250,7.83,7.67,0
+81.83,arabica,mexico,christina dusing,finca muxbal,1500.0,2012,"August 31st, 2012",bourbon,washed / wet,green,0.12,0,2,0.0,302,7.83,7.33,0
+81.83,arabica,mexico,jorge francisco martinez hachity,el deseo,1250.0,2012,"July 11th, 2012",typica,semi-washed / semi-pulped,green,0.12,0,10,0.0,15,7.33,7.33,0
+81.83,arabica,brazil,nucoffee,cianorte,925.0,2011,"October 28th, 2011",mundo novo,,,0.02,0,2,0.0,58,7.33,7.67,0
+81.83,arabica,colombia,exportadora de cafe condor s.a,,1700.0,2011,"June 14th, 2011",,,,0.05,0,0,0.0,250,7.58,7.5,0
+81.83,arabica,united states (hawaii),kona pacific farmers cooperative,kona pacific farmers cooperative,,,"May 24th, 2010",,,,0.02,3,12,0.0,30,7.25,7.58,0
+81.75,arabica,guatemala,juan luis alvarado romero,las merceditas,1700.0,2017,"June 22nd, 2017",bourbon,washed / wet,green,0.11,0,1,1.0,50,7.5,7.5,0
+81.75,arabica,vietnam,"sunvirtue co., ltd.",apollo estate,1040.0,2014,"December 21st, 2015",caturra,washed / wet,bluish-green,0.12,0,0,0.0,1,7.0,7.08,0
+81.75,arabica,"tanzania, united republic of",ngorogoro convenant estate,ngorogoro convenant estate,1600.0,2014,"January 8th, 2015",other,washed / wet,bluish-green,0.12,0,4,0.0,1,7.42,7.42,0
+81.75,arabica,brazil,cafe politico,,,2013,"August 25th, 2014",,natural / dry,bluish-green,0.1,0,1,0.0,1,7.17,7.25,0
+81.75,arabica,mexico,saul m. hernandez ramirez,los magueyes,774.0,2012,"September 27th, 2012",bourbon,washed / wet,,0.13,2,9,0.0,10,7.5,7.5,0
+81.75,arabica,mexico,sergio landa alarcon,finca tepictla,1250.0,2012,"September 10th, 2012",mundo novo,washed / wet,green,0.13,0,23,0.0,100,7.42,7.5,0
+81.75,arabica,mexico,diego manuel woolrich ramirez,"arroyo triste, arroyo triste, san jose vista hermosa",1100.0,2012,"September 4th, 2012",typica,washed / wet,green,0.11,0,1,0.0,42,7.42,7.5,0
+81.75,arabica,mexico,armando luis pohlenz martinez,,1550.0,2012,"August 30th, 2012",caturra,washed / wet,green,0.12,10,14,0.0,250,7.33,7.42,0
+81.75,arabica,mexico,enrique eduardo lopez aguilar,santa cruz - pante doña graciela,1650.0,2012,"June 6th, 2012",typica,washed / wet,,0.12,0,1,0.0,28,7.5,7.42,0
+81.75,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2011,"December 22nd, 2011",caturra,washed / wet,green,,0,1,0.0,250,7.33,7.42,0
+81.75,arabica,colombia,racafe & cia s.c.a,,1775.0,,"October 4th, 2011",,,,0.08,0,0,0.0,275,7.42,7.58,0
+81.67,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,0.11,0,5,0.0,320,7.42,7.5,0
+81.67,arabica,guatemala,juan luis alvarado romero,las merceditas,1700.0,2017,"August 22nd, 2017",bourbon,washed / wet,green,0.1,0,1,0.0,50,7.42,7.42,0
+81.67,arabica,guatemala,juan luis alvarado romero,la esmeralda,1219.2,2017,"June 5th, 2017",bourbon,washed / wet,green,0.12,0,3,1.0,80,7.42,7.33,0
+81.67,arabica,honduras,cadexsa,bethel,1450.0,2016,"May 2nd, 2016",catuai,washed / wet,blue-green,0.11,0,2,0.0,275,7.58,7.5,0
+81.67,arabica,"tanzania, united republic of",taylor winch (coffee) ltd.,ngima,1800.0,2016,"April 27th, 2016",,,green,,0,1,0.0,320,7.17,7.33,0
+81.67,arabica,nicaragua,"comercial internacional exportadora, s.a.",santa matilde,,,"March 11th, 2016",,,green,0.1,0,1,0.0,275,7.58,7.5,0
+81.67,arabica,colombia,racafe & cia s.c.a,,,2016,"January 21st, 2016",,,,,0,1,1.0,165,7.75,7.75,0
+81.67,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,0,0.0,320,7.25,7.75,0
+81.67,arabica,"tanzania, united republic of",dae ltd company,multiple,1500.0,2014,"January 2nd, 2015",other,washed / wet,green,0.12,0,0,0.0,20,7.42,7.33,0
+81.67,arabica,"tanzania, united republic of",tembo coffee company ltd,ilomba 1,1700.0,2013,"December 15th, 2014",other,washed / wet,green,0.12,0,7,0.0,10,7.33,7.33,0
+81.67,arabica,brazil,ipanema coffees,rio verde,1260.0,2014,"October 16th, 2014",bourbon,washed / wet,green,0.1,0,2,0.0,300,7.25,7.42,0
+81.67,arabica,indonesia,chris finch,,,2013,"May 23rd, 2014",sumatra,semi-washed / semi-pulped,bluish-green,0.11,0,0,0.0,320,7.17,7.42,0
+81.67,arabica,honduras,,gran manzana y el aguacate,1400.0,2014,"May 16th, 2014",caturra,natural / dry,green,0.1,0,5,0.0,275,7.5,7.33,0
+81.67,arabica,costa rica,"ceca, s.a.",gamboa,1850.0,2013,"April 26th, 2014",caturra,washed / wet,green,0.11,0,3,0.0,275,7.5,7.17,0
+81.67,arabica,mexico,dane loraas,,,2014,"April 2nd, 2014",,washed / wet,green,,0,4,0.0,320,7.42,7.42,0
+81.67,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,mu he zi coffee 木盒子咖啡園,150.0,2013,"December 26th, 2013",typica,semi-washed / semi-pulped,green,0.11,0,0,0.0,10,7.5,7.5,0
+81.67,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,guo xin ka fei 國昕咖啡,750.0,2013,"December 26th, 2013",typica,washed / wet,green,0.11,0,0,0.0,10,7.58,7.42,0
+81.67,arabica,mexico,fredy gordillo reyes,union ramal santa cruz,1400.0,2013,"March 29th, 2013",typica,washed / wet,green,0.12,0,6,0.0,310,7.5,7.42,0
+81.67,arabica,guatemala,juan luis alvarado romero,finca el morito,1752.6,2012,"October 5th, 2012",bourbon,washed / wet,green,0.11,0,4,0.0,275,7.5,7.67,0
+81.67,arabica,mexico,virginia gordillo gordillo,finca cafetalera la suiza,1650.0,2012,"September 11th, 2012",typica,washed / wet,green,0.13,1,13,0.0,100,7.25,7.67,0
+81.67,arabica,mexico,jose luis munoz guerrero,,1400.0,2012,"August 30th, 2012",bourbon,washed / wet,green,0.11,0,4,0.0,15,7.67,7.25,0
+81.67,arabica,mexico,christina dusing,ucipa santa catarina,1200.0,2012,"July 27th, 2012",bourbon,washed / wet,green,0.11,0,2,0.0,275,7.5,7.42,0
+81.67,arabica,mexico,alfredo bojalil,finca nueva linda,1400.0,2012,"April 2nd, 2012",bourbon,washed / wet,green,0.11,0,2,0.0,250,7.58,7.42,0
+81.67,arabica,mexico,miguel cortes moreno,sacún palma,940.0,2012,"February 29th, 2012",caturra,semi-washed / semi-pulped,green,0.11,0,4,0.0,12,7.75,7.58,0
+81.67,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"February 8th, 2012",hawaiian kona,washed / wet,green,0.1,1,1,0.0,13,7.42,7.33,0
+81.58,arabica,honduras,mdh,various,1200.0,2018,"January 19th, 2018",catimor,washed / wet,blue-green,0.11,0,3,1.0,275,7.5,7.42,0
+81.58,arabica,guatemala,juan luis alvarado romero,la esperanza,,2017,"June 1st, 2017",bourbon,washed / wet,green,0.12,0,0,0.0,25,7.42,7.42,0
+81.58,arabica,taiwan,"lin, che-hao krude 林哲豪",baishengcun coffee 百勝村咖啡莊園,800.0,2016,"July 15th, 2016",typica,washed / wet,blue-green,0.1,0,0,0.0,20,7.42,7.42,0
+81.58,arabica,costa rica,"ceca, s.a.",cafetalera aquiares,,2015,"February 3rd, 2015",caturra,washed / wet,green,0.12,0,1,0.0,250,7.58,7.42,0
+81.58,arabica,"tanzania, united republic of",acacia hills ltd,acacia hills,1800.0,2014,"December 18th, 2014",other,washed / wet,green,0.12,0,5,0.0,100,7.42,7.42,0
+81.58,arabica,malawi,afca,kavuzi,1100.0,2014,"October 31st, 2014",gesha,washed / wet,green,0.13,0,0,0.0,10,7.42,7.42,0
+81.58,arabica,taiwan,"lin, che-hao krude 林哲豪",jacob's estate 雅谷咖啡,850.0,2014,"August 25th, 2014",typica,semi-washed / semi-pulped,,,0,0,0.0,50,7.33,7.17,0
+81.58,arabica,brazil,ipanema coffees,rio verde,1260.0,2013,"November 6th, 2013",yellow bourbon,washed / wet,blue-green,0.12,0,3,0.0,300,7.42,7.42,0
+81.58,arabica,guatemala,juan luis alvarado romero,el morito,1310.64,2013,"July 16th, 2013",bourbon,washed / wet,green,0.12,0,1,0.0,250,7.42,7.33,0
+81.58,arabica,mexico,fredy gordillo reyes,union ramal santa cruz,1400.0,2013,"March 29th, 2013",typica,washed / wet,green,0.12,0,9,0.0,310,7.67,7.5,0
+81.58,arabica,mexico,enrique eduardo lopez aguilar,las nubes - pante don jaime,1600.0,2012,"June 6th, 2012",marigojipe,natural / dry,,0.11,0,0,0.0,28,7.33,7.5,0
+81.58,arabica,mexico,enrique eduardo lopez aguilar,santa cruz - pante don jaime,1650.0,2012,"June 6th, 2012",typica,natural / dry,,0.11,0,2,0.0,28,7.67,7.58,0
+81.58,arabica,thailand,doi chaang coffee company,"doi chaang coffee original co.,ltd",1499.9208,2011,"November 16th, 2011",,,,0.01,0,0,0.0,12,7.08,7.33,0
+81.58,arabica,thailand,doi tung development project,doi tung development project,,2011,"August 16th, 2011",,,,0.2,0,0,0.0,1,7.33,7.33,0
+81.58,arabica,costa rica,benjamin schmerler,,1600.2,,"June 14th, 2011",,,,,0,1,0.0,1,7.25,7.17,0
+81.5,arabica,guatemala,juan luis alvarado romero,las delicias,1219.2,2017,"August 23rd, 2017",bourbon,washed / wet,green,0.1,0,0,0.0,50,7.67,7.58,0
+81.5,arabica,nicaragua,"exportadora atlantic, s.a.",finca las marías,1100.0,2017,"June 20th, 2017",caturra,other,green,0.11,0,3,0.0,550,7.5,7.42,0
+81.5,arabica,honduras,elsy reyes,las cuchillas,1400.0,2017,"June 3rd, 2017",caturra,washed / wet,green,0.1,0,5,0.0,275,7.5,7.5,0
+81.5,arabica,guatemala,juan luis alvarado romero,las delicias,,2017,"June 1st, 2017",bourbon,,green,0.12,0,0,0.0,50,7.5,7.42,0
+81.5,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,谷泉咖啡莊園,180.0,2015,"September 17th, 2015",typica,natural / dry,green,0.12,0,2,0.0,123,7.5,7.42,0
+81.5,arabica,myanmar,genius coffee,mixed,1219.2,2015,"July 17th, 2015",catuai,washed / wet,green,,0,4,0.0,1,7.25,7.42,0
+81.5,arabica,costa rica,santa laura exportadora de cafe s.l.e.c. s.a.,several,1200.0,2014,"January 7th, 2015",caturra,washed / wet,green,0.12,1,2,0.0,250,7.83,7.33,0
+81.5,arabica,malawi,afca,chinongo,1599.0,2014,"November 4th, 2014",gesha,washed / wet,green,0.12,0,0,0.0,15,7.67,7.42,0
+81.5,arabica,guatemala,juan luis alvarado romero,various,1219.2,2014,"September 23rd, 2014",other,washed / wet,green,0.12,0,0,0.0,250,7.5,7.42,0
+81.5,arabica,taiwan,"lin, che-hao krude 林哲豪",good mood coffee 馨晴咖啡,900.0,2014,"August 18th, 2014",typica,washed / wet,blue-green,0.11,0,0,0.0,50,7.42,7.33,0
+81.5,arabica,brazil,jacques pereira carneiro,pereira estate coffee,1200.0,2014,"July 29th, 2014",yellow bourbon,semi-washed / semi-pulped,green,,1,1,0.0,300,7.58,7.5,0
+81.5,arabica,haiti,myriam kaplan-pasternak,mixed,825.0,2013,"May 5th, 2014",blue mountain,washed / wet,bluish-green,0.11,0,0,0.0,300,7.42,7.33,0
+81.5,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,xu yuan zhang 徐源漳,600.0,2013,"December 26th, 2013",typica,other,green,0.11,0,0,0.0,5,7.5,7.42,0
+81.5,arabica,mexico,alfredo bojalil,nueva linda,1150.0,2013,"March 11th, 2013",typica,washed / wet,green,0.13,0,2,0.0,250,7.33,7.33,0
+81.5,arabica,mexico,alfredo bojalil,productor independiente guadalupe victoria,1600.0,2012,"August 30th, 2012",typica,washed / wet,green,0.12,0,5,0.0,250,7.58,7.42,0
+81.5,arabica,mexico,jose luis munoz guerrero,santa maria temaxcalapa,1100.0,2012,"August 29th, 2012",catuai,washed / wet,green,0.12,0,10,0.0,30,7.42,7.25,0
+81.5,arabica,mexico,jose luis munoz guerrero,canoa manzanillo,1000.0,2012,"August 1st, 2012",typica,semi-washed / semi-pulped,green,0.11,0,6,0.0,20,7.33,7.5,0
+81.5,arabica,mexico,tomas edelmann blass,hamburgo 7 arroyos,1250.0,2012,"July 26th, 2012",bourbon,washed / wet,green,0.13,0,5,0.0,50,7.42,7.42,0
+81.5,arabica,mexico,maria de la paz aguilar guillen,el romance azul,1100.0,2012,"July 26th, 2012",typica,natural / dry,green,0.11,0,3,0.0,15,7.5,7.5,0
+81.5,arabica,indonesia,specialty coffee association of indonesia,"ijen highland, east java",1400.0,2012,"May 24th, 2012",other,washed / wet,green,0.12,0,0,0.0,10,7.75,7.17,0
+81.5,arabica,brazil,jacques pereira carneiro,sertao,125.0,2012,"April 12th, 2012",bourbon,semi-washed / semi-pulped,blue-green,0.12,0,2,0.0,300,7.5,7.42,0
+81.5,arabica,guatemala,juan luis alvarado romero,chiquimulja / alpha cafe / senfro,,2012,"January 25th, 2012",bourbon,washed / wet,green,0.11,0,1,0.0,250,7.33,7.5,0
+81.5,arabica,colombia,racafe & cia s.c.a,,1450.0,,"September 7th, 2011",,,,0.06,1,0,0.0,250,7.42,7.42,0
+81.5,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"June 29th, 2010",,,,,0,17,0.0,16,7.33,7.33,0
+81.42,arabica,mexico,cafes tomari sa de cv,cafetal,1100.0,2017,"May 12th, 2017",mundo novo,washed / wet,green,0.12,1,17,5.0,200,7.58,7.33,0
+81.42,arabica,guatemala,juan luis alvarado romero,nueva granada,1371.6,2016,"March 17th, 2016",catuai,washed / wet,green,0.1,0,0,0.0,450,7.42,7.33,0
+81.42,arabica,brazil,cafebras,fazenda rio brilhante,1100.0,2015,"December 3rd, 2015",catuai,natural / dry,green,0.11,0,2,0.0,300,7.33,7.5,0
+81.42,arabica,honduras,cadexsa,cerro bueno,1400.0,2015,"May 12th, 2015",catuai,washed / wet,green,0.12,0,1,0.0,275,7.5,7.33,0
+81.42,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,山彎有機咖啡農場,110.0,2014,"November 23rd, 2014",typica,washed / wet,green,0.12,0,0,0.0,10,7.83,7.75,0
+81.42,arabica,malawi,afca,chimpumba,1422.0,2014,"November 4th, 2014",gesha,washed / wet,bluish-green,0.12,0,0,0.0,12,7.58,7.17,0
+81.42,arabica,brazil,ipanema coffees,rio verde,1100.0,2014,"October 17th, 2014",bourbon,natural / dry,green,,0,0,0.0,320,7.25,7.5,0
+81.42,arabica,guatemala,juan luis alvarado romero,santo tomas pachuj,1550.0,2014,"May 26th, 2014",bourbon,washed / wet,green,0.1,0,6,0.0,250,7.42,7.5,0
+81.42,arabica,mexico,kurt kappeli,various,1550.0,2014,"May 1st, 2014",typica,washed / wet,green,,1,1,0.0,280,7.67,7.33,0
+81.42,arabica,peru,dane loraas,,,2013,"February 27th, 2014",,washed / wet,bluish-green,0.1,1,5,0.0,280,7.42,7.42,0
+81.42,arabica,guatemala,juan luis alvarado romero,la union monte verde,1310.64,2013,"October 7th, 2013",bourbon,washed / wet,green,0.12,0,4,0.0,250,7.42,7.33,0
+81.42,arabica,mexico,saul m. hernandez ramirez,palantla,763.0,2012,"September 27th, 2012",caturra,washed / wet,,0.13,1,8,0.0,10,7.42,7.33,0
+81.42,arabica,mexico,grupo cafetalero los brujos spr de rl,los brujos,1100.0,2012,"June 6th, 2012",typica,washed / wet,,0.13,0,1,0.0,20,7.42,7.42,0
+81.42,arabica,colombia,exportadora de cafe condor s.a,,1750.0,2011,"November 11th, 2011",caturra,natural / dry,green,0.11,0,0,0.0,250,7.5,7.42,0
+81.42,arabica,colombia,exportadora de cafe condor s.a,,1880.0,2010,"February 22nd, 2011",,,,0.16,0,2,0.0,250,7.75,7.33,0
+81.42,arabica,united states (hawaii),kona pacific farmers cooperative,kona pacific farmers cooperative,,,"May 24th, 2010",peaberry,,,0.01,0,10,0.0,27,7.83,7.0,0
+81.33,arabica,colombia,racafe & cia s.c.a,,,2016,"November 8th, 2016",caturra,washed / wet,,,0,0,0.0,230,7.5,7.33,0
+81.33,arabica,honduras,bismarck castro,las cuchillas,1500.0,2016,"June 9th, 2016",caturra,washed / wet,bluish-green,0.11,0,3,2.0,275,7.5,7.5,0
+81.33,arabica,mexico,angel oscar medina rodriguez,,1130.0,2016,"February 25th, 2016",,,green,0.12,0,0,2.0,220,7.67,7.42,0
+81.33,arabica,brazil,cafebras,fazenda sacramento,1100.0,2015,"November 20th, 2015",catuai,natural / dry,green,0.11,0,14,0.0,300,7.25,7.33,0
+81.33,arabica,honduras,cadexsa,bethel,1350.0,2015,"May 22nd, 2015",catuai,washed / wet,green,0.09,0,4,0.0,275,7.58,7.42,0
+81.33,arabica,brazil,jacques pereira carneiro,sertao farm,1200.0,2014,"December 16th, 2014",yellow bourbon,other,green,0.12,0,6,0.0,300,7.17,7.33,0
+81.33,arabica,philippines,victoria,bacofa,1400.0,2014,"November 13th, 2014",other,washed / wet,green,0.14,0,3,0.0,2,7.08,7.33,0
+81.33,arabica,malawi,afca,usingini farm,1200.0,2014,"November 4th, 2014",gesha,washed / wet,green,0.13,0,1,0.0,31,7.75,7.33,0
+81.33,arabica,honduras,mayra yessenia torres,el cerron,1450.0,2014,"January 22nd, 2014",catuai,washed / wet,green,0.12,0,3,0.0,275,7.33,7.33,0
+81.33,arabica,mexico,julio perez hernandez,,1800.0,2012,"August 30th, 2012",typica,washed / wet,green,0.13,4,13,0.0,250,7.58,7.42,0
+81.33,arabica,mexico,hector gabriel barreda nader,cruz verde,1000.0,2012,"July 11th, 2012",typica,washed / wet,,0.12,0,4,0.0,70,7.33,7.25,0
+81.33,arabica,brazil,klem organics,fazendas klem ltda,1100.0,,"November 15th, 2017
+",catuai,natural / dry,green,0.11,0,0,0.0,42,7.5,7.58,0
+81.25,arabica,taiwan,"lin, che-hao krude 林哲豪",jing jing café 晶晶坊青山咖啡教室,680.0,2015,"May 18th, 2016",typica,natural / dry,green,0.12,0,0,0.0,20,7.83,7.75,0
+81.25,arabica,brazil,ipanema coffees,rio verde,,2015,"October 8th, 2015",yellow bourbon,natural / dry,green,,0,1,0.0,320,7.17,7.42,0
+81.25,arabica,nicaragua,"comercial internacional exportadora, s.a.",cafetales santa matilde,1100.0,2015,"July 6th, 2015",catuai,washed / wet,green,0.1,0,4,0.0,275,7.08,7.5,0
+81.25,arabica,honduras,cadexsa,cerro bueno,1400.0,2015,"May 12th, 2015",catuai,washed / wet,green,0.12,0,1,0.0,275,7.42,7.17,0
+81.25,arabica,guatemala,essencecoffee,el injerto s.a.,1700.0,2014,"March 21st, 2015",pacamara,washed / wet,bluish-green,0.09,0,2,0.0,36,7.33,7.42,0
+81.25,arabica,"tanzania, united republic of",shangrilla estate ltd,shangrilla estate,1700.0,2014,"December 17th, 2014",other,washed / wet,green,0.13,0,5,0.0,100,7.33,7.17,0
+81.25,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,jia jia coffee 佳佳咖啡莊,650.0,2013,"December 26th, 2013",typica,semi-washed / semi-pulped,green,0.11,0,0,0.0,10,7.5,7.5,0
+81.25,arabica,guatemala,juan luis alvarado romero,finca medina,1524.0,2013,"March 4th, 2013",caturra,washed / wet,green,0.11,0,4,0.0,250,7.5,7.33,0
+81.25,arabica,mexico,alfredo bojalil,finca chanjul,1500.0,2012,"July 26th, 2012",typica,washed / wet,green,0.12,0,1,0.0,250,7.42,7.42,0
+81.17,arabica,nicaragua,"exportadora atlantic, s.a.",las promesas de san blass,1200.0,2016,"March 8th, 2017",,washed / wet,green,0.09,0,7,0.0,275,7.33,7.5,0
+81.17,arabica,"tanzania, united republic of",immaculata john,mviwambi coffee farmers,1050.0,2015,"November 16th, 2015",bourbon,washed / wet,green,0.12,0,2,0.0,100,7.67,7.17,0
+81.17,arabica,mexico,andreas kussmaul,exportadora café california,1200.0,2015,"June 25th, 2015",caturra,washed / wet,green,0.12,0,10,0.0,275,7.75,7.58,0
+81.17,arabica,costa rica,"cafetalera internacional cafinter, s.a.",el patalillo,1300.0,2015,"May 22nd, 2015",caturra,washed / wet,bluish-green,0.11,0,0,0.0,275,7.5,7.5,0
+81.17,arabica,honduras,,los hicaques,1450.0,2015,"March 11th, 2015",catuai,natural / dry,green,0.13,0,1,0.0,275,7.42,7.33,0
+81.17,arabica,thailand,松澤宏樹 koju matsuzawa,,1450.0,2014,"February 15th, 2015",caturra,washed / wet,blue-green,0.12,0,0,0.0,20,6.83,7.42,0
+81.17,arabica,philippines,victoria,"irisan, baguio",1200.0,2014,"January 8th, 2015",typica,natural / dry,,,0,4,0.0,2,7.25,7.25,0
+81.17,arabica,"tanzania, united republic of",taylor winch (t) ltd,ampcg,1550.0,2014,"December 17th, 2014",bourbon,washed / wet,bluish-green,0.12,0,2,0.0,320,7.58,7.17,0
+81.17,arabica,malawi,afca,makoka valley estate,995.0,2014,"November 4th, 2014",caturra,washed / wet,green,0.12,0,12,0.0,300,7.58,7.25,0
+81.17,arabica,costa rica,eric thormaehlen,various,1300.0,2014,"May 9th, 2014",catuai,washed / wet,green,0.11,0,3,0.0,250,7.33,7.08,0
+81.17,arabica,brazil,bourbon specialty coffees,juliana,,2013,"February 4th, 2014",catuai,natural / dry,green,0.11,0,3,0.0,300,7.42,7.42,0
+81.17,arabica,mexico,julio perez hernandez,,1800.0,2012,"August 30th, 2012",typica,natural / dry,green,0.13,3,7,0.0,250,7.42,7.25,0
+81.17,arabica,guatemala,the coffee source inc.,finca quequesquez,1450.0,2012,"August 20th, 2012",caturra,washed / wet,green,0.12,0,4,0.0,250,7.42,7.25,0
+81.17,arabica,brazil,nucoffee,fazenda são sebastião,1000.0,2012,"January 23rd, 2012",mundo novo,natural / dry,green,0.12,0,1,0.0,17,7.42,7.33,0
+81.17,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"September 22nd, 2011",,,,0.04,3,0,0.0,4,7.25,7.75,0
+81.08,arabica,ethiopia,kerchanshe,,,2016,"July 14th, 2017",,natural / dry,,0.11,0,1,0.0,300,7.42,7.33,0
+81.08,arabica,brazil,gregorio sebba,fazenda são josé mirante,695.0,2016,"June 21st, 2017",mundo novo,natural / dry,green,0.11,5,8,0.0,500,7.58,7.42,0
+81.08,arabica,nicaragua,rolando lacayo,cafetales santa matilde,1100.0,2015,"March 28th, 2015",other,washed / wet,,0.11,0,1,0.0,275,7.33,7.33,0
+81.08,arabica,united states,wali ali,,1706.88,2014,"March 4th, 2015",pache comun,natural / dry,,,0,0,0.0,1,7.42,7.17,0
+81.08,arabica,"tanzania, united republic of",taylor winch (t) ltd,mwalyego amcos,1456.0,2014,"January 2nd, 2015",other,washed / wet,green,0.13,0,2,0.0,54,7.42,7.33,0
+81.08,arabica,costa rica,the coffee source inc.,santa laura,1500.0,2014,"December 18th, 2014",caturra,washed / wet,green,0.13,0,0,0.0,250,7.42,7.25,0
+81.08,arabica,united states (puerto rico),german negron,hacienda caracolillo,853.44,2013,"May 28th, 2014",other,washed / wet,green,,0,0,0.0,18,7.67,7.75,0
+81.08,arabica,mexico,obed rendon ponce,"san fernando, chiapas",1650.0,2012,"September 14th, 2012",typica,washed / wet,,0.13,5,16,0.0,100,7.25,7.42,0
+81.08,arabica,mexico,diego manuel woolrich ramirez,cafetal sinai,1300.0,2012,"September 4th, 2012",typica,washed / wet,green,0.12,0,2,0.0,30,7.33,7.25,0
+81.08,arabica,mexico,gerardo hernandez valderrabano,,1642.0,2012,"August 30th, 2012",typica,washed / wet,green,0.11,0,5,0.0,40,7.33,7.33,0
+81.08,arabica,mexico,balbino ramirez flores,el desmoronado,1200.0,2012,"July 3rd, 2012",typica,washed / wet,green,0.1,0,1,0.0,15,7.42,7.33,0
+81.08,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"February 13th, 2012",hawaiian kona,washed / wet,blue-green,0.06,0,0,0.0,2,7.42,7.42,0
+81.0,arabica,brazil,bourbon specialty coffees,cachoeira da grama farm,,,"January 16th, 2018",bourbon,pulped natural / honey,green,0.11,0,9,6.0,300,7.25,7.25,0
+81.0,arabica,el salvador,consejo salvadoreño del café,santa josefita,1450.0,2017,"August 28th, 2017",bourbon,washed / wet,green,,0,6,2.0,100,7.42,7.08,0
+81.0,arabica,brazil,bourbon specialty coffees,cachoeira da grama farm,,2016,"September 9th, 2016",yellow bourbon,pulped natural / honey,bluish-green,0.11,0,3,2.0,300,7.33,7.17,0
+81.0,arabica,guatemala,juan luis alvarado romero,chapultepec,3280.0,2016,"August 2nd, 2016",bourbon,washed / wet,green,0.09,0,8,0.0,120,7.42,7.25,0
+81.0,arabica,colombia,racafe & cia s.c.a,,1600.0,2016,"July 22nd, 2016",caturra,washed / wet,green,,0,4,4.0,43,7.67,7.5,0
+81.0,arabica,guatemala,juan luis alvarado romero,el papaturro,1219.2,2015,"July 23rd, 2015",bourbon,washed / wet,green,0.11,0,1,0.0,250,7.5,7.25,0
+81.0,arabica,taiwan,"lin, che-hao krude 林哲豪",jing jing café 晶晶坊青山咖啡教室,758.0,2015,"May 6th, 2015",typica,washed / wet,bluish-green,0.12,0,0,0.0,10,7.25,7.17,0
+81.0,arabica,honduras,mayra yessenia torres,el cerron,1350.0,2014,"January 26th, 2015",caturra,natural / dry,green,0.12,0,1,0.0,275,7.42,7.25,0
+81.0,arabica,brazil,bourbon specialty coffees,,,2014,"January 15th, 2015",mundo novo,natural / dry,green,0.12,0,0,0.0,300,7.67,7.75,0
+81.0,arabica,"tanzania, united republic of",mlimani ngarashi,rural cooperative society,1525.0,2014,"December 15th, 2014",other,washed / wet,green,0.12,0,5,0.0,1,7.33,7.33,0
+81.0,arabica,uganda,kyagalanyi ltd,kapchorwa,1700.0,2013,"June 30th, 2014",sl14,natural / dry,green,0.12,0,3,0.0,320,7.33,6.92,0
+81.0,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,taiwan hao ka 台灣好咖莊園,1100.0,2013,"December 26th, 2013",typica,semi-washed / semi-pulped,green,0.11,0,0,0.0,10,7.5,6.92,0
+81.0,arabica,thailand,doi tung development project,doi tung development project,800.0,2012,"May 29th, 2013",,washed / wet,green,,0,3,0.0,2,7.33,7.42,0
+81.0,arabica,mexico,alejandro garcia palacios,finca el gavilancillo,950.0,2012,"September 11th, 2012",other,washed / wet,green,0.12,0,12,0.0,10,7.08,7.33,0
+81.0,arabica,mexico,organizaciones de productores de cafe colimense,,1100.0,2012,"July 3rd, 2012",typica,washed / wet,green,,0,8,0.0,200,7.58,7.67,0
+80.92,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,八杞莊園,200.0,2017,"December 8th, 2017",other,washed / wet,blue-green,,0,0,0.0,150,7.33,7.17,0
+80.92,arabica,guatemala,juan luis alvarado romero,la esperanza,1901.0,2017,"August 23rd, 2017",bourbon,washed / wet,green,0.1,0,2,0.0,25,7.67,7.67,0
+80.92,arabica,kenya,lydiah mwangi,thiririka/maara,1600.0,2017,"July 7th, 2017",sl28,washed / wet,green,0.11,0,3,0.0,150,7.17,7.58,0
+80.92,arabica,mexico,grupo santab s.a de c.v.,finca monte azúl,1100.0,2017,"May 12th, 2017",bourbon,washed / wet,green,0.11,0,11,0.0,240,7.5,7.33,0
+80.92,arabica,myanmar,min hlaing,sithar coffee farm,1066.8,2015,"July 17th, 2015",other,other,,,0,5,0.0,2,7.17,7.42,0
+80.92,arabica,united states (hawaii),eileen koyanagi,,,2014,"January 13th, 2015",hawaiian kona,natural / dry,bluish-green,0.1,2,5,0.0,7,7.42,7.08,0
+80.92,arabica,"tanzania, united republic of",karatu estate,karatu estate,1700.0,2014,"December 18th, 2014",other,washed / wet,green,0.12,0,0,0.0,250,7.33,7.17,0
+80.92,arabica,brazil,jacques pereira carneiro,sertao farm,1200.0,2014,"December 16th, 2014",yellow bourbon,natural / dry,green,0.12,0,8,0.0,300,7.25,7.33,0
+80.92,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,張文進莊園,550.0,2014,"November 23rd, 2014",typica,washed / wet,green,0.09,0,0,0.0,10,7.92,7.67,0
+80.92,arabica,brazil,ipanema coffees,rio verde,1100.0,2014,"October 16th, 2014",bourbon,natural / dry,,0.1,0,0,0.0,320,7.17,7.42,0
+80.92,arabica,nicaragua,chris finch,,1050.0,2013,"July 16th, 2014",caturra,washed / wet,green,0.1,1,3,0.0,275,7.33,7.08,0
+80.92,arabica,guatemala,juan luis alvarado romero,el morito,1524.0,2014,"June 10th, 2014",pacas,washed / wet,green,0.12,2,5,0.0,250,7.58,7.42,0
+80.92,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,bi yun si shi yi 碧云四十一咖啡坊,900.0,2013,"December 26th, 2013",typica,washed / wet,,0.11,0,0,0.0,35,7.42,7.25,0
+80.92,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,bai he lin coffee 白鶴林咖啡莊園,688.0,2013,"December 26th, 2013",typica,other,green,0.11,0,0,0.0,5,7.25,7.17,0
+80.92,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,heng lu coffee 橫鹿咖啡,300.0,2013,"December 26th, 2013",typica,washed / wet,green,0.11,0,0,0.0,10,7.42,7.25,0
+80.92,arabica,mexico,eduardo luis augusto velazquez solis,"olotlan, el plan, criollo garnica",1186.0,2012,"July 11th, 2012",typica,washed / wet,green,0.13,0,12,0.0,60,7.58,7.33,0
+80.92,arabica,thailand,doi tung development project,doi tung development project,,,"April 13th, 2010",peaberry,,,,0,0,0.0,3,7.67,7.58,0
+80.83,arabica,laos,cqi taiwan icp cqi台灣合作夥伴,savan coffee bean,1300.0,2016,"June 22nd, 2017",catimor,washed / wet,green,,0,0,0.0,20,7.42,7.33,0
+80.83,arabica,guatemala,the coffee source inc.,several,1200.0,2013,"May 26th, 2014",caturra,washed / wet,green,0.11,0,1,0.0,250,7.67,7.25,0
+80.83,arabica,mexico,luis roberto fermoso beltran,la victoria pante nubes,1210.0,2012,"August 30th, 2012",catuai,semi-washed / semi-pulped,green,0.13,0,7,0.0,15,7.17,7.08,0
+80.83,arabica,mexico,jose manuel vergara cortes,finca santa clara,1100.0,2012,"August 29th, 2012",typica,washed / wet,green,0.11,0,3,0.0,30,7.33,7.25,0
+80.83,arabica,mexico,christina dusing,selva negra,100.0,2012,"July 3rd, 2012",bourbon,washed / wet,green,0.13,0,1,0.0,100,7.5,7.17,0
+80.83,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"February 23rd, 2012",hawaiian kona,washed / wet,blue-green,0.1,2,0,0.0,7,7.42,7.33,0
+80.83,arabica,colombia,exportadora de cafe condor s.a,,1800.0,2010,"January 25th, 2011",,,,0.01,0,1,0.0,250,7.33,7.33,0
+80.75,arabica,brazil,bourbon specialty coffees,castelhana farm,,2015,"October 8th, 2015",,natural / dry,green,,0,1,0.0,320,7.17,7.25,0
+80.75,arabica,myanmar,u soe,myaing,3825.0,2015,"July 17th, 2015",catuai,washed / wet,green,,0,2,0.0,1,6.92,7.5,0
+80.75,arabica,guatemala,juan luis alvarado romero,finca los cerros y anexos,1706.88,2015,"June 18th, 2015",caturra,washed / wet,green,0.12,0,1,0.0,275,7.5,7.33,0
+80.75,arabica,nicaragua,"comercial internacional exportadora, s.a.",cafetales santa matilde,,2015,"May 28th, 2015",other,washed / wet,green,0.12,0,5,0.0,275,7.25,7.25,0
+80.75,arabica,honduras,bismarck castro,juan damaso,1450.0,2015,"May 25th, 2015",caturra,natural / dry,green,0.11,0,2,0.0,275,7.5,7.33,0
+80.75,arabica,panama,essencecoffee,elida estate,1680.0,2014,"May 23rd, 2015",caturra,other,green,0.11,1,4,0.0,100,7.25,7.33,0
+80.75,arabica,honduras,cadexsa,bethel,1350.0,2015,"May 22nd, 2015",catuai,washed / wet,green,0.09,0,2,0.0,275,7.42,7.17,0
+80.75,arabica,honduras,,los hicaques,1450.0,2015,"March 11th, 2015",catuai,natural / dry,green,0.13,0,1,0.0,275,7.25,7.33,0
+80.75,arabica,costa rica,the coffee source inc.,several,1300.0,2014,"April 11th, 2014",caturra,washed / wet,green,0.11,0,0,0.0,250,7.33,7.33,0
+80.75,arabica,mexico,diego manuel woolrich ramirez,san josé y el portillo,1200.0,2012,"September 4th, 2012",typica,washed / wet,green,0.11,0,2,0.0,30,7.58,7.33,0
+80.75,arabica,haiti,myriam kaplan-pasternak,2000 farms,1000.0,2012,"May 22nd, 2012",typica,washed / wet,green,0.12,0,0,0.0,1,7.42,7.0,0
+80.75,arabica,united states (hawaii),kona pacific farmers cooperative,,,2011,"December 21st, 2011",arusha,natural / dry,bluish-green,0.13,0,6,0.0,3,7.08,7.33,0
+80.67,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,胖胖糖,,2016,"August 12th, 2016",typica,other,green,,0,1,0.0,160,7.33,7.08,0
+80.67,arabica,indonesia,aulia arif syahri,darmawi,1350.0,2015,"November 10th, 2015",mandheling,semi-washed / semi-pulped,blue-green,0.13,0,1,0.0,200,7.58,7.42,0
+80.67,arabica,guatemala,juan luis alvarado romero,finca medina,1500.0,2015,"October 23rd, 2015",bourbon,washed / wet,green,0.11,0,0,0.0,150,7.67,7.42,0
+80.67,arabica,costa rica,"ceca, s.a.",gamboa,185.0,2015,"February 27th, 2015",caturra,washed / wet,blue-green,0.11,0,4,0.0,240,7.83,7.5,0
+80.67,arabica,malawi,afca,makoka valley estate,995.0,2014,"November 4th, 2014",caturra,washed / wet,bluish-green,0.12,0,1,0.0,100,7.5,7.25,0
+80.67,arabica,mexico,cafe de don balbino s.c. de r.l. de c.v.,"el desmoronado, talpan de allende jalisco",1200.0,2014,"October 23rd, 2014",typica,washed / wet,green,0.12,0,4,0.0,20,7.25,7.17,0
+80.67,arabica,colombia,compañia colombiana agroindustrial s.a,,1550.0,2014,"April 14th, 2014",caturra,natural / dry,,,0,1,0.0,250,7.67,7.5,0
+80.67,arabica,guatemala,juan luis alvarado romero,santo tomas pachuj,1550.0,2013,"June 5th, 2013",bourbon,washed / wet,green,0.12,0,5,0.0,250,7.67,7.17,0
+80.67,arabica,guatemala,juan luis alvarado romero,chiquimulja / alpha cafe / senfro,,2012,"January 25th, 2012",bourbon,washed / wet,green,0.11,0,2,0.0,250,7.0,7.33,0
+80.67,arabica,guatemala,juan luis alvarado romero,chiquimulja / alpha cafe / senfro,,2012,"January 25th, 2012",bourbon,washed / wet,green,0.11,0,3,0.0,250,7.0,7.5,0
+80.67,arabica,colombia,racafe & cia s.c.a,,,,"March 15th, 2011",,,,0.18,0,2,0.0,149,7.17,7.25,0
+80.58,arabica,brazil,bourbon specialty coffees,leticia farm,,2016,"March 11th, 2016",,,green,0.11,0,7,0.0,94,7.33,7.25,0
+80.58,arabica,nicaragua,"exportadora atlantic, s.a.",los saltarines,,2016,"February 26th, 2016",,,green,0.11,0,0,1.0,275,7.08,7.5,0
+80.58,arabica,"tanzania, united republic of",burka coffee estate,burka coffee estates,1400.0,2014,"January 6th, 2015",other,washed / wet,bluish-green,0.12,0,1,0.0,10,7.25,7.08,0
+80.58,arabica,brazil,ipanema coffees,rio verde,1200.0,2014,"October 17th, 2014",bourbon,semi-washed / semi-pulped,green,,0,3,0.0,300,7.42,7.25,0
+80.58,arabica,honduras,beneficio santa rosa,bsr,1400.0,2014,"April 30th, 2014",caturra,washed / wet,green,0.11,0,5,0.0,275,7.5,7.17,0
+80.58,arabica,guatemala,juan luis alvarado romero,finca el naranjal,1383.792,2014,"January 28th, 2014",bourbon,natural / dry,green,0.11,0,5,0.0,275,7.17,7.42,0
+80.58,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"May 4th, 2011",,,,,0,0,0.0,10,7.42,7.58,0
+80.58,arabica,colombia,racafe & cia s.c.a,,,,"March 15th, 2011",,,,,0,2,0.0,149,7.08,7.25,0
+80.5,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,王秋金,,2017,"December 8th, 2017",other,natural / dry,blue-green,,0,0,0.0,20,7.17,7.17,0
+80.5,arabica,guatemala,juan luis alvarado romero,el guayabo,1500.0,2017,"September 8th, 2017",caturra,washed / wet,green,0.1,0,4,0.0,275,7.33,7.25,0
+80.5,arabica,honduras,janny marlith torres,la bendicion,1650.0,2017,"August 23rd, 2017",catuai,washed / wet,green,0.11,0,5,0.0,15,7.58,7.33,0
+80.5,arabica,mauritius,case noyale ltd,case noyale ltd,280.0,2016,"February 11th, 2016",,,green,0.12,0,0,0.0,1,7.25,7.25,0
+80.5,arabica,brazil,bourbon specialty coffees,cachoeira da grama farm,1250.0,2015,"November 17th, 2015",yellow bourbon,semi-washed / semi-pulped,green,0.11,0,3,0.0,300,7.25,7.33,0
+80.5,arabica,myanmar,shwe yin mar coffee,mixed,3800.0,2015,"July 17th, 2015",other,washed / wet,green,,0,2,0.0,1,7.17,7.33,0
+80.5,arabica,guatemala,juan luis alvarado romero,various,1219.2,2014,"April 23rd, 2014",other,washed / wet,green,0.11,0,3,0.0,275,7.5,7.17,0
+80.5,arabica,brazil,jacques pereira carneiro,pereira estate coffee,1250.0,2013,"April 17th, 2014",yellow bourbon,semi-washed / semi-pulped,,0.1,0,10,0.0,300,7.42,7.42,0
+80.5,arabica,united states (hawaii),eileen koyanagi,,,2013,"February 4th, 2014",hawaiian kona,natural / dry,green,0.11,1,0,0.0,10,7.42,7.33,0
+80.5,arabica,guatemala,juan luis alvarado romero,barranca de las flores,1859.28,2013,"February 13th, 2013",bourbon,washed / wet,green,0.12,1,1,0.0,250,7.5,7.5,0
+80.5,arabica,mexico,israel eduardo paz garcia,peña negra,1450.0,2012,"September 17th, 2012",typica,washed / wet,,0.15,0,1,0.0,18,7.25,7.25,0
+80.42,arabica,honduras,cadexsa,bethel,1450.0,2016,"February 3rd, 2016",,,green,0.1,0,0,0.0,275,7.25,7.42,0
+80.42,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,春風咖啡,600.0,2014,"November 23rd, 2014",typica,washed / wet,green,0.14,0,0,0.0,10,7.58,7.17,0
+80.42,arabica,el salvador,lusso lab,finca la fany,1450.0,2013,"April 26th, 2014",bourbon,washed / wet,green,,0,1,0.0,2,7.33,7.17,0
+80.42,arabica,china,adam ciruli ye,alicia's farm,1700.0,2013,"January 17th, 2014",other,washed / wet,green,0.17,0,14,0.0,1,7.25,7.08,0
+80.42,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,guoxing farm coffee 國姓農場咖啡,600.0,2013,"December 26th, 2013
+",typica,washed / wet,green,0.11,0,0,0.0,10,7.25,7.25,0
+80.42,arabica,mexico,alfredo bojalil,copalita,1050.0,2012,"September 4th, 2012",typica,washed / wet,green,0.1,2,4,0.0,250,6.92,7.17,0
+80.42,arabica,mexico,armando luis pohlenz martinez,,1550.0,2012,"August 30th, 2012",caturra,washed / wet,green,0.12,4,16,0.0,250,7.42,7.08,0
+80.33,arabica,burundi,simon mahinda,,1700.0,2016,"January 22nd, 2016",,,green,0.12,0,0,0.0,300,7.08,7.25,0
+80.33,arabica,"tanzania, united republic of",delfina leon shine,delfina farm,1700.0,2015,"November 16th, 2015",bourbon,washed / wet,green,0.13,0,5,0.0,10,7.25,7.17,0
+80.33,arabica,"tanzania, united republic of",kongoni estate,kongoni estate,,2014,"December 18th, 2014",other,washed / wet,bluish-green,0.12,0,5,0.0,1,7.25,7.17,0
+80.33,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,tokoffee莊園,600.0,2013,"December 26th, 2013",yellow bourbon,other,green,0.11,0,0,0.0,10,7.25,7.25,0
+80.33,arabica,guatemala,juan luis alvarado romero,la castellana,1310.64,2013,"June 6th, 2013",bourbon,washed / wet,green,0.11,1,4,0.0,250,7.33,7.33,0
+80.33,arabica,mexico,miguel cortes moreno,,940.0,2012,"August 30th, 2012",typica,semi-washed / semi-pulped,green,0.11,0,21,0.0,10,7.25,7.08,0
+80.33,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"February 8th, 2012",hawaiian kona,washed / wet,green,0.12,5,7,0.0,10,7.17,7.5,0
+80.33,arabica,ethiopia,ethiopia commodity exchange,,,2010,"June 17th, 2010",,,,0.1,0,1,0.0,360,7.25,7.25,0
+80.25,arabica,brazil,volcafe ltda. - brasil,são rafael_ ra/ras certified,995.0,2017,"November 3rd, 2017",catuai,natural / dry,green,0.11,0,1,1.0,440,7.17,7.33,0
+80.25,arabica,honduras,bismarck castro,las moras,1400.0,2016,"April 6th, 2017",caturra,natural / dry,green,0.1,0,4,0.0,275,7.25,7.25,0
+80.25,arabica,mexico,cafe de don balbino s.c. de r.l. de c.v.,cortapico,1600.0,2016,"April 26th, 2016",caturra,washed / wet,green,0.1,0,2,0.0,60,7.25,7.17,0
+80.25,arabica,myanmar,bob mccauley,waylead farms,914.4,2015,"August 27th, 2015",other,natural / dry,green,0.11,1,26,0.0,2,8.0,7.08,0
+80.25,arabica,myanmar,u htun htun,thein kone,,2014,"July 17th, 2015",catuai,natural / dry,green,,0,1,0.0,1,7.42,7.0,0
+80.25,arabica,nicaragua,gloria antonieta escobar urrutia,finca el consuelo,900.0,2015,"February 20th, 2015",caturra,washed / wet,green,0.11,0,2,0.0,275,7.08,6.92,0
+80.25,arabica,united states (hawaii),eileen koyanagi,,,2014,"March 3rd, 2014",hawaiian kona,natural / dry,green,0.12,4,13,0.0,2,7.5,7.08,0
+80.25,arabica,colombia,honor dela fuente,,,2012,"January 8th, 2014",typica,washed / wet,green,0.1,0,0,0.0,1,7.42,8.0,0
+80.25,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,weng hui ling 翁惠鈴,700.0,2013,"December 26th, 2013",typica,semi-washed / semi-pulped,green,0.11,0,0,0.0,5,7.25,7.08,0
+80.25,arabica,guatemala,the coffee source inc.,several,1400.0,2012,"January 9th, 2013",caturra,washed / wet,green,0.11,1,12,0.0,250,7.0,7.17,0
+80.25,arabica,mexico,saul m. hernandez ramirez,mirador,808.0,2012,"September 27th, 2012",caturra,washed / wet,,0.11,2,8,0.0,10,7.58,7.33,0
+80.17,arabica,vietnam,"sunvirtue co., ltd.",apollo estate,1550.0,2017,"May 9th, 2017",catimor,other,,,0,2,0.0,1,7.42,7.25,0
+80.17,arabica,nicaragua,"exportadora atlantic, s.a.",los mesones,1187.5,2015,"April 24th, 2015",caturra,washed / wet,,0.11,0,2,0.0,275,7.17,7.08,0
+80.17,arabica,honduras,cadexsa,cerro bueno,1400.0,2015,"January 26th, 2015",catuai,washed / wet,green,0.11,0,0,0.0,275,7.25,7.25,0
+80.17,arabica,guatemala,juan luis alvarado romero,el morito,1310.64,2013,"August 7th, 2013",bourbon,washed / wet,green,0.11,0,2,0.0,250,7.33,7.33,0
+80.17,arabica,mexico,pablo enrique martinez gama,"la orduña, coatepec, veracruz",1250.0,2012,"October 9th, 2012",typica,washed / wet,green,0.11,0,2,0.0,20,7.33,7.08,0
+80.17,arabica,mexico,israel eduardo paz garcia,el carrizo,1550.0,2012,"September 13th, 2012",typica,washed / wet,green,0.14,1,2,0.0,15,7.58,7.42,0
+80.17,arabica,mexico,marco virgilio ramirez teliz,el aguacate,1000.0,2012,"September 10th, 2012",bourbon,washed / wet,green,0.12,0,12,0.0,15,7.33,7.33,0
+80.17,arabica,guatemala,juan luis alvarado romero,agropecuaria quiagral,1310.64,2012,"May 24th, 2012",bourbon,washed / wet,green,0.11,0,5,0.0,250,7.33,7.33,0
+80.17,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"September 22nd, 2011",,,,0.05,12,1,0.0,22,7.58,7.5,0
+80.08,arabica,brazil,brayan cunha souza,,1100.0,2017,"November 29th, 2017",bourbon,pulped natural / honey,green,0.11,0,5,0.0,440,7.17,7.17,0
+80.08,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,好自在咖啡莊園,850.0,2014,"November 23rd, 2014",typica,washed / wet,green,0.07,0,0,0.0,10,7.42,7.25,0
+80.08,arabica,nicaragua,honor dela fuente,,,2013,"February 25th, 2014",,natural / dry,green,0.1,0,4,0.0,1,7.25,7.17,0
+80.08,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,sheng he shang pin coffee 聖荷上品咖啡坊,200.0,2013,"December 26th, 2013",typica,other,green,0.11,0,0,0.0,10,7.25,7.25,0
+80.08,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,a shu she coffee 阿束社咖啡莊園,150.0,2013,"December 26th, 2013",typica,washed / wet,green,0.11,0,0,0.0,10,7.25,7.25,0
+80.08,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,wu kun shan coffee 吳焜山咖啡園,250.0,2013,"December 26th, 2013",typica,semi-washed / semi-pulped,green,0.11,0,0,0.0,10,7.25,7.25,0
+80.08,arabica,mexico,israel eduardo paz garcia,el tabaco,1300.0,2012,"September 14th, 2012",typica,washed / wet,,0.15,0,0,0.0,13,7.33,7.17,0
+80.08,arabica,mexico,federico pacheco perez,,1300.0,2012,"August 30th, 2012",typica,washed / wet,green,0.14,1,17,0.0,10,7.25,7.08,0
+80.0,arabica,nicaragua,"comercial internacional exportadora, s.a.",santa matilde,1250.0,2017,"June 13th, 2017",caturra,washed / wet,green,0.1,0,5,0.0,275,7.33,7.08,0
+80.0,arabica,myanmar,ngu shwe li,doe kwin,3845.0,2015,"July 17th, 2015",other,washed / wet,green,,0,4,0.0,1,7.17,7.33,0
+80.0,arabica,mexico,kurt kappeli,various,1400.0,2014,"May 1st, 2014",typica,washed / wet,green,,0,2,0.0,280,7.58,7.75,0
+80.0,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,zhang li hong coffee 張立宏咖啡莊園,250.0,2013,"December 26th, 2013",typica,washed / wet,green,0.11,0,0,0.0,10,7.25,7.25,0
+80.0,arabica,thailand,doi tung development project,doi tung development project,800.0,2012,"May 29th, 2013",,washed / wet,green,,0,0,0.0,2,7.33,6.67,0
+80.0,arabica,mexico,pablo enrique martinez gama,"la orduña, coatepec, veracruz",1250.0,2012,"September 10th, 2012",typica,washed / wet,green,0.12,0,9,0.0,20,7.25,7.25,0
+80.0,arabica,mexico,semiramis casas velazquez,"santa clara, california y camila",1100.0,2012,"September 4th, 2012",other,washed / wet,green,0.11,0,12,0.0,256,7.08,7.33,0
+80.0,arabica,ethiopia,ethiopia commodity exchange,"phone number | 0911-51-08-01, email | at",,2010,"June 17th, 2010",,,,0.05,0,2,0.0,300,7.42,7.42,0
+79.92,arabica,colombia,federacion nacional de cafeteros,,,2015,"April 23rd, 2015",,washed / wet,green,,0,1,0.0,275,7.83,7.67,0
+79.92,arabica,united states (hawaii),eileen koyanagi,,,2014,"May 12th, 2014",hawaiian kona,natural / dry,green,0.11,1,3,0.0,12,7.5,7.0,0
+79.92,arabica,mexico,calixto guillen vazquez,various,1300.0,2013,"March 29th, 2013",bourbon,washed / wet,green,0.12,0,4,0.0,400,7.33,7.08,0
+79.92,arabica,mexico,alejandro garcia palacios,finca buenos aires,1100.0,2012,"September 11th, 2012",other,washed / wet,green,0.12,1,7,0.0,10,7.17,7.17,0
+79.92,arabica,mexico,christina dusing,rancho san francisco iii,1100.0,2012,"August 30th, 2012",bourbon,washed / wet,,,0,0,0.0,82,7.5,7.17,0
+79.92,arabica,mexico,montegrande,finca monte grande,1100.0,2012,"July 26th, 2012",catuai,washed / wet,green,0.11,0,3,0.0,250,7.17,7.08,0
+79.92,arabica,mexico,pablo enrique martinez gama,finca la orduña,1250.0,2012,"July 11th, 2012",typica,natural / dry,green,0.12,0,6,0.0,100,7.33,7.25,0
+79.92,arabica,mexico,jesus carlos cadena valdivia,finca huehuetecpan,1250.0,2012,"July 11th, 2012",mundo novo,washed / wet,green,0.11,0,0,0.0,209,7.17,7.33,0
+79.92,arabica,united states (hawaii),kona pacific farmers cooperative,,,,"September 22nd, 2011",,,,0.05,3,0,0.0,40,7.5,7.42,0
+79.83,arabica,kenya,kennedy macharia,yara estate / benvar estate,1500.0,2017,"August 25th, 2017",sl34,washed / wet,,0.11,0,5,1.0,200,7.0,7.08,0
+79.83,arabica,guatemala,juan luis alvarado romero,piamonte,1700.0,2017,"August 22nd, 2017",bourbon,washed / wet,green,0.1,0,2,0.0,50,7.33,7.25,0
+79.83,arabica,nicaragua,asociación aldea global jinotega,asociación aldea global jinotega,1250.0,2014,"March 30th, 2015",caturra,washed / wet,green,0.11,0,0,0.0,75,6.83,7.17,0
+79.83,arabica,mexico,sergio de la vequia bernardi,la cuchilla,1300.0,2012,"July 11th, 2012",typica,washed / wet,green,0.12,0,3,0.0,250,7.17,7.08,0
+79.83,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"April 5th, 2012",hawaiian kona,natural / dry,blue-green,0.12,7,10,0.0,12,7.58,7.08,0
+79.75,arabica,guatemala,juan luis alvarado romero,la esperanza,,2016,"June 22nd, 2017",bourbon,washed / wet,green,0.1,0,1,4.0,25,7.5,7.42,0
+79.75,arabica,taiwan,"lin, che-hao krude 林哲豪",ka-vulungan coffee estate,1000.0,2014,"March 21st, 2015",typica,natural / dry,,,0,0,0.0,28,7.75,7.33,0
+79.75,arabica,taiwan,"lin, che-hao krude 林哲豪",baijiada coffee farm佰加達咖啡莊園,600.0,2013,"July 28th, 2014",typica,washed / wet,blue-green,0.1,0,0,0.0,50,7.08,7.08,0
+79.75,arabica,thailand,doi tung development project,,800.0,2013,"June 16th, 2014",,washed / wet,green,0.12,0,0,0.0,1,7.25,7.08,0
+79.75,arabica,peru,dane loraas,,,2013,"January 23rd, 2014",,washed / wet,green,0.12,1,2,0.0,320,7.0,7.08,0
+79.75,arabica,costa rica,the coffee source inc.,several,1100.0,2013,"September 23rd, 2013",catuai,washed / wet,bluish-green,0.1,0,4,0.0,275,7.58,7.5,0
+79.75,arabica,mexico,fredy gordillo reyes,union ramal santa cruz,1400.0,2013,"March 29th, 2013",typica,washed / wet,green,0.12,0,4,0.0,310,7.58,7.08,0
+79.75,arabica,mexico,leonides de la cruz lopez,comonyaj noptic s de ss,1022.0,2013,"March 29th, 2013",bourbon,washed / wet,green,0.13,0,4,0.0,275,7.58,7.08,0
+79.75,arabica,mexico,calixto guillen vazquez,various,1300.0,2013,"March 29th, 2013",bourbon,washed / wet,green,0.12,0,5,0.0,380,7.25,7.08,0
+79.75,arabica,mexico,israel eduardo paz garcia,peña negra,1450.0,2012,"September 14th, 2012",bourbon,washed / wet,,0.14,0,0,0.0,12,7.25,7.17,0
+79.75,arabica,mexico,alfredo bojalil,el vergel,1050.0,2012,"September 4th, 2012",typica,washed / wet,green,0.1,1,22,0.0,250,7.33,7.25,0
+79.75,arabica,guatemala,lusso lab,genuine antigua medina,,2012,"July 23rd, 2012",bourbon,washed / wet,green,,0,4,0.0,275,7.58,7.33,0
+79.75,arabica,mexico,montegrande,finca monte grande,1100.0,2012,"June 6th, 2012",typica,washed / wet,,0.12,0,7,0.0,36,7.25,6.83,0
+79.67,arabica,guatemala,juan luis alvarado romero,la esmeralda,1219.2,2016,"June 22nd, 2017",bourbon,washed / wet,green,0.1,0,1,2.0,25,7.42,7.42,0
+79.67,arabica,el salvador,consejo salvadoreño del café,la montaña,1250.0,2016,"March 23rd, 2017",bourbon,washed / wet,bluish-green,,0,12,0.0,275,7.25,7.08,0
+79.67,arabica,thailand,doi tung development project,,800.0,2013,"June 16th, 2014",,washed / wet,blue-green,0.12,0,0,0.0,1,6.92,7.17,0
+79.67,arabica,guatemala,juan luis alvarado romero,la castellana,1310.64,2013,"June 27th, 2013",bourbon,washed / wet,green,0.11,0,6,0.0,250,7.5,7.0,0
+79.67,arabica,mexico,fredy gordillo reyes,union ramal santa cruz,1400.0,2013,"March 29th, 2013",typica,washed / wet,green,0.12,0,6,0.0,310,7.42,7.25,0
+79.67,arabica,mexico,saul m. hernandez ramirez,el encinal,975.0,2012,"September 27th, 2012",caturra,washed / wet,,0.13,5,6,0.0,10,7.33,7.17,0
+79.67,arabica,mexico,alfredo bojalil,consolapa,1264.0,2012,"June 4th, 2012",mundo novo,washed / wet,,,0,9,0.0,253,6.92,7.17,0
+79.67,arabica,thailand,doi tung development project,doi tung development project,,,"April 9th, 2010",peaberry,,,,1,0,0.0,5,7.17,7.17,0
+79.58,arabica,mexico,obed rendon ponce,tepetzingo,1250.0,2012,"September 17th, 2012",typica,washed / wet,,0.12,0,11,0.0,50,7.08,7.0,0
+79.58,arabica,mexico,armando luis pohlenz martinez,,1550.0,2012,"August 30th, 2012",caturra,washed / wet,green,0.13,0,5,0.0,250,7.25,6.92,0
+79.58,arabica,colombia,exportadora de cafe condor s.a,,1800.0,,"February 9th, 2011",,,,0.1,0,4,0.0,250,7.25,7.17,0
+79.58,arabica,guatemala,carl walker,la igualdad,1325.88,2009,"January 13th, 2011",,,,0.17,1,19,0.0,223,7.08,7.0,0
+79.5,arabica,nicaragua,cooperativa el gorrion r.l,las nubes,1050.0,2015,"July 6th, 2015",caturra,natural / dry,green,0.12,0,6,0.0,275,6.92,6.92,0
+79.5,arabica,taiwan,cqi taiwan icp cqi台灣合作夥伴,su-zhen huang 黃素真,700.0,2014,"May 23rd, 2015",typica,natural / dry,,,0,1,0.0,10,6.92,7.0,0
+79.5,arabica,colombia,exportadora de cafe condor s.a,,1550.0,2013,"June 21st, 2013",caturra,washed / wet,green,,0,2,0.0,250,7.83,7.5,0
+79.5,arabica,mexico,armando luis pohlenz martinez,,1550.0,2012,"August 1st, 2012",caturra,washed / wet,green,0.12,1,20,0.0,250,7.25,7.08,0
+79.5,arabica,mexico,mario jose fernandez,casa blanca,1100.0,2012,"July 11th, 2012",typica,washed / wet,bluish-green,0.12,0,5,0.0,127,7.25,7.33,0
+79.42,arabica,guatemala,juan luis alvarado romero,el papaturro,1219.2,2013,"May 13th, 2014",bourbon,washed / wet,green,0.1,0,2,0.0,250,7.08,7.33,0
+79.42,arabica,guatemala,juan luis alvarado romero,various,1219.2,2014,"March 31st, 2014",other,washed / wet,green,0.1,1,4,0.0,275,7.25,7.33,0
+79.42,arabica,mexico,adriana torres rico quevedo,cre-leg l-4,800.0,2012,"September 11th, 2012",typica,washed / wet,green,0.13,0,30,0.0,10,7.0,6.83,0
+79.33,arabica,cote d?ivoire,rre kunene,cnra station of divo,200.0,2016,"June 6th, 2017",,washed / wet,bluish-green,0.13,1,2,0.0,2,7.42,7.25,0
+79.33,arabica,colombia,the coffee source inc.,several,1200.0,2013,"January 8th, 2014",caturra,washed / wet,green,,0,3,0.0,250,7.42,7.25,0
+79.33,arabica,mexico,eric jesus cordoba arroyo,el encanto,950.0,2012,"September 17th, 2012",typica,washed / wet,,0.14,0,23,0.0,30,7.0,7.0,0
+79.33,arabica,mexico,eric jesus cordoba arroyo,la gloria,750.0,2012,"September 10th, 2012",typica,washed / wet,green,0.14,0,19,0.0,50,7.42,7.17,0
+79.33,arabica,guatemala,juan luis alvarado romero,conquista / morito,,2012,"January 13th, 2012",bourbon,washed / wet,green,0.11,0,6,0.0,250,7.17,6.5,0
+79.25,arabica,taiwan,"lin, che-hao krude 林哲豪",baishencun coffee farm百勝村咖啡莊園,850.0,2014,"November 7th, 2014",typica,washed / wet,blue-green,0.11,0,0,0.0,50,7.08,6.83,0
+79.25,arabica,mexico,marco virgilio ramirez teliz,el aguacate,1000.0,2012,"September 10th, 2012",bourbon,washed / wet,green,0.13,0,10,0.0,12,7.0,7.0,0
+79.17,arabica,guatemala,juan luis alvarado romero,las delicias,1219.2,2017,"August 22nd, 2017",bourbon,washed / wet,green,0.1,0,0,0.0,50,7.33,7.42,0
+79.17,arabica,honduras,janny marlith torres,la bendicion,1650.0,2017,"July 27th, 2017",catuai,washed / wet,green,0.11,0,5,0.0,15,7.58,7.0,0
+79.17,arabica,guatemala,juan luis alvarado romero,chapultepec,1320.0,2016,"May 23rd, 2016",bourbon,washed / wet,green,0.11,0,6,8.0,250,7.08,7.0,0
+79.17,arabica,guatemala,juan luis alvarado romero,el chile,1550.0,2015,"June 30th, 2015",catuai,washed / wet,green,0.11,0,6,0.0,275,7.25,7.17,0
+79.17,arabica,costa rica,brent hall,,,2012,"December 10th, 2013",catuai,washed / wet,,0.1,5,20,0.0,1,7.17,7.42,0
+79.17,arabica,mexico,israel eduardo paz garcia,la tejeria,1550.0,2012,"September 13th, 2012",typica,washed / wet,,0.14,0,8,0.0,10,7.25,7.08,0
+79.17,arabica,mexico,julio cesar robles flores,el delirio,1450.0,2012,"August 30th, 2012",typica,washed / wet,green,0.14,0,34,0.0,53,7.17,6.92,0
+79.17,arabica,mexico,masamichi hiroike,various,1200.0,,"April 9th, 2010",typica,,,0.01,0,8,0.0,250,6.75,6.75,0
+79.08,arabica,guatemala,juan luis alvarado romero,las merceditas,1700.0,2017,"August 23rd, 2017",bourbon,washed / wet,green,0.1,0,1,0.0,50,7.58,7.67,0
+79.08,arabica,united states (puerto rico),german negron,hacienda caracolillo,853.44,2013,"June 9th, 2014",other,washed / wet,green,0.13,0,0,0.0,18,7.42,7.08,0
+79.08,arabica,mexico,israel eduardo paz garcia,huanacaxtle,1500.0,2012,"September 13th, 2012",typica,washed / wet,,0.16,0,2,0.0,13,7.33,7.0,0
+79.08,arabica,mexico,juana rodriguez gutierrez,las palmas,1100.0,2012,"September 12th, 2012",mundo novo,washed / wet,green,0.11,0,45,0.0,10,7.25,7.08,0
+79.08,arabica,mexico,balbino ramirez flores,el desmoronado,1200.0,2012,"July 3rd, 2012",typica,washed / wet,bluish-green,0.1,0,0,0.0,10,7.17,7.25,0
+79.0,arabica,guatemala,juan luis alvarado romero,various,1219.2,2014,"September 11th, 2014",other,washed / wet,green,0.12,0,3,0.0,250,7.33,7.17,0
+79.0,arabica,honduras,cafes finos de exportacion s de r.l.,various,1350.0,2014,"April 26th, 2014",pacas,washed / wet,green,0.11,0,12,0.0,275,7.0,7.0,0
+79.0,arabica,peru,sustainable harvest coffee,,1400.0,2012,"January 8th, 2013",typica,washed / wet,,,0,4,0.0,280,7.67,7.17,0
+79.0,arabica,mexico,gonzalo de aquino flores,,1300.0,2012,"September 17th, 2012",mundo novo,natural / dry,,0.12,0,12,0.0,14,6.75,7.08,0
+79.0,arabica,mexico,israel eduardo paz garcia,el sauce,1550.0,2012,"September 12th, 2012",typica,semi-washed / semi-pulped,green,0.14,3,17,0.0,16,7.5,7.17,0
+79.0,arabica,mexico,juan avenamar rodriguez funez,pico del oro,,2012,"August 30th, 2012",typica,washed / wet,green,0.14,7,38,0.0,120,7.17,6.83,0
+78.92,arabica,mexico,alfredo bojalil,santa teresa,1300.0,2013,"March 12th, 2013",typica,washed / wet,green,0.12,0,8,0.0,250,7.33,7.0,0
+78.92,arabica,mexico,israel eduardo paz garcia,la pandora,1400.0,2012,"September 17th, 2012",typica,washed / wet,,0.16,0,0,0.0,14,7.5,7.0,0
+78.83,arabica,nicaragua,"exportadora atlantic, s.a.",finca las marías,1100.0,2016,"May 22nd, 2017",caturra,other,green,0.1,0,4,2.0,1,7.17,7.0,0
+78.75,arabica,united states (hawaii),eileen koyanagi,,,2013,"January 17th, 2014",,natural / dry,green,0.12,5,8,0.0,11,7.5,6.92,0
+78.75,arabica,guatemala,juan luis alvarado romero,la castellana,1310.64,2013,"July 5th, 2013",bourbon,washed / wet,green,0.12,1,8,0.0,250,7.33,7.08,0
+78.75,arabica,mexico,octavio augusto diaz trejo,"la patrona, el trebol, la cadena",1320.0,2012,"August 1st, 2012",typica,washed / wet,green,0.14,0,0,0.0,20,7.25,6.83,0
+78.75,arabica,mexico,damaso martinez perez,el tesoro,1250.0,2012,"July 16th, 2012",typica,semi-washed / semi-pulped,,0.14,0,0,0.0,35,7.25,7.33,0
+78.75,arabica,mexico,"productores de especialidad emiliano zapeata, spr.",los encinos,1350.0,2012,"June 6th, 2012",bourbon,washed / wet,,0.12,0,0,0.0,10,7.67,7.17,0
+78.67,arabica,china,adam ciruli ye,alicia's farm,1850.0,2013,"April 26th, 2014",typica,washed / wet,green,,0,5,0.0,1,7.0,6.92,0
+78.67,arabica,mexico,juan garcia hernandez,los pinos,1150.0,2012,"September 17th, 2012",caturra,washed / wet,,0.13,0,2,0.0,20,6.92,6.92,0
+78.58,arabica,nicaragua,"exportadora atlantic, s.a.",los saltarines,,2016,"February 17th, 2016",,,green,0.1,1,7,5.0,275,7.08,7.0,0
+78.58,arabica,nicaragua,"exportadora atlantic, s.a.",,,2014,"March 28th, 2015",,natural / dry,green,0.11,1,1,0.0,275,6.83,7.08,0
+78.58,arabica,guatemala,juan luis alvarado romero,various,1219.2,2014,"September 4th, 2014",other,washed / wet,green,0.12,0,3,0.0,250,7.33,7.17,0
+78.58,arabica,taiwan,"lin, che-hao krude 林哲豪",kan tou mountain coffee 崁頭山咖啡館,800.0,2013,"July 22nd, 2014",typica,washed / wet,green,0.1,0,0,0.0,50,6.83,6.75,0
+78.58,arabica,mexico,alfredo bojalil,grapos el porvenir,1400.0,2012,"July 26th, 2012",typica,washed / wet,green,0.13,0,1,0.0,250,7.0,7.0,0
+78.58,arabica,mexico,organizaciones de productores de cafe colimense,cofradia,1300.0,2012,"July 2nd, 2012",typica,washed / wet,,0.1,0,1,0.0,50,7.92,7.58,0
+78.58,arabica,united states (hawaii),kona pacific farmers cooperative,kona farms,,,"June 21st, 2011",,,,,0,0,0.0,8,7.92,6.83,0
+78.5,arabica,mexico,kurt kappeli,various,1600.0,2014,"April 26th, 2014",bourbon,washed / wet,green,,0,0,0.0,280,7.25,6.75,0
+78.5,arabica,mexico,rosario miguel hernandez,finca sego,1400.0,2012,"September 14th, 2012",typica,washed / wet,,0.12,0,14,0.0,10,7.08,6.83,0
+78.5,arabica,mexico,francisco ruiz nunez,cerca de los angeles,1200.0,2012,"July 26th, 2012",caturra,washed / wet,green,0.13,1,3,0.0,20,7.25,7.17,0
+78.42,arabica,brazil,bourbon specialty coffees,santa maria,,2014,"December 16th, 2014",catuai,natural / dry,green,0.12,3,4,0.0,300,6.83,7.0,0
+78.42,arabica,mexico,israel eduardo paz garcia,el naranjo,1500.0,2012,"September 14th, 2012",typica,washed / wet,,0.14,0,0,0.0,10,7.58,7.17,0
+78.33,arabica,united states (hawaii),eileen koyanagi,,,2014,"March 19th, 2014",hawaiian kona,natural / dry,bluish-green,0.1,0,0,0.0,5,7.5,7.75,0
+78.33,arabica,guatemala,juan luis alvarado romero,various,1219.2,2014,"February 27th, 2014",other,washed / wet,green,0.1,0,2,0.0,275,7.17,6.5,0
+78.33,arabica,guatemala,juan luis alvarado romero,el sacramento,1310.64,2012,"February 7th, 2013",bourbon,washed / wet,green,0.11,1,4,0.0,250,7.17,7.17,0
+78.33,arabica,mexico,pablo cervantes morelos,llano hermoso,1300.0,2012,"September 11th, 2012",typica,natural / dry,green,0.13,31,47,0.0,100,7.25,7.25,0
+78.33,arabica,guatemala,juan luis alvarado romero,conquista / morito,,2012,"January 13th, 2012",bourbon,washed / wet,green,0.11,0,9,0.0,250,7.17,6.08,0
+78.25,arabica,united states (hawaii),eileen koyanagi,,,2014,"January 20th, 2015",hawaiian kona,natural / dry,green,0.11,2,8,0.0,18,7.5,7.5,0
+78.25,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"May 24th, 2012",hawaiian kona,natural / dry,green,0.11,4,31,0.0,5,7.42,7.33,0
+78.17,arabica,indonesia,sanjava coffee,various,1300.0,2016,"July 18th, 2017",java,washed / wet,,0.13,0,1,0.0,2,6.92,6.83,0
+78.08,arabica,mexico,gustavo amieva gonzalez,,1050.0,2012,"July 11th, 2012",typica,washed / wet,green,0.11,0,3,0.0,320,7.08,6.83,0
+78.0,arabica,taiwan,"lin, che-hao krude 林哲豪",大鋤花間 (hoe vs. flower coffee farm),650.0,2016,"June 6th, 2017",yellow bourbon,washed / wet,green,,3,4,0.0,8,7.5,7.08,0
+78.0,arabica,honduras,cafes finos de exportacion s de r.l.,various,1350.0,2014,"May 15th, 2014",pacas,natural / dry,green,0.11,2,6,0.0,275,6.83,7.0,0
+78.0,arabica,united states (hawaii),eileen koyanagi,,,2014,"March 18th, 2014",hawaiian kona,natural / dry,green,0.12,2,3,0.0,5,7.58,7.33,0
+78.0,arabica,guatemala,juan luis alvarado romero,various,1219.2,2014,"February 7th, 2014",other,washed / wet,green,0.1,1,2,0.0,275,7.42,7.25,0
+78.0,arabica,china,samuel eli gurel,hani,1200.0,2013,"September 5th, 2013",typica,washed / wet,green,0.1,0,28,0.0,16,7.33,7.17,0
+78.0,arabica,guatemala,juan luis alvarado romero,la union monte verde,1310.64,2013,"April 29th, 2013",bourbon,washed / wet,green,0.11,3,9,0.0,250,7.0,6.83,0
+78.0,arabica,mexico,alejandro garcia palacios,finca la fortuna,850.0,2012,"September 11th, 2012",other,washed / wet,green,0.12,2,7,0.0,10,7.25,7.33,0
+78.0,arabica,colombia,mao-heng chu,,,,"December 1st, 2011",,,green,0.1,1,3,0.0,202,7.42,7.17,0
+77.92,arabica,costa rica,santa laura exportadora de cafe s.l.e.c. s.a.,several,1200.0,2014,"February 3rd, 2015",caturra,washed / wet,green,0.12,2,4,0.0,250,7.5,7.25,0
+77.92,arabica,mexico,gustavo abarca solis,el regadito,1248.0,2012,"July 26th, 2012",typica,washed / wet,green,0.11,0,3,0.0,50,7.42,7.25,0
+77.92,arabica,guatemala,juan luis alvarado romero,conquista / morito,,2012,"January 13th, 2012",bourbon,washed / wet,green,0.11,0,7,0.0,250,7.17,6.17,0
+77.83,arabica,nicaragua,"bencafe, s. a.",el brigadum - la coronela,1000.0,2016,"February 29th, 2016",,,bluish-green,0.1,0,0,0.0,275,7.42,7.0,0
+77.83,arabica,brazil,cafe politico,,,2014,"August 25th, 2014",,washed / wet,,0.11,0,2,0.0,1,7.0,6.75,0
+77.83,arabica,guatemala,juan luis alvarado romero,el sacramento,1310.64,2013,"February 7th, 2013",bourbon,washed / wet,green,0.11,0,2,0.0,250,7.0,6.83,0
+77.67,arabica,taiwan,"lin, che-hao krude 林哲豪","dongshan gaoyuan village chief manor coffee tainan, taiwan 台灣台南東山高原村長莊園咖啡",775.0,2012,"May 29th, 2013",typica,washed / wet,bluish-green,0.11,0,0,0.0,100,7.17,6.75,0
+77.58,arabica,united states (hawaii),kona pacific farmers cooperative,,,2013,"May 3rd, 2013",,natural / dry,green,0.12,1,5,0.0,5,7.58,7.67,0
+77.5,arabica,mexico,stephany escamilla femat,rancho los laureles,1300.0,2012,"September 17th, 2012",typica,washed / wet,green,0.13,0,3,0.0,23,7.17,6.75,0
+77.42,arabica,guatemala,juan luis alvarado romero,la esperanza y anexos,1310.64,2013,"January 29th, 2013",bourbon,washed / wet,green,0.11,2,15,0.0,250,7.08,6.92,0
+77.33,arabica,brazil,ipanema coffees,fazenda capoeirnha,890.0,2017,"October 20th, 2017",bourbon,natural / dry,green,,0,3,0.0,320,7.5,7.33,0
+77.33,arabica,guatemala,juan luis alvarado romero,various,1219.2,2014,"April 8th, 2014",other,washed / wet,green,0.1,1,2,0.0,275,7.33,7.0,0
+77.33,arabica,mexico,israel eduardo paz garcia,el naranjo,1500.0,2012,"September 13th, 2012",typica,washed / wet,,0.15,4,5,0.0,10,7.33,7.0,0
+77.25,arabica,haiti,myriam kaplan-pasternak,mixed,825.0,2013,"May 5th, 2014",typica,washed / wet,,0.1,0,1,0.0,1,6.83,6.83,0
+77.25,arabica,united states (hawaii),eileen koyanagi,,,2013,"January 27th, 2014",,natural / dry,green,0.12,1,5,0.0,9,7.08,6.92,0
+77.17,arabica,mexico,alejandro garcia palacios,finca los andes,1200.0,2012,"September 11th, 2012",other,washed / wet,green,0.12,1,11,0.0,10,7.08,7.0,0
+77.0,arabica,peru,andrew bowman,"producer group (approx. 1,000 farmers)",1200.0,2014,"June 16th, 2015",caturra,washed / wet,green,,7,9,0.0,275,7.42,7.75,0
+76.83,arabica,india,joshua marsceau,,,2016,"January 16th, 2017",,natural / dry,green,,0,0,7.0,20,7.67,7.33,0
+76.75,arabica,mexico,masamichi hiroike,various,1200.0,,"April 9th, 2010",typica,,,,0,0,0.0,250,6.67,6.33,0
+76.5,arabica,guatemala,juan luis alvarado romero,conquista / morito,,2012,"January 3rd, 2012",bourbon,washed / wet,,0.12,0,4,0.0,250,6.42,6.5,0
+76.42,arabica,mexico,homero antonio de anda andrade,,1100.0,2012,"July 26th, 2012",typica,washed / wet,green,0.13,0,14,0.0,10,7.17,6.58,0
+76.33,arabica,guatemala,juan luis alvarado romero,agropecuaria quiagral,1310.64,2012,"April 30th, 2012",bourbon,washed / wet,green,0.11,0,8,0.0,250,7.5,7.0,0
+76.33,arabica,guatemala,juan luis alvarado romero,conquista / morito,,2011,"January 3rd, 2012",bourbon,washed / wet,,0.11,0,5,0.0,250,6.17,6.5,0
+76.25,arabica,united states (hawaii),eileen koyanagi,,,2014,"March 18th, 2014",hawaiian kona,natural / dry,green,,0,0,0.0,2,7.25,7.08,0
+76.17,arabica,united states (hawaii),eileen koyanagi,,,2013,"January 20th, 2014",,natural / dry,bluish-green,,0,3,0.0,6,7.5,7.33,0
+76.17,arabica,mexico,israel eduardo paz garcia,agua de la mariposa,1400.0,2012,"September 17th, 2012",typica,washed / wet,,0.16,2,4,0.0,11,7.42,7.0,0
+76.17,arabica,indonesia,william ho,1,3500.0,2011,"January 18th, 2012",other,natural / dry,,0.12,4,26,0.0,15,7.33,7.0,0
+76.08,arabica,mexico,guillermo eduardo bobadilla muguira,finca tepictla,1250.0,2012,"September 10th, 2012",bourbon,washed / wet,green,0.12,0,12,0.0,20,7.08,6.83,0
+76.0,arabica,honduras,cafes finos de exportacion s de r.l.,various,1350.0,2014,"May 15th, 2014",pacas,natural / dry,green,0.11,0,7,0.0,275,6.83,6.83,0
+75.83,arabica,philippines,ana gonzales,various,1000.0,2012,"May 14th, 2013",,washed / wet,green,0.12,0,2,0.0,1,6.83,6.5,0
+75.67,arabica,brazil,volcafe ltda. - brasil,,,2017,"October 27th, 2017",,natural / dry,green,0.11,0,6,1.0,440,7.17,7.0,0
+75.58,arabica,guatemala,juan luis alvarado romero,agropecuaria quiagral,1310.64,2012,"July 9th, 2012",bourbon,washed / wet,green,0.11,0,15,0.0,250,7.92,7.58,0
+75.58,arabica,guatemala,juan luis alvarado romero,conquista / morito,,2012,"January 6th, 2012",bourbon,washed / wet,,0.12,0,10,0.0,250,6.67,6.5,0
+75.5,arabica,mexico,juana rodriguez gutierrez,la joya,1100.0,2012,"September 12th, 2012",pacamara,washed / wet,green,0.11,4,20,0.0,10,7.5,7.25,0
+75.17,arabica,mexico,francisco hernandez lorenzo,"zaragoza, montelibano, pamal navil",1200.0,2012,"September 12th, 2012",mundo novo,washed / wet,green,0.11,0,20,0.0,100,7.17,6.92,0
+75.17,arabica,mexico,montegrande,finca monte grande,1100.0,2012,"June 6th, 2012",other,washed / wet,,0.12,0,8,0.0,36,7.25,6.83,0
+75.17,arabica,mexico,martin jimenez casiano,peña campana,1280.0,2012,"March 5th, 2012",typica,washed / wet,bluish-green,0.13,23,29,0.0,18,7.17,7.17,0
+75.0,arabica,mexico,"grupo juvenil magtayani, ac",la cruz,850.0,2012,"July 11th, 2012",typica,washed / wet,green,0.14,15,7,0.0,43,7.0,6.92,0
+74.92,arabica,mexico,israel eduardo paz garcia,el limón,1500.0,2012,"September 13th, 2012",typica,washed / wet,,0.17,0,6,0.0,14,7.08,6.75,0
+74.83,arabica,mexico,pablo enrique martinez gama,la orduña,1250.0,2012,"August 1st, 2012",typica,washed / wet,green,0.12,0,30,0.0,20,7.33,6.75,0
+74.75,arabica,guatemala,juan luis alvarado romero,conquista / morito,,2012,"January 9th, 2012",bourbon,washed / wet,,0.11,0,8,0.0,250,6.75,6.5,0
+74.75,arabica,guatemala,juan luis alvarado romero,conquista / morito,,2012,"January 5th, 2012",bourbon,washed / wet,,0.11,0,10,0.0,250,6.75,6.67,0
+74.67,arabica,mexico,nestor mendez gomez,sierra madre,1700.0,2013,"March 29th, 2013",typica,washed / wet,green,0.12,0,7,0.0,275,7.08,7.0,0
+74.42,arabica,united states (hawaii),eileen koyanagi,,,2014,"March 13th, 2014",hawaiian kona,natural / dry,blue-green,,1,2,0.0,3,7.5,7.25,0
+74.33,arabica,guatemala,juan luis alvarado romero,la castellana,1310.64,2013,"June 6th, 2013",bourbon,washed / wet,green,0.11,1,1,0.0,250,6.5,6.33,0
+74.33,arabica,mexico,jorge octavio escamilla prado,las ceibas,1140.0,2012,"September 10th, 2012",typica,washed / wet,green,0.14,3,11,0.0,20,7.0,6.58,0
+74.0,arabica,mexico,myrna roxana galvez gonzalez,la marina-el orizabeño,1200.0,2012,"September 17th, 2012",typica,washed / wet,,0.13,0,27,0.0,100,6.92,6.42,0
+73.83,arabica,mexico,eugene holman pew,rancho vigia,1250.0,2012,"August 1st, 2012",typica,washed / wet,green,0.12,0,19,0.0,20,7.67,7.0,0
+73.67,arabica,united states (hawaii),kona pacific farmers cooperative,,,2012,"April 6th, 2012",hawaiian kona,natural / dry,,,9,17,0.0,22,7.17,7.17,0
+73.5,arabica,brazil,bourbon specialty coffees,,,2016,"December 28th, 2015",,,green,0.11,0,0,1.0,300,7.25,6.58,0
+73.42,arabica,honduras,cafes finos de exportacion s de r.l.,various,1350.0,2014,"April 26th, 2014",pacas,washed / wet,green,0.11,1,16,0.0,275,7.0,7.17,0
+72.92,arabica,mexico,kurt kappeli,various,1200.0,2014,"May 8th, 2014",typica,washed / wet,,,1,1,0.0,280,7.08,7.08,0
+72.83,arabica,colombia,honor dela fuente,,,2013,"March 3rd, 2014",,natural / dry,bluish-green,,0,15,0.0,1,8.0,7.33,0
+72.58,arabica,united states (hawaii),eileen koyanagi,,,2014,"March 10th, 2014",hawaiian kona,natural / dry,green,0.11,5,9,0.0,11,6.92,6.92,0
+72.33,arabica,haiti,myriam kaplan-pasternak,2000 farmers,1020.0,2010,"August 23rd, 2011",,,,0.08,1,0,0.0,85,6.92,6.75,0
+71.75,arabica,costa rica,santa laura exportadora de cafe s.l.e.c. s.a.,several,1200.0,2014,"February 3rd, 2015",caturra,washed / wet,green,0.11,0,7,0.0,250,6.33,6.5,0
+71.08,arabica,mexico,jose armando norberto borzani lemini,la vuelta,800.0,2012,"September 10th, 2012",mundo novo,washed / wet,green,0.12,4,24,0.0,10,6.92,6.92,0
+71.0,arabica,mexico,ricardo aaron sampieri marini,la morena,1800.0,2012,"July 11th, 2012",bourbon,washed / wet,green,0.11,0,0,0.0,25,6.5,6.67,0
+70.75,arabica,mexico,kurt kappeli,various,1000.0,2014,"May 5th, 2014",typica,washed / wet,green,0.12,0,1,0.0,280,6.92,7.0,0
+70.67,arabica,brazil,volcafe ltda. - brasil,,,2017,"October 27th, 2017",,natural / dry,green,0.11,0,55,1.0,305,7.0,7.0,0
+69.33,arabica,honduras,cadexsa,cerro bueno,1450.0,2014,"May 15th, 2014",catuai,washed / wet,green,0.1,0,4,0.0,275,6.67,6.5,0
+69.17,arabica,honduras,cadexsa,cerro bueno,1450.0,2014,"May 15th, 2014",catuai,washed / wet,green,0.1,0,3,0.0,275,7.0,6.17,0
+69.17,arabica,honduras,cadexsa,cerro bueno,1450.0,2014,"May 15th, 2014",catuai,washed / wet,green,0.1,0,4,0.0,275,7.0,6.33,0
+68.33,arabica,mexico,juan carlos garcia lopez,el centenario,900.0,2012,"September 17th, 2012",bourbon,washed / wet,,0.11,0,20,0.0,12,7.08,6.83,0
+67.92,arabica,haiti,myriam kaplan-pasternak,200 farms,350.0,2012,"May 24th, 2012",typica,natural / dry,blue-green,0.14,8,16,0.0,1,6.75,6.58,0
+63.08,arabica,nicaragua,"exportadora atlantic, s.a.",finca las marías,1100.0,2016,"June 6th, 2017",caturra,other,green,0.13,1,5,0.0,550,7.25,6.58,0
+59.83,arabica,guatemala,juan luis alvarado romero,finca el limon,1417.32,2012,"May 24th, 2012",catuai,washed / wet,green,0.1,0,4,0.0,275,7.5,6.67,0
+83.75,robusta,uganda,ankole coffee producers coop,kyangundu cooperative society,1488.0,2013,"June 26th, 2014",,,green,0.12,0,2,0.0,300,7.83,8.08,1
+83.5,robusta,india,nishant gurjer,sethuraman estate kaapi royale,3170.0,2017,"October 31st, 2017",,washed / wet,,,0,2,0.0,320,8.0,7.75,1
+83.25,robusta,india,andrew hetzel,sethuraman estate,1000.0,2015,"April 30th, 2015",,,green,,0,0,0.0,300,7.92,7.83,1
+83.0,robusta,uganda,ugacof,ugacof project area,1212.0,2013,"July 14th, 2014",,,green,0.12,0,7,0.0,320,8.0,7.92,1
+83.0,robusta,uganda,katuka development trust ltd,katikamu capca farmers association,1250.0,2013,"June 26th, 2014",,,green,0.12,0,3,0.0,1,8.33,7.83,1
+82.75,robusta,india,andrew hetzel,,3000.0,2012,"February 29th, 2012",,,green,,0,0,0.0,200,8.0,7.92,0
+82.58,robusta,india,andrew hetzel,sethuraman estates,750.0,2014,"May 15th, 2014",,,green,,0,0,0.0,320,7.67,7.75,0
+82.5,robusta,india,nishant gurjer,sethuraman estate kaapi royale,3140.0,2017,"October 25th, 2017",,washed / wet,bluish-green,0.1,0,0,0.0,320,7.67,7.75,0
+82.5,robusta,india,nishant gurjer,sethuraman estate,1000.0,2015,"August 17th, 2016",other,washed / wet,green,0.09,0,0,0.0,320,7.67,7.75,0
+82.42,robusta,uganda,ugacof,ishaka,1100.0,2014,"August 5th, 2014",,,green,0.12,0,6,0.0,320,7.67,7.83,0
+81.75,robusta,uganda,ugacof,ugacof project area,1095.0,2014,"June 26th, 2014",,,green,0.12,0,1,0.0,320,7.58,7.92,0
+81.58,robusta,india,nishant gurjer,sethuraman estate kaapi royale,1000.0,2015,"August 23rd, 2016",other,natural / dry,green,0.11,0,0,0.0,320,7.67,7.83,0
+81.58,robusta,india,andrew hetzel,sethuraman estates,750.0,2014,"May 19th, 2014",,,green,,0,1,0.0,100,7.58,7.58,0
+81.5,robusta,uganda,kasozi coffee farmers association,kasozi coffee farmers,1367.0,2013,"July 14th, 2014",,,green,0.11,0,7,0.0,1,8.0,7.75,0
+81.5,robusta,uganda,ankole coffee producers coop,kyangundu coop society,1488.0,2014,"July 14th, 2014",,,green,0.12,0,2,0.0,320,8.0,7.67,0
+81.42,robusta,india,andrew hetzel,sethuraman estate,1000.0,2015,"April 30th, 2015",,,green,,0,0,0.0,300,7.75,7.75,0
+81.25,robusta,india,andrew hetzel,sethuraman estates,750.0,2013,"June 3rd, 2013",,natural / dry,blue-green,0.13,0,0,0.0,140,7.5,7.5,0
+80.92,robusta,uganda,kawacom uganda ltd,bushenyi,1600.0,2013,"June 27th, 2014",,,green,0.12,0,1,0.0,1,7.33,7.58,0
+80.58,robusta,uganda,nitubaasa ltd,kigezi coffee farmers association,1745.0,2013,"June 27th, 2014",,,green,0.12,0,2,0.0,20,7.83,7.58,0
+80.5,robusta,uganda,mannya coffee project,mannya coffee project,1200.0,2013,"June 27th, 2014",,,green,0.12,0,1,0.0,6,7.75,7.42,0
+80.17,robusta,india,andrew hetzel,sethuraman estates,750.0,2014,"May 19th, 2014",,,bluish-green,,0,1,0.0,100,7.67,7.67,0
+80.17,robusta,india,andrew hetzel,sethuraman estates,750.0,2013,"June 20th, 2013",,natural / dry,green,,0,0,0.0,250,7.58,7.42,0
+79.33,robusta,united states,andrew hetzel,sethuraman estates,3000.0,2012,"February 29th, 2012",arusha,natural / dry,green,,0,0,0.0,100,7.92,7.5,0
+78.75,robusta,ecuador,luis robles,robustasa,,2016,"January 19th, 2016",,,blue-green,,0,1,0.0,1,7.75,7.58,0
+78.08,robusta,ecuador,luis robles,robustasa,,2016,"January 19th, 2016",,,blue-green,,0,0,0.0,1,7.5,7.67,0
+77.17,robusta,united states,james moore,fazenda cazengo,795.0,2014,"December 23rd, 2014",,natural / dry,,,0,6,0.0,1,7.33,7.33,0
+75.08,robusta,india,cafe politico,,,2013,"August 25th, 2014",,natural / dry,green,0.1,20,1,0.0,1,7.42,6.83,0
+73.75,robusta,vietnam,cafe politico,,,2013,"August 25th, 2014",,natural / dry,,0.12,63,9,0.0,1,6.75,6.67,0
